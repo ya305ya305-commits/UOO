@@ -585,7 +585,18 @@ pages.works = function(){
   function byDate(a){ return a.slice().sort(function(x,y){ return (y.date||"") > (x.date||"") ? 1 : -1; }); }
   sec("Cover 翻唱", byDate(D.covers), function(v){ return videoCard(v,{credits:v.credits}); }, "g-vid");
   sec("官方影片", byDate(D.videos), function(v){ return videoCard(v); }, "g-vid");
-  sec("Shorts 短影音", byDate(D.shorts), function(v){ return videoCard(v,{short:true}); }, "g-short");
+  if(D.shorts.length){
+    var all = byDate(D.shorts), PAGE = 24, shown = 0;
+    frag.appendChild(h("h2",{class:"sec",text:"Shorts 短影音（"+all.length+"）"}));
+    var g = h("div",{class:"grid g-short"}), more = h("div",{style:"text-align:center;margin-top:18px"});
+    function showMore(){
+      all.slice(shown, shown+PAGE).forEach(function(v){ g.appendChild(videoCard(v,{short:true})); });
+      shown = Math.min(all.length, shown+PAGE);
+      clear(more);
+      if(shown < all.length) more.appendChild(h("button",{class:"btn",onclick:showMore},"顯示更多（還有 "+(all.length-shown)+" 支）"));
+    }
+    frag.appendChild(g); frag.appendChild(more); showMore();
+  }
   return frag;
 };
 
