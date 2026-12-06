@@ -472,6 +472,17 @@ window.SITE_DATA = {
    "desc": "主播終於有新朋友了..."
   },
   {
+   "date": "2026-09-02",
+   "type": "雜談",
+   "platform": "YouTube",
+   "url": null,
+   "videoId": null,
+   "title": "YT禮物測試",
+   "start": "03:50",
+   "duration": null,
+   "desc": null
+  },
+  {
    "date": "2026-09-01",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1190,8 +1201,8 @@ window.SITE_DATA = {
    "date": "2026-01-26",
    "type": "歌雜",
    "platform": "Twitch",
-   "url": null,
-   "videoId": null,
+   "url": "https://www.youtube.com/watch?v=Rt-E_RI0ffw",
+   "videoId": "Rt-E_RI0ffw",
    "title": "快閃練歌",
    "start": "04:00",
    "duration": null,
@@ -1355,8 +1366,8 @@ window.SITE_DATA = {
    "date": "2025-12-26",
    "type": "歌雜",
    "platform": "Twitch",
-   "url": "https://www.youtube.com/watch?v=Rt-E_RI0ffw",
-   "videoId": "Rt-E_RI0ffw",
+   "url": null,
+   "videoId": null,
    "title": "收益化還沒過悲傷歌回",
    "start": "21:00",
    "duration": null,
@@ -1590,11 +1601,305 @@ window.SITE_DATA = {
  "songSources": [
   {
    "name": "YouTube",
-   "sessions": []
+   "sessions": [
+    {
+     "date": "2026-09-06",
+     "stream": "初歌回，但是送禮物就亂叫",
+     "songs": [],
+     "videoId": "AoREwbnvNbM"
+    },
+    {
+     "date": "2026-02-16",
+     "stream": "【線上守歲】新年就是要拚酒不然怎麼撐到白天！？",
+     "songs": [],
+     "videoId": "kB2lwa56g7o"
+    }
+   ]
   },
   {
    "name": "Twitch",
    "sessions": [
+    {
+     "date": "2026-09-06",
+     "stream": "續攤繼續唱",
+     "songs": []
+    },
+    {
+     "date": "2026-07-21",
+     "stream": "狗尿地毯還沒洗",
+     "songs": []
+    },
+    {
+     "date": "2026-05-23",
+     "stream": "跑步接力歌回2 線上跑路",
+     "songs": []
+    },
+    {
+     "date": "2026-04-13",
+     "stream": "警報誤發 請勿那個",
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "我會好好的",
+       "artist": "王心凌",
+       "note": null,
+       "t": 1647
+      },
+      {
+       "lang": "中文",
+       "title": "Breathe",
+       "artist": "李遐怡",
+       "note": null,
+       "t": 1960
+      },
+      {
+       "lang": "中文",
+       "title": "天黑黑",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": 2269
+      },
+      {
+       "lang": "中文",
+       "title": "遇見",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": 2569
+      },
+      {
+       "lang": "中文",
+       "title": "我不難過",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": 2846
+      },
+      {
+       "lang": "中文",
+       "title": "我想要佔據你",
+       "artist": "告五人",
+       "note": null,
+       "t": 3190
+      },
+      {
+       "lang": "韓文",
+       "title": "짧은 치마 (Miniskirt)",
+       "artist": "AOA",
+       "note": null,
+       "t": 3665
+      },
+      {
+       "lang": "中文",
+       "title": "修煉愛情",
+       "artist": "林俊傑",
+       "note": null,
+       "t": 3898
+      },
+      {
+       "lang": "日文",
+       "title": "なんか幸せ",
+       "artist": "The Oystars",
+       "note": null,
+       "t": 4199
+      },
+      {
+       "lang": "日文",
+       "title": "変わらないもの",
+       "artist": "奧華子",
+       "note": null,
+       "t": 4642
+      },
+      {
+       "lang": "中文",
+       "title": "逆光",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": 10130
+      },
+      {
+       "lang": "中文",
+       "title": "Breathe",
+       "artist": "李遐怡",
+       "note": null,
+       "t": 10969
+      },
+      {
+       "lang": "中文",
+       "title": "喜劇收場",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 11216
+      },
+      {
+       "lang": "日文",
+       "title": "いのちの名前",
+       "artist": "木村弓",
+       "note": null,
+       "t": 11882
+      },
+      {
+       "lang": "日文",
+       "title": "シンデレラボーイ",
+       "artist": "Saucy Dog",
+       "note": null,
+       "t": 12160
+      },
+      {
+       "lang": "日文",
+       "title": "たばこ",
+       "artist": "コレサワ",
+       "note": null,
+       "t": 12504
+      },
+      {
+       "lang": "日文",
+       "title": "Hero's Come Back!!",
+       "artist": "Nobodyknows+",
+       "note": null,
+       "t": 12900
+      },
+      {
+       "lang": "日文",
+       "title": "THE WORLD",
+       "artist": "ナイトメア",
+       "note": null,
+       "t": 13271
+      }
+     ],
+     "videoId": "f8TplxOC-1Q"
+    },
+    {
+     "date": "2026-03-27",
+     "stream": "時間管理大師",
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "愛過的樣子",
+       "artist": "王艷薇",
+       "note": null,
+       "t": 867
+      },
+      {
+       "lang": "中文",
+       "title": "如果我不知道",
+       "artist": "張語噥",
+       "note": null,
+       "t": 1508
+      },
+      {
+       "lang": "中文",
+       "title": "在加納共和國離婚",
+       "artist": "菲道爾&大穎",
+       "note": null,
+       "t": 1744
+      },
+      {
+       "lang": "中文",
+       "title": "自導自演",
+       "artist": "慢慢說",
+       "note": null,
+       "t": 2441
+      },
+      {
+       "lang": "中文",
+       "title": "太陽與地球",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": 2739
+      },
+      {
+       "lang": "中文",
+       "title": "我在紐約打電話給你",
+       "artist": "魏如萱",
+       "note": null,
+       "t": 3057
+      },
+      {
+       "lang": "中文",
+       "title": "水星記",
+       "artist": "郭頂",
+       "note": null,
+       "t": 3315
+      },
+      {
+       "lang": "中文",
+       "title": "愛情怎麼了嗎",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": 3967
+      },
+      {
+       "lang": "中文",
+       "title": "慢冷",
+       "artist": "梁靜茹",
+       "note": null,
+       "t": 4244
+      },
+      {
+       "lang": "中文",
+       "title": "我的歌聲裡",
+       "artist": "曲婉婷",
+       "note": null,
+       "t": 4596
+      },
+      {
+       "lang": "中文",
+       "title": "舅媽",
+       "artist": "巴大雄",
+       "note": null,
+       "t": 4895
+      },
+      {
+       "lang": "中文",
+       "title": "帶我走",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 5217
+      },
+      {
+       "lang": "中文",
+       "title": "Santé",
+       "artist": "壞特",
+       "note": null,
+       "t": 5796
+      },
+      {
+       "lang": "中文",
+       "title": "我想我不會愛你",
+       "artist": "田馥甄",
+       "note": null,
+       "t": 6186
+      },
+      {
+       "lang": "中文",
+       "title": "她說",
+       "artist": "林俊傑",
+       "note": null,
+       "t": 6420
+      },
+      {
+       "lang": "日文",
+       "title": "別の人の彼女になったよ",
+       "artist": "Wacci",
+       "note": null,
+       "t": 6898
+      },
+      {
+       "lang": "中文",
+       "title": "藍",
+       "artist": "石白其",
+       "note": null,
+       "t": 7386
+      },
+      {
+       "lang": "中文",
+       "title": "愛過的樣子",
+       "artist": "王艷薇",
+       "note": null,
+       "t": 7868
+      }
+     ],
+     "videoId": "fyhiArNSYlI"
+    },
     {
      "date": "2026-03-02",
      "stream": "這是來自2010年的廣播電台",
@@ -1604,245 +1909,259 @@ window.SITE_DATA = {
        "title": "寂寞寂寞就好",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 2387
       },
       {
        "lang": "中文",
        "title": "慢冷",
        "artist": "梁靜茹",
        "note": null,
-       "t": null
+       "t": 2702
       },
       {
        "lang": "中文",
        "title": "倒帶",
        "artist": "蔡依林",
        "note": null,
-       "t": null
+       "t": 3085
       },
       {
        "lang": "中文",
        "title": "開始懂了",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 3403
       },
       {
        "lang": "中文",
        "title": "我不難過",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 3773
       },
       {
        "lang": "中文",
        "title": "知道",
        "artist": "郭靜",
        "note": null,
-       "t": null
+       "t": 4443
       },
       {
        "lang": "中文",
        "title": "曖昧",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 4747
       },
       {
        "lang": "中文",
        "title": "小幸運",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 5213
       },
       {
        "lang": "中文",
        "title": "喜劇收場",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 5630
       },
       {
        "lang": "中文",
        "title": "不夠成熟",
        "artist": "By2",
        "note": null,
-       "t": null
+       "t": 5997
       },
       {
        "lang": "中文",
        "title": "分手後不要做朋友",
        "artist": "梁文音",
        "note": null,
-       "t": null
+       "t": 6442
       },
       {
        "lang": "中文",
        "title": "我不配",
        "artist": "周杰倫",
        "note": null,
-       "t": null
+       "t": 7194
       },
       {
        "lang": "中文",
        "title": "明明就",
        "artist": "周杰倫",
        "note": null,
-       "t": null
+       "t": 7502
       },
       {
        "lang": "中文",
        "title": "老鼠愛大米",
        "artist": "王啟文",
        "note": null,
-       "t": null
+       "t": 8044
       },
       {
        "lang": "中文",
        "title": "下一個天亮",
        "artist": "郭靜",
        "note": null,
-       "t": null
+       "t": 8214
       },
       {
        "lang": "中文",
        "title": "像天堂的懸崖",
        "artist": "李佳薇",
        "note": null,
-       "t": null
+       "t": 8533
       },
       {
        "lang": "中文",
        "title": "有一種悲傷",
        "artist": "A-Lin",
        "note": null,
-       "t": null
+       "t": 8869
       },
       {
        "lang": "中文",
        "title": "聽見下雨的聲音",
        "artist": "魏如昀",
        "note": null,
-       "t": null
+       "t": 9324
       },
       {
        "lang": "中文",
        "title": "落雨聲",
        "artist": "江蕙",
        "note": null,
-       "t": null
+       "t": 9630
       },
       {
        "lang": "中文",
        "title": "你就不要想起我",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 10200
       },
       {
        "lang": "中文",
        "title": "路過人間",
        "artist": "郁可唯",
        "note": null,
-       "t": null
+       "t": 10485
       },
       {
        "lang": "中文",
        "title": "微加幸福",
        "artist": "郁可唯",
        "note": null,
-       "t": null
+       "t": 10817
       },
       {
        "lang": "中文",
        "title": "刻在我心底的名字",
        "artist": "盧廣仲",
        "note": null,
-       "t": null
+       "t": 11482
       },
       {
        "lang": "中文",
        "title": "雨愛",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 12120
       },
       {
        "lang": "日文",
        "title": "逢いたくていま",
        "artist": "MISIA",
        "note": null,
-       "t": null
+       "t": 12642
       },
       {
        "lang": "日文",
        "title": "ホウキ雲",
        "artist": "RYTHEM",
        "note": null,
-       "t": null
+       "t": 13186
       },
       {
        "lang": "日文",
        "title": "踊り子",
        "artist": "Vaundy",
        "note": null,
-       "t": null
+       "t": 13409
       },
       {
        "lang": "日文",
        "title": "東京フラッシュ",
        "artist": "Vaundy",
        "note": null,
-       "t": null
+       "t": 13702
       },
       {
        "lang": "日文",
        "title": "IRIS OUT",
        "artist": "米津玄師",
        "note": null,
-       "t": null
+       "t": 14011
       },
       {
        "lang": "日文",
        "title": "Bunny Girl",
        "artist": "AKASAKI",
        "note": null,
-       "t": null
+       "t": 14111
       },
       {
        "lang": "中文",
        "title": "買你",
        "artist": "魏如萱",
        "note": null,
-       "t": null
+       "t": 14480
+      },
+      {
+       "lang": "英文",
+       "title": "Playground",
+       "artist": "Bea Miller",
+       "note": null,
+       "t": 14807
       },
       {
        "lang": "中文",
        "title": "渺小",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 14997
       },
       {
        "lang": "中文",
        "title": "我想我不會愛你",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 15388
+      },
+      {
+       "lang": "中文",
+       "title": "年輪說",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 15548
       },
       {
        "lang": "中文",
        "title": "夢醒時分",
-       "artist": "伍佰&China Blue",
+       "artist": "伍佰",
        "note": null,
-       "t": null
+       "t": 15779
       },
       {
        "lang": "中文",
        "title": "我是恁老爸",
        "artist": "豬哥亮",
        "note": null,
-       "t": null
+       "t": 16069
       }
      ],
      "videoId": "OSUtfe_-lpg"
@@ -1856,107 +2175,115 @@ window.SITE_DATA = {
        "title": "藍",
        "artist": "石白其",
        "note": null,
-       "t": null
+       "t": 436
       },
       {
        "lang": "中文",
        "title": "路過人間",
        "artist": "郁可唯",
        "note": null,
-       "t": null
+       "t": 1054
       },
       {
        "lang": "中文",
        "title": "半句再見",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 1314
       },
       {
        "lang": "中文",
        "title": "慢冷",
        "artist": "梁靜茹",
        "note": null,
-       "t": null
+       "t": 1583
       },
       {
        "lang": "日文",
        "title": "JANE DOE",
        "artist": "米津玄師",
        "note": null,
-       "t": null
+       "t": 1949
       },
       {
        "lang": "日文",
        "title": "IRIS OUT",
        "artist": "米津玄師",
        "note": null,
-       "t": null
+       "t": 2459
       },
       {
        "lang": "日文",
        "title": "革命道中",
        "artist": "アイナ・ジ・エンド",
        "note": null,
-       "t": null
+       "t": 2683
       },
       {
        "lang": "中文",
        "title": "含淚跳恰恰",
        "artist": "謝金燕",
        "note": null,
-       "t": null
+       "t": 2821
       },
       {
        "lang": "中文",
        "title": "孤獨的總和",
        "artist": "吳汶芳",
        "note": null,
-       "t": null
+       "t": 3129
+      },
+      {
+       "lang": "中文",
+       "title": "挪威的森林",
+       "artist": "伍佰",
+       "note": null,
+       "t": 3454
       },
       {
        "lang": "中文",
        "title": "買你",
        "artist": "魏如萱",
        "note": null,
-       "t": null
+       "t": 3825
       },
       {
        "lang": "中文",
        "title": "我在紐約打電話給你",
        "artist": "魏如萱",
        "note": null,
-       "t": null
+       "t": 4089
       },
       {
        "lang": "中文",
        "title": "開始懂了",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 4347
       },
       {
        "lang": "中文",
        "title": "我不難過",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 4727
       },
       {
        "lang": "中文",
        "title": "我懷念的",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 5111
       },
       {
        "lang": "中文",
        "title": "再會啦心愛的無緣的人",
        "artist": "施文彬",
        "note": null,
-       "t": null
+       "t": 5587
       }
-     ]
+     ],
+     "videoId": "Rt-E_RI0ffw"
     },
     {
      "date": "2025-12-26",
@@ -2018,8 +2345,7 @@ window.SITE_DATA = {
        "note": null,
        "t": null
       }
-     ],
-     "videoId": "Rt-E_RI0ffw"
+     ]
     }
    ]
   },
@@ -2293,28 +2619,28 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=G_5bOFykGPs",
    "videoId": "G_5bOFykGPs",
    "title": "Bのリベンジ - Cover by 閃亮三姐妹（真理果、幽李鈴、福栗 Fukuri）",
-   "credits": "☀︎ Credit \n歌手 Vocal｜真理果、幽李鈴、福栗 Fukuri\n混音 Mixing｜Perry\n母帶處理 Mastering｜Perry\n繪圖 illustration｜くへん\n影像特效 Motion Graphics｜sodicom"
+   "credits": "歌手 Vocal｜真理果、幽李鈴、福栗 Fukuri\n混音 Mixing｜Perry\n母帶處理 Mastering｜Perry\n繪圖 illustration｜くへん\n影像特效 Motion Graphics｜sodicom"
   },
   {
    "date": "2025-12-20",
    "url": "https://www.youtube.com/watch?v=HqAD0u-Q-Uk",
    "videoId": "HqAD0u-Q-Uk",
    "title": "ACT / 幽李鈴 (Cover)",
-   "credits": "Cᴏᴠᴇʀ Cʀᴇᴅɪᴛꜱ \nVocal｜幽李鈴 \nIllust ｜Aya \nRecording Engineer & Vocal edit｜ raxio \nMixing｜維尼 \nMotion Design｜Ayc"
+   "credits": "Vocal｜幽李鈴 \nIllust ｜Aya \nRecording Engineer & Vocal edit｜ raxio \nMixing｜維尼 \nMotion Design｜Ayc"
   },
   {
    "date": "2025-12-13",
    "url": "https://www.youtube.com/watch?v=QW_9qM7xpS8",
    "videoId": "QW_9qM7xpS8",
    "title": "BAD GUY / 幽李鈴 (Cover)",
-   "credits": "Cᴏᴠᴇʀ Cʀᴇᴅɪᴛꜱ\nVocal｜幽李鈴\nIllust ｜瑪莉布朗\nMixing / Recording Engineer ｜raxio\nMotion Design｜BASA\nAnimation｜U00"
+   "credits": "Vocal｜幽李鈴\nIllust ｜瑪莉布朗\nMixing / Recording Engineer ｜raxio\nMotion Design｜BASA\nAnimation｜U00"
   },
   {
    "date": "2025-12-11",
    "url": "https://www.youtube.com/watch?v=PZN1ns6OIyc",
    "videoId": "PZN1ns6OIyc",
    "title": "大笑之歌 / 幽李鈴 (紙片人翻唱)",
-   "credits": "製作人員名單\n歌唱/口白｜幽李鈴\n藝術設計 ｜忽田各\n音樂錄製 ｜凌潮\n動態設計 ｜阿康"
+   "credits": "歌唱/口白｜幽李鈴\n藝術設計 ｜忽田各\n音樂錄製 ｜凌潮\n動態設計 ｜阿康"
   }
  ],
  "shorts": [
@@ -2322,7 +2648,7 @@ window.SITE_DATA = {
    "date": "2026-12-02",
    "url": "https://www.youtube.com/shorts/NMIT-X7-JcI",
    "videoId": "NMIT-X7-JcI",
-   "title": "調查我的觀眾都花了多少錢在我身上？！",
+   "title": "調查我的觀眾都花了多少錢在我身上？！..",
    "duration": null
   },
   {
@@ -2929,6 +3255,27 @@ window.SITE_DATA = {
   }
  ],
  "videos": [
+  {
+   "date": "2025-12-20",
+   "url": "https://www.youtube.com/watch?v=d0N94cT487Y",
+   "videoId": "d0N94cT487Y",
+   "title": "【神回】直擊！醫院幽靈失蹤事件！",
+   "duration": "0:02:41"
+  },
+  {
+   "date": "2025-12-20",
+   "url": "https://www.youtube.com/watch?v=BH_IHRUDy_Q",
+   "videoId": "BH_IHRUDy_Q",
+   "title": "?????",
+   "duration": "0:00:27"
+  },
+  {
+   "date": "2025-12-20",
+   "url": "https://www.youtube.com/watch?v=y_6XDNwD-Ks",
+   "videoId": "y_6XDNwD-Ks",
+   "title": "【一人捉迷藏】恐怖！直播片段丟失！？",
+   "duration": "0:00:16"
+  },
   {
    "date": "2025-12-09",
    "url": "https://www.youtube.com/watch?v=jd0h91vnRxU",

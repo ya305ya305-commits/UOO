@@ -81,10 +81,10 @@ h2.sec::before{content:"";width:6px;height:20px;border-radius:3px;background:lin
 .g-vid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .g-short{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
-.linkcard{display:flex;flex-direction:column;gap:2px;padding:14px 16px;text-decoration:none;transition:transform .15s,border-color .15s}
+.linkcard{display:flex;flex-direction:column;justify-content:center;gap:2px;height:84px;padding:0 16px;text-decoration:none;transition:transform .15s,border-color .15s}
 .linkcard:hover{transform:translateY(-2px);border-color:var(--pink-2)}
 .linkcard small{color:var(--pink);font-weight:700;font-size:12.5px;letter-spacing:.04em}
-.linkcard span{font-weight:600;overflow-wrap:anywhere}
+.linkcard span{font-weight:600;line-height:1.4;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .fact{padding:16px}
 .fact small{display:block;color:var(--muted);font-size:13px}
@@ -387,7 +387,7 @@ pages.home = function(){
   frag.appendChild(h("h2",{class:"sec",text:"社群與連結"}));
   var gl = h("div",{class:"grid g-links"});
   P.links.forEach(function(l){
-    gl.appendChild(h("a", Object.assign({class:"card linkcard"}, ext(l.url)), h("small",{text:l.label}), h("span",{text:l.text})));
+    gl.appendChild(h("a", Object.assign({class:"card linkcard", title:l.label+"："+l.text}, ext(l.url)), h("small",{text:l.label}), h("span",{text:l.text})));
   });
   frag.appendChild(gl);
 
@@ -540,7 +540,7 @@ pages.songs = function(){
   }
   function draw(){
     clear(list);
-    var src = srcs[st.src], shown = 0, any = false;
+    var src = srcs[st.src], shown = 0, any = false, opened = false;
     src.sessions.forEach(function(ses){
       var songs = ses.songs.filter(function(g){
         return (st.lang==="全部"||g.lang===st.lang) && (!st.q || norm(g.title+" "+(g.artist||"")).indexOf(st.q) >= 0);
@@ -557,7 +557,7 @@ pages.songs = function(){
             g.lang ? h("span",{class:"lang",text:g.lang}) : null,
             (g.t != null && ses.videoId) ? h("button",{class:"mini-play",onclick:function(){ openVideo(ses.videoId, g.title+"｜"+(ses.stream||""), g.t); }},"▶ 播放") : null)));
       });
-      var open = !!(st.q || st.lang!=="全部" || src.sessions.length <= 4);
+      var open = !!(st.q || st.lang!=="全部" || !opened); opened = true;  // 搜尋/篩選時全部展開，否則只展開最新一場
       list.appendChild(h("details",{class:"card session", open:open},
         h("summary",null,
           ses.date ? h("span",{class:"s-date",text:fmtDate(ses.date)}) : null,
