@@ -68,8 +68,9 @@ h2.sec::before{content:"";width:6px;height:20px;border-radius:3px;background:lin
 .hero-text .kicker{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--pink);text-transform:uppercase}
 .hero-text h1{font-size:clamp(34px,6vw,56px);font-weight:900;margin:8px 0 6px;letter-spacing:.01em}
 .hero-text p{margin:0;color:#5a4d68}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.stat{background:rgba(255,255,255,.85);border:1px solid #f0d6e6;border-radius:14px;padding:10px 14px;min-width:116px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,172px));gap:10px;margin-top:22px}
+.stat{background:rgba(255,255,255,.85);border:1px solid #f0d6e6;border-radius:14px;padding:0 14px;min-width:116px}
+.stats .stat{height:68px;display:flex;flex-direction:column;justify-content:center}
 .stat b{display:block;font-size:20px;color:var(--pink);line-height:1.2}
 .stat span{font-size:12.5px;color:#6b5d79}
 .hero-img{padding:18px 22px 18px 0;background:transparent}
@@ -191,6 +192,7 @@ footer p{margin:2px 0}
 @media (max-width:720px){
   .hero-grid{grid-template-columns:1fr}
   .hero-text{padding:34px 26px 6px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .hero-img{padding:8px 18px 22px}
   .row{grid-template-columns:112px 1fr;gap:10px;padding:10px}
   .row.nothumb{grid-template-columns:1fr}
@@ -356,7 +358,7 @@ pages.home = function(){
     bdText = left === 0 ? "今天生日 🎂" : "還有 "+left+" 天";
   }
   var stats = h("div", {class:"stats"});
-  if(days) stats.appendChild(h("div",{class:"stat"}, h("b",{text:days+" 天"}), h("span",{text:"出道至今（"+fmtDate(P.debut)+"）"})));
+  if(days) stats.appendChild(h("div",{class:"stat"}, h("b",{text:days+" 天"}), h("span",{text:"出道 "+fmtDate(P.debut)})));
   if(bdText) stats.appendChild(h("div",{class:"stat"}, h("b",{text:bdText}), h("span",{text:"生日 "+P.birthday.replace("-","/")})));
   if(P.height) stats.appendChild(h("div",{class:"stat"}, h("b",{text:P.height}), h("span",{text:"身高"})));
   if(P.fanName) stats.appendChild(h("div",{class:"stat"}, h("b",{text:P.fanName}), h("span",{text:"粉絲名"})));
@@ -370,12 +372,7 @@ pages.home = function(){
     P.reference ? h("div",{class:"hero-img"}, h("img",{src:P.reference, alt:"角色三視圖"})) : null)));
 
   // quick numbers
-  var songTotal = 0; D.songSources.forEach(function(s){ s.sessions.forEach(function(x){ songTotal += x.songs.length; }); });
-  var qs = h("div",{class:"facts", style:"margin-top:18px"});
-  [["直播紀錄", D.streams.length+" 場", "streams"],["連動紀錄", D.collabs.length+" 場", "collabs"],["歌單", songTotal+" 首次", "songs"],["作品", (D.covers.length+D.shorts.length+D.videos.length)+" 支", "works"],["造型配件", D.gallery.length+" 款", "looks"]].forEach(function(q){
-    qs.appendChild(h("a",{class:"card fact", href:"#"+q[2], style:"text-decoration:none"}, h("small",{text:q[0]}), h("div",{text:q[1], style:"font-size:22px;color:var(--pink)"})));
-  });
-  frag.appendChild(qs);
+  // 首頁不顯示任何紀錄數量統計（依需求移除）
 
   if(P.highlights && P.highlights.length){
     frag.appendChild(h("h2",{class:"sec",text:"推薦影片"}));
