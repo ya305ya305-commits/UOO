@@ -212,6 +212,7 @@ footer p{margin:2px 0}
     <nav id="nav" aria-label="主要選單">
       <a href="#home" data-p="home">首頁</a>
       <a href="#streams" data-p="streams">直播紀錄</a>
+      <a href="#collabs" data-p="collabs">連動紀錄</a>
       <a href="#songs" data-p="songs">歌單</a>
       <a href="#works" data-p="works">作品</a>
       <a href="#looks" data-p="looks">造型配件</a>
@@ -371,7 +372,7 @@ pages.home = function(){
   // quick numbers
   var songTotal = 0; D.songSources.forEach(function(s){ s.sessions.forEach(function(x){ songTotal += x.songs.length; }); });
   var qs = h("div",{class:"facts", style:"margin-top:18px"});
-  [["直播紀錄", D.streams.length+" 場", "streams"],["歌單", songTotal+" 首次", "songs"],["翻唱 / 短影音", (D.covers.length+D.shorts.length)+" 支", "works"],["造型配件", D.gallery.length+" 款", "looks"]].forEach(function(q){
+  [["直播紀錄", D.streams.length+" 場", "streams"],["連動紀錄", D.collabs.length+" 場", "collabs"],["歌單", songTotal+" 首次", "songs"],["作品", (D.covers.length+D.shorts.length+D.videos.length)+" 支", "works"],["造型配件", D.gallery.length+" 款", "looks"]].forEach(function(q){
     qs.appendChild(h("a",{class:"card fact", href:"#"+q[2], style:"text-decoration:none"}, h("small",{text:q[0]}), h("div",{text:q[1], style:"font-size:22px;color:var(--pink)"})));
   });
   frag.appendChild(qs);
@@ -456,6 +457,49 @@ pages.streams = function(){
   return frag;
 };
 
+pages.collabs = function(){
+  var frag = document.createDocumentFragment();
+  var st = {ch:"全部", q:""};
+  frag.appendChild(h("h1",{class:"page-title",text:"連動紀錄"}));
+  frag.appendChild(h("p",{class:"lead",text:"和其他實況主一起的直播。可依開台頻道或關鍵字查找。"}));
+  var tally = {}; D.collabs.forEach(function(c){ if(c.channel) tally[c.channel] = (tally[c.channel]||0)+1; });
+  var chans = Object.keys(tally).filter(function(k){ return tally[k] >= 2; }).sort(function(a,b){ return tally[b]-tally[a]; });
+  var chBar = h("div",{class:"chips"}), list = h("div"), count = h("p",{class:"count"});
+  var input = h("input",{type:"search", placeholder:"搜尋頻道或標題…", "aria-label":"搜尋連動", oninput:function(){ st.q = norm(this.value); draw(); }});
+  frag.appendChild(h("div",{class:"toolbar"}, chans.length ? chBar : null, h("div",{class:"search"}, input)));
+  frag.appendChild(count); frag.appendChild(list);
+  function bar(){
+    clear(chBar);
+    [["全部", D.collabs.length]].concat(chans.map(function(k){ return [k, tally[k]]; })).forEach(function(it){
+      chBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.ch===it[0]), onclick:function(){ st.ch=it[0]; bar(); draw(); }}, it[0], h("em",{text:it[1]})));
+    });
+  }
+  function draw(){
+    clear(list);
+    var items = D.collabs.filter(function(c){
+      return (st.ch==="全部"||c.channel===st.ch) && (!st.q || norm([c.channel,c.title].join(" ")).indexOf(st.q) >= 0);
+    }).sort(function(a,b){ return (a.date||"") < (b.date||"") ? 1 : (a.date||"") > (b.date||"") ? -1 : 0; });
+    count.textContent = "共 "+items.length+" 場";
+    if(!items.length){ list.appendChild(h("div",{class:"empty",text:"沒有符合的連動紀錄。"})); return; }
+    var month = "";
+    items.forEach(function(c){
+      var d = parseDate(c.date), m = d ? d.getFullYear()+" 年 "+(d.getMonth()+1)+" 月" : "";
+      if(m !== month){ month = m; list.appendChild(h("div",{class:"month",text:m})); }
+      var info = h("div",null,
+        h("div",{class:"badges"},
+          c.channel ? h("span",{class:"badge type",text:c.channel}) : null,
+          h("span",{class:"meta",style:"margin:0",text:[fmtDate(c.date,true), c.start, c.duration ? "直播 "+c.duration : ""].filter(Boolean).join(" · ")})),
+        h("h3",{text:c.title||""}),
+        h("div",{class:"actions"},
+          c.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(c.videoId, c.title); }},"▶ 播放") : null,
+          c.url ? h("a", Object.assign({class:"btn"}, ext(c.url)), "開啟連結 ↗") : h("span",{class:"note",text:"無影片連結"})));
+      list.appendChild(h("article",{class:"card row"+(c.videoId?"":" nothumb")}, c.videoId ? thumbBox(c.videoId, null, false) : null, info));
+    });
+  }
+  bar(); draw();
+  return frag;
+};
+
 pages.songs = function(){
   var frag = document.createDocumentFragment();
   var srcs = D.songSources;
@@ -532,7 +576,7 @@ pages.songs = function(){
 pages.works = function(){
   var frag = document.createDocumentFragment();
   frag.appendChild(h("h1",{class:"page-title",text:"作品"}));
-  frag.appendChild(h("p",{class:"lead",text:"翻唱、短影音、官方影片與連動。"}));
+  frag.appendChild(h("p",{class:"lead",text:"翻唱、短影音與官方影片。"}));
   function sec(title, arr, mk, cls){
     if(!arr.length) return;
     frag.appendChild(h("h2",{class:"sec",text:title}));
@@ -541,7 +585,6 @@ pages.works = function(){
   function byDate(a){ return a.slice().sort(function(x,y){ return (y.date||"") > (x.date||"") ? 1 : -1; }); }
   sec("Cover 翻唱", byDate(D.covers), function(v){ return videoCard(v,{credits:v.credits}); }, "g-vid");
   sec("官方影片", byDate(D.videos), function(v){ return videoCard(v); }, "g-vid");
-  sec("連動紀錄", byDate(D.collabs), function(v){ return videoCard(v,{extra:v.channel}); }, "g-vid");
   sec("Shorts 短影音", byDate(D.shorts), function(v){ return videoCard(v,{short:true}); }, "g-short");
   return frag;
 };
@@ -570,7 +613,7 @@ function route(){
   });
   clear(app); app.appendChild(pages[p]());
   window.scrollTo(0,0);
-  var titles = {home:"", streams:"直播紀錄 · ", songs:"歌單 · ", works:"作品 · ", looks:"造型配件 · "};
+  var titles = {home:"", streams:"直播紀錄 · ", collabs:"連動紀錄 · ", songs:"歌單 · ", works:"作品 · ", looks:"造型配件 · "};
   document.title = titles[p] + (D.profile.name||"").replace(/\.$/,"") + " 資料站";
 }
 window.addEventListener("hashchange", route);
