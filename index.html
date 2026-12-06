@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>幽李鈴 Uririn 資料站</title>
+<meta name="description" content="幽李鈴 Uririn 的直播紀錄、歌單、翻唱、短影音與造型配件整理。">
+<meta property="og:title" content="幽李鈴 Uririn 資料站">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<style>
+:root{
+  --pink:#e8247f; --pink-2:#ff5aa8; --pink-soft:#ffe6f2;
+  --ink:#2a1f35; --muted:#766b84; --line:#eadff0;
+  --bg:#fbf8fd; --card:#ffffff; --chip:#f3edf8;
+  --sky:#dff1f6; --lav:#ece6f6;
+  --shadow:0 1px 2px rgba(42,31,53,.06),0 8px 24px -12px rgba(42,31,53,.18);
+  --r:16px;
+  --font:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --pink:#ff63a9; --pink-2:#ff8cc0; --pink-soft:#3a1f2f;
+    --ink:#f2ebf8; --muted:#a699b4; --line:#3a2f47;
+    --bg:#17121d; --card:#201a29; --chip:#2b2336; --sky:#1d2b33; --lav:#2a2236;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"]{
+  --pink:#ff63a9; --pink-2:#ff8cc0; --pink-soft:#3a1f2f;
+  --ink:#f2ebf8; --muted:#a699b4; --line:#3a2f47;
+  --bg:#17121d; --card:#201a29; --chip:#2b2336; --sky:#1d2b33; --lav:#2a2236;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--font);-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink-2);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:56px}
+.brand{font-weight:800;letter-spacing:.02em;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.brand i{width:10px;height:10px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px var(--pink-soft)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav::-webkit-scrollbar{display:none}
+nav a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:600;font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="page"]{background:var(--pink);color:#fff}
+
+main{padding:28px 0 72px;min-height:70vh}
+h1,h2,h3{line-height:1.25;margin:0}
+h2.sec{font-size:20px;margin:36px 0 14px;display:flex;align-items:center;gap:10px}
+h2.sec::before{content:"";width:6px;height:20px;border-radius:3px;background:linear-gradient(var(--pink-2),var(--pink))}
+.lead{color:var(--muted);margin:6px 0 0}
+.page-title{font-size:28px;font-weight:800}
+
+/* ---------- hero ---------- */
+.hero{position:relative;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,#fff 0%,var(--lav) 55%,var(--sky) 100%);border:1px solid var(--line);box-shadow:var(--shadow)}
+:root[data-theme="dark"] .hero,:root:not([data-theme="light"]) .hero{--hero-img-bg:#fff}
+.hero::after{content:"";position:absolute;inset:10px;border:2px solid var(--pink);border-radius:16px;pointer-events:none;opacity:.55}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:8px;align-items:center}
+.hero-text{padding:44px 36px 44px 44px;color:#2a1f35}
+.hero-text .kicker{font-size:13px;font-weight:700;letter-spacing:.18em;color:var(--pink);text-transform:uppercase}
+.hero-text h1{font-size:clamp(34px,6vw,56px);font-weight:900;margin:8px 0 6px;letter-spacing:.01em}
+.hero-text p{margin:0;color:#5a4d68}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stat{background:rgba(255,255,255,.85);border:1px solid #f0d6e6;border-radius:14px;padding:10px 14px;min-width:116px}
+.stat b{display:block;font-size:20px;color:var(--pink);line-height:1.2}
+.stat span{font-size:12.5px;color:#6b5d79}
+.hero-img{padding:18px 22px 18px 0;background:transparent}
+.hero-img img{width:100%;height:auto;border-radius:12px;background:#fff}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:14px}
+.g-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.g-vid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.g-short{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.linkcard{display:flex;flex-direction:column;gap:2px;padding:14px 16px;text-decoration:none;transition:transform .15s,border-color .15s}
+.linkcard:hover{transform:translateY(-2px);border-color:var(--pink-2)}
+.linkcard small{color:var(--pink);font-weight:700;font-size:12.5px;letter-spacing:.04em}
+.linkcard span{font-weight:600;overflow-wrap:anywhere}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.fact{padding:16px}
+.fact small{display:block;color:var(--muted);font-size:13px}
+.fact div{font-weight:700;margin-top:2px;white-space:pre-line;overflow-wrap:anywhere}
+.fact a{text-decoration-color:var(--pink-2);text-underline-offset:3px}
+
+.vcard{display:flex;flex-direction:column;overflow:hidden;text-align:left;padding:0;width:100%}
+button.vcard{cursor:pointer}
+.thumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--lav),var(--sky));overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb .play{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;box-shadow:0 4px 12px rgba(232,36,127,.5);font-size:14px;padding-left:2px}
+.thumb .dur{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font-size:12px;padding:1px 7px;border-radius:6px;font-variant-numeric:tabular-nums}
+.vcard.short .thumb{aspect-ratio:9/16}
+.vbody{padding:12px 14px 14px}
+.vbody h3{font-size:15px;font-weight:700;line-height:1.45}
+.meta{color:var(--muted);font-size:13px;margin-top:4px;font-variant-numeric:tabular-nums}
+details.credits{margin-top:8px;font-size:13px;color:var(--muted)}
+details.credits summary{cursor:pointer;color:var(--pink);font-weight:600}
+details.credits pre{white-space:pre-wrap;font:inherit;margin:6px 0 0}
+
+/* ---------- toolbar / chips ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600;color:var(--muted)}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.chip em{font-style:normal;opacity:.7;margin-left:4px;font-weight:500}
+.search{flex:1 1 220px;max-width:340px;margin-left:auto;position:relative}
+.search input{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px 8px 38px;font:inherit}
+.search::before{content:"";position:absolute;left:14px;top:50%;width:11px;height:11px;border:2px solid var(--muted);border-radius:50%;transform:translateY(-62%)}
+.search::after{content:"";position:absolute;left:25px;top:calc(50% + 4px);width:6px;height:2px;background:var(--muted);transform:rotate(45deg)}
+.count{color:var(--muted);font-size:14px;margin:6px 2px 0}
+
+/* ---------- stream list ---------- */
+.month{position:sticky;top:56px;z-index:5;background:var(--bg);font-weight:800;font-size:15px;color:var(--muted);padding:18px 2px 8px;letter-spacing:.04em}
+.row{display:grid;grid-template-columns:168px 1fr;gap:14px;padding:12px;margin-bottom:10px;align-items:start}
+.row.nothumb{grid-template-columns:1fr}
+.row .thumb{border-radius:10px}
+.row h3{font-size:16px;font-weight:700}
+.badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+.badge{font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.badge.type{background:var(--pink-soft);color:var(--pink)}
+.badge.p::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:currentColor}
+.badge.yt{color:#d6193a}.badge.tw{color:#8a3ffc}
+.row .desc{margin:6px 0 0;color:var(--muted);font-size:14px}
+.row .actions{margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;text-decoration:none}
+.btn:hover{border-color:var(--pink-2);color:var(--pink)}
+.btn.primary{background:var(--pink);color:#fff;border-color:var(--pink)}
+.btn.primary:hover{color:#fff;filter:brightness(1.06)}
+.note{color:var(--muted);font-size:13px}
+
+/* ---------- songs ---------- */
+.song-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.song-stats .stat{background:var(--card);border-color:var(--line);color:var(--ink)}
+.song-stats .stat span{color:var(--muted)}
+.top-songs{margin-top:14px;color:var(--muted);font-size:14px}
+.top-songs b{color:var(--ink)}
+details.session{margin-top:14px;overflow:hidden}
+details.session>summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+details.session>summary::-webkit-details-marker{display:none}
+details.session>summary::after{content:"＋";margin-left:auto;color:var(--pink);font-weight:800}
+details.session[open]>summary::after{content:"－"}
+.s-date{font-weight:800;font-variant-numeric:tabular-nums;color:var(--pink)}
+.s-title{font-weight:700}
+.s-n{color:var(--muted);font-size:13px}
+.songs{list-style:none;margin:0;padding:0 8px 10px}
+.songs li{display:grid;grid-template-columns:2.2em 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:10px}
+.songs li:nth-child(odd){background:color-mix(in srgb,var(--chip) 55%,transparent)}
+.songs .no{color:var(--muted);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+.songs .ti{font-weight:600;overflow-wrap:anywhere}
+.songs .ar{color:var(--muted);font-weight:400;font-size:14px;margin-left:8px}
+.lang{font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--sky);color:#2d6a78;white-space:nowrap}
+:root[data-theme="dark"] .lang{color:#8fd3e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lang{color:#8fd3e0}}
+.mini-play{border:0;background:var(--pink);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700}
+
+.empty{padding:40px 20px;text-align:center;color:var(--muted);border:2px dashed var(--line);border-radius:var(--r);margin-top:18px}
+
+/* ---------- looks ---------- */
+.looks{columns:3 220px;column-gap:14px;margin-top:18px}
+.look{break-inside:avoid;margin:0 0 14px;padding:0;display:block;width:100%;overflow:hidden;text-align:left}
+.look img{width:100%;height:auto;transition:transform .3s}
+.look:hover img{transform:scale(1.03)}
+.look .imgbox{overflow:hidden;background:var(--lav)}
+.look figcaption,.look .cap{padding:8px 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ---------- dialogs ---------- */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:#fff}
+dialog::backdrop{background:rgba(20,12,28,.78);backdrop-filter:blur(3px)}
+.dlg{height:100%;display:grid;place-items:center;padding:16px}
+.dlg-box{width:min(960px,100%);position:relative}
+.dlg-x{position:absolute;right:0;top:-44px;border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;width:36px;height:36px;font-size:18px}
+.dlg-x:hover{background:var(--pink)}
+.frame{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
+.frame iframe{width:100%;height:100%;border:0}
+.dlg-bar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:10px;font-size:14px;flex-wrap:wrap}
+.dlg-bar a{color:#fff}
+#lbimg{max-height:80vh;margin:0 auto;border-radius:12px;background:#fff}
+
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;padding:26px 0 40px}
+footer p{margin:2px 0}
+
+@media (max-width:720px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-text{padding:34px 26px 6px}
+  .hero-img{padding:8px 18px 22px}
+  .row{grid-template-columns:112px 1fr;gap:10px;padding:10px}
+  .row.nothumb{grid-template-columns:1fr}
+  .row h3{font-size:15px}
+  .top .wrap{gap:8px}
+  .brand span{display:none}
+  .month{top:56px}
+  .songs li{grid-template-columns:1.8em 1fr auto}
+  .search{max-width:none;margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home"><i></i><span id="brandName">幽李鈴 Uririn</span></a>
+    <nav id="nav" aria-label="主要選單">
+      <a href="#home" data-p="home">首頁</a>
+      <a href="#streams" data-p="streams">直播紀錄</a>
+      <a href="#songs" data-p="songs">歌單</a>
+      <a href="#works" data-p="works">作品</a>
+      <a href="#looks" data-p="looks">造型配件</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app" aria-live="polite">
+  <p class="lead">正在讀取資料…</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p id="foot1">本站為粉絲整理,並非本人經營,僅供交流。</p>
+    <p>影片、圖片與歌曲的著作權皆屬各權利人所有。</p>
+    <p id="foot2"></p>
+  </div>
+</footer>
+
+<dialog id="player" aria-label="影片播放">
+  <div class="dlg" data-close>
+    <div class="dlg-box">
+      <button class="dlg-x" data-close aria-label="關閉">✕</button>
+      <div class="frame"><iframe id="pframe" title="YouTube 播放器" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="dlg-bar"><span id="ptitle"></span><a id="pyt" target="_blank" rel="noopener">在 YouTube 開啟 ↗</a></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="lightbox" aria-label="圖片檢視">
+  <div class="dlg" data-close>
+    <div class="dlg-box" style="width:min(820px,100%);text-align:center">
+      <button class="dlg-x" data-close aria-label="關閉">✕</button>
+      <img id="lbimg" alt="">
+      <div class="dlg-bar" style="justify-content:center"><span id="lbcap"></span></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+var D = window.SITE_DATA;
+var app = document.getElementById("app");
+if(!D){ app.innerHTML = "<p class='empty'>找不到 data.js,請確認它和 index.html 放在同一個資料夾。</p>"; return; }
+
+/* ---------- helpers ---------- */
+function h(tag, props){
+  var el = document.createElement(tag);
+  props = props || {};
+  for(var k in props){
+    var v = props[k];
+    if(v == null || v === false) continue;
+    if(k === "class") el.className = v;
+    else if(k === "text") el.textContent = v;
+    else if(k.slice(0,2) === "on") el.addEventListener(k.slice(2), v);
+    else if(k === "href") el.setAttribute("href", safeUrl(v));
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for(var i=2;i<arguments.length;i++) add(el, arguments[i]);
+  return el;
+}
+function add(el, c){
+  if(c == null || c === false) return;
+  if(Array.isArray(c)) c.forEach(function(x){ add(el, x); });
+  else el.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+}
+function safeUrl(u){ return /^https?:\/\//i.test(u || "") ? u : "#"; }
+function ext(u){ return {href:u, target:"_blank", rel:"noopener noreferrer"}; }
+var WD = ["日","一","二","三","四","五","六"];
+function parseDate(s){ var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s||""); return m ? new Date(+m[1], +m[2]-1, +m[3]) : null; }
+function fmtDate(s, wd){
+  var d = parseDate(s); if(!d) return "";
+  return d.getFullYear()+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+String(d.getDate()).padStart(2,"0") + (wd ? "（"+WD[d.getDay()]+"）" : "");
+}
+function ytThumb(id){ return "https://i.ytimg.com/vi/"+id+"/mqdefault.jpg"; }
+function norm(s){ return (s||"").toLowerCase().replace(/\s+/g," ").trim(); }
+function clear(el){ while(el.firstChild) el.removeChild(el.firstChild); }
+
+/* ---------- player / lightbox ---------- */
+var player = document.getElementById("player"), pframe = document.getElementById("pframe");
+function openVideo(id, title, start){
+  var q = "autoplay=1&rel=0" + (start ? "&start="+start : "");
+  pframe.src = "https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?"+q;
+  document.getElementById("ptitle").textContent = title || "";
+  document.getElementById("pyt").href = "https://www.youtube.com/watch?v="+encodeURIComponent(id)+(start?"&t="+start+"s":"");
+  if(!player.open) player.showModal();
+}
+player.addEventListener("close", function(){ pframe.src = "about:blank"; });
+var lb = document.getElementById("lightbox");
+function openImage(src, cap){
+  var i = document.getElementById("lbimg"); i.src = src; i.alt = cap || "";
+  document.getElementById("lbcap").textContent = cap || "";
+  lb.showModal();
+}
+[player, lb].forEach(function(dlg){
+  dlg.addEventListener("click", function(e){
+    if(e.target.hasAttribute && e.target.hasAttribute("data-close")) dlg.close();
+  });
+});
+
+/* ---------- shared pieces ---------- */
+function thumbBox(id, dur, playable){
+  var img = h("img", {src: ytThumb(id), alt:"", loading:"lazy", onerror:function(){ this.style.display="none"; }});
+  return h("div", {class:"thumb"}, img,
+    dur ? h("span", {class:"dur", text:dur.replace(/^0:/,"")}) : null,
+    playable ? h("span", {class:"play", "aria-hidden":"true", text:"▶"}) : null);
+}
+function videoCard(v, opts){
+  opts = opts || {};
+  var body = h("div", {class:"vbody"},
+    h("h3", {text:v.title}),
+    h("div", {class:"meta", text:[fmtDate(v.date), opts.extra].filter(Boolean).join(" · ")}),
+    opts.credits ? h("details", {class:"credits"}, h("summary", {text:"製作名單"}), h("pre", {text:opts.credits})) : null
+  );
+  var cls = "card vcard" + (opts.short ? " short" : "");
+  if(v.videoId){
+    var wrap = h("div", {class:cls});
+    var btn = h("button", {class:"vcard", style:"all:unset;display:block;cursor:pointer;width:100%", "aria-label":"播放："+v.title, onclick:function(){ openVideo(v.videoId, v.title); }},
+      thumbBox(v.videoId, v.duration, true));
+    wrap.appendChild(btn); wrap.appendChild(body);
+    return wrap;
+  }
+  return h("div", {class:cls}, body);
+}
+
+/* ---------- pages ---------- */
+var pages = {};
+
+pages.home = function(){
+  var P = D.profile, frag = document.createDocumentFragment();
+  var today = new Date(); today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  var debut = parseDate(P.debut);
+  var days = debut ? Math.round((today - debut)/864e5) + 1 : null;
+  var bm = /^(\d{2})-(\d{2})$/.exec(P.birthday||""), bdText = null;
+  if(bm){
+    var next = new Date(today.getFullYear(), +bm[1]-1, +bm[2]);
+    if(next < today) next = new Date(today.getFullYear()+1, +bm[1]-1, +bm[2]);
+    var left = Math.round((next - today)/864e5);
+    bdText = left === 0 ? "今天生日 🎂" : "還有 "+left+" 天";
+  }
+  var stats = h("div", {class:"stats"});
+  if(days) stats.appendChild(h("div",{class:"stat"}, h("b",{text:days+" 天"}), h("span",{text:"出道至今（"+fmtDate(P.debut)+"）"})));
+  if(bdText) stats.appendChild(h("div",{class:"stat"}, h("b",{text:bdText}), h("span",{text:"生日 "+P.birthday.replace("-","/")})));
+  if(P.height) stats.appendChild(h("div",{class:"stat"}, h("b",{text:P.height}), h("span",{text:"身高"})));
+  if(P.fanName) stats.appendChild(h("div",{class:"stat"}, h("b",{text:P.fanName}), h("span",{text:"粉絲名"})));
+
+  frag.appendChild(h("section", {class:"hero"}, h("div",{class:"hero-grid"},
+    h("div",{class:"hero-text"},
+      h("div",{class:"kicker",text:"Fan-made archive"}),
+      h("h1",{text:(P.name||"").replace(/\.$/,"")}),
+      h("p",{text:"直播紀錄、歌單、翻唱、短影音與造型配件整理"}),
+      stats),
+    P.reference ? h("div",{class:"hero-img"}, h("img",{src:P.reference, alt:"角色三視圖"})) : null)));
+
+  // quick numbers
+  var songTotal = 0; D.songSources.forEach(function(s){ s.sessions.forEach(function(x){ songTotal += x.songs.length; }); });
+  var qs = h("div",{class:"facts", style:"margin-top:18px"});
+  [["直播紀錄", D.streams.length+" 場", "streams"],["歌單", songTotal+" 首次", "songs"],["翻唱 / 短影音", (D.covers.length+D.shorts.length)+" 支", "works"],["造型配件", D.gallery.length+" 款", "looks"]].forEach(function(q){
+    qs.appendChild(h("a",{class:"card fact", href:"#"+q[2], style:"text-decoration:none"}, h("small",{text:q[0]}), h("div",{text:q[1], style:"font-size:22px;color:var(--pink)"})));
+  });
+  frag.appendChild(qs);
+
+  if(P.highlights && P.highlights.length){
+    frag.appendChild(h("h2",{class:"sec",text:"推薦影片"}));
+    var g = h("div",{class:"grid g-vid"});
+    P.highlights.forEach(function(v){ g.appendChild(videoCard({title:v.title, videoId:v.videoId, url:v.url})); });
+    frag.appendChild(g);
+  }
+
+  frag.appendChild(h("h2",{class:"sec",text:"社群與連結"}));
+  var gl = h("div",{class:"grid g-links"});
+  P.links.forEach(function(l){
+    gl.appendChild(h("a", Object.assign({class:"card linkcard"}, ext(l.url)), h("small",{text:l.label}), h("span",{text:l.text})));
+  });
+  frag.appendChild(gl);
+
+  frag.appendChild(h("h2",{class:"sec",text:"關於"}));
+  var f = h("div",{class:"facts"});
+  function fact(label, node){ f.appendChild(h("div",{class:"card fact"}, h("small",{text:label}), h("div",null,node))); }
+  if(P.illustrator && P.illustrator.name) fact("形象設計 Illustrator", P.illustrator.url ? h("a", ext(P.illustrator.url), P.illustrator.name) : P.illustrator.name);
+  if(P.modeler && P.modeler.name) fact("Live2D 模型師", P.modeler.url ? h("a", ext(P.modeler.url), P.modeler.name) : P.modeler.name);
+  if(P.hashtags) fact("主題標籤 Hashtag", P.hashtags);
+  frag.appendChild(f);
+  return frag;
+};
+
+pages.streams = function(){
+  var frag = document.createDocumentFragment();
+  var st = {type:"全部", plat:"全部", q:""};
+  frag.appendChild(h("h1",{class:"page-title",text:"直播紀錄"}));
+  frag.appendChild(h("p",{class:"lead",text:"依類型、平台或關鍵字查找。YouTube 直播可直接在頁面內播放。"}));
+
+  function counts(key){
+    var m = {}; D.streams.forEach(function(s){ var k = s[key]; if(k) m[k] = (m[k]||0)+1; });
+    return Object.keys(m).sort(function(a,b){ return m[b]-m[a]; }).map(function(k){ return [k, m[k]]; });
+  }
+  var typeBar = h("div",{class:"chips"}), platBar = h("div",{class:"chips"});
+  var list = h("div"), count = h("p",{class:"count"});
+  function chipBar(bar, items, key){
+    clear(bar);
+    [["全部", D.streams.length]].concat(items).forEach(function(it){
+      bar.appendChild(h("button",{class:"chip","aria-pressed":String(st[key]===it[0]), onclick:function(){ st[key]=it[0]; chipBar(typeBar,counts("type"),"type"); chipBar(platBar,counts("platform"),"plat"); draw(); }}, it[0], h("em",{text:it[1]})));
+    });
+  }
+  var input = h("input",{type:"search", placeholder:"搜尋標題、簡介…", "aria-label":"搜尋直播", oninput:function(){ st.q = norm(this.value); draw(); }});
+  frag.appendChild(h("div",{class:"toolbar"}, platBar, h("div",{class:"search"}, input)));
+  frag.appendChild(h("div",{class:"toolbar", style:"margin-top:4px"}, typeBar));
+  frag.appendChild(count); frag.appendChild(list);
+
+  function draw(){
+    clear(list);
+    var items = D.streams.filter(function(s){
+      return (st.type==="全部"||s.type===st.type) && (st.plat==="全部"||s.platform===st.plat) &&
+        (!st.q || norm([s.title,s.desc,s.type].join(" ")).indexOf(st.q) >= 0);
+    }).sort(function(a,b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    count.textContent = "共 "+items.length+" 場";
+    if(!items.length){ list.appendChild(h("div",{class:"empty",text:"沒有符合的直播。"})); return; }
+    var month = "";
+    items.forEach(function(s){
+      var d = parseDate(s.date), m = d ? d.getFullYear()+" 年 "+(d.getMonth()+1)+" 月" : "";
+      if(m !== month){ month = m; list.appendChild(h("div",{class:"month",text:m})); }
+      var plat = s.platform || "";
+      var badges = h("div",{class:"badges"},
+        s.type ? h("span",{class:"badge type",text:s.type}) : null,
+        plat ? h("span",{class:"badge p "+(plat==="YouTube"?"yt":plat==="Twitch"?"tw":""),text:plat}) : null,
+        h("span",{class:"meta",style:"margin:0",text:[fmtDate(s.date,true), s.start, s.duration ? "直播 "+s.duration : ""].filter(Boolean).join(" · ")}));
+      var info = h("div",null, badges, h("h3",{text:s.title||""}),
+        s.desc ? h("p",{class:"desc",text:s.desc}) : null,
+        h("div",{class:"actions"},
+          s.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(s.videoId, s.title); }},"▶ 播放") : null,
+          s.url ? h("a", Object.assign({class:"btn"}, ext(s.url)), "開啟連結 ↗") : null,
+          !s.url ? h("span",{class:"note",text: plat==="Twitch" ? "Twitch 直播（無影片連結）" : "無影片連結"}) : null));
+      var row = h("article",{class:"card row"+(s.videoId?"":" nothumb")}, s.videoId ? thumbBox(s.videoId, null, false) : null, info);
+      list.appendChild(row);
+    });
+  }
+  chipBar(platBar, counts("platform"), "plat");
+  chipBar(typeBar, counts("type"), "type");
+  draw();
+  return frag;
+};
+
+pages.songs = function(){
+  var frag = document.createDocumentFragment();
+  var srcs = D.songSources;
+  var firstFull = 0; for(var i=0;i<srcs.length;i++){ if(srcs[i].sessions.some(function(s){return s.songs.length;})){ firstFull = i; break; } }
+  var st = {src:firstFull, lang:"全部", q:""};
+
+  var total = 0, tally = {}, uniq = {};
+  srcs.forEach(function(s){ s.sessions.forEach(function(x){ x.songs.forEach(function(g){
+    total++; var k = norm(g.title); uniq[k] = 1; tally[k] = tally[k] || {n:0,t:g.title,a:g.artist}; tally[k].n++;
+  }); }); });
+  var top = Object.keys(tally).map(function(k){ return tally[k]; }).filter(function(x){return x.n>=2;}).sort(function(a,b){ return b.n-a.n; }).slice(0,6);
+
+  frag.appendChild(h("h1",{class:"page-title",text:"歌單"}));
+  frag.appendChild(h("p",{class:"lead",text:"唱過的歌，依來源、語言或關鍵字查找。"}));
+  frag.appendChild(h("div",{class:"song-stats"},
+    h("div",{class:"stat"}, h("b",{text:total}), h("span",{text:"總演唱次數"})),
+    h("div",{class:"stat"}, h("b",{text:Object.keys(uniq).length}), h("span",{text:"不重複歌曲"}))));
+  if(top.length) frag.appendChild(h("p",{class:"top-songs"}, "最常唱：", top.map(function(x,i){ return [i?"、":"", h("b",{text:x.t}), " ×"+x.n]; })));
+
+  var srcBar = h("div",{class:"chips"}), langBar = h("div",{class:"chips"}), list = h("div"), count = h("p",{class:"count"});
+  var input = h("input",{type:"search", placeholder:"搜尋歌名或歌手…", "aria-label":"搜尋歌曲", oninput:function(){ st.q = norm(this.value); draw(); }});
+  frag.appendChild(h("div",{class:"toolbar"}, srcBar, h("div",{class:"search"}, input)));
+  frag.appendChild(h("div",{class:"toolbar",style:"margin-top:4px"}, langBar));
+  frag.appendChild(count); frag.appendChild(list);
+
+  function srcCount(s){ return s.sessions.reduce(function(n,x){ return n + x.songs.length; }, 0); }
+  function bars(){
+    clear(srcBar);
+    srcs.forEach(function(s,i){
+      srcBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.src===i), onclick:function(){ st.src=i; st.lang="全部"; bars(); draw(); }}, s.name, h("em",{text:srcCount(s)})));
+    });
+    clear(langBar);
+    var m = {}; srcs[st.src].sessions.forEach(function(x){ x.songs.forEach(function(g){ if(g.lang) m[g.lang]=(m[g.lang]||0)+1; }); });
+    var langs = Object.keys(m).sort(function(a,b){ return m[b]-m[a]; });
+    if(langs.length > 1) ["全部"].concat(langs).forEach(function(l){
+      langBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.lang===l), onclick:function(){ st.lang=l; bars(); draw(); }}, l, l==="全部"?null:h("em",{text:m[l]})));
+    });
+  }
+  function draw(){
+    clear(list);
+    var src = srcs[st.src], shown = 0, any = false;
+    src.sessions.forEach(function(ses){
+      var songs = ses.songs.filter(function(g){
+        return (st.lang==="全部"||g.lang===st.lang) && (!st.q || norm(g.title+" "+(g.artist||"")).indexOf(st.q) >= 0);
+      });
+      if(!ses.songs.length) return; any = true;
+      if(!songs.length) return;
+      shown += songs.length;
+      var ul = h("ul",{class:"songs"});
+      songs.forEach(function(g,i){
+        ul.appendChild(h("li",null,
+          h("span",{class:"no",text:i+1}),
+          h("span",{class:"ti"}, g.title, g.artist ? h("span",{class:"ar",text:g.artist}) : null, g.note ? h("span",{class:"ar",text:"（"+g.note+"）"}) : null),
+          h("span",{style:"display:flex;gap:8px;align-items:center"},
+            g.lang ? h("span",{class:"lang",text:g.lang}) : null,
+            (g.t != null && ses.videoId) ? h("button",{class:"mini-play",onclick:function(){ openVideo(ses.videoId, g.title+"｜"+(ses.stream||""), g.t); }},"▶ 播放") : null)));
+      });
+      var open = !!(st.q || st.lang!=="全部" || src.sessions.length <= 4);
+      list.appendChild(h("details",{class:"card session", open:open},
+        h("summary",null,
+          ses.date ? h("span",{class:"s-date",text:fmtDate(ses.date)}) : null,
+          h("span",{class:"s-title",text: ses.stream || (ses.date ? "" : src.name+"歌單")}),
+          h("span",{class:"s-n",text:songs.length+" 首"})),
+        ul));
+    });
+    count.textContent = any ? "顯示 "+shown+" 首" : "";
+    if(!any) list.appendChild(h("div",{class:"empty",text:"「"+srcs[st.src].name+"」在 Excel 裡還沒有歌曲資料。"}));
+    else if(!shown) list.appendChild(h("div",{class:"empty",text:"沒有符合的歌曲。"}));
+  }
+  bars(); draw();
+  return frag;
+};
+
+pages.works = function(){
+  var frag = document.createDocumentFragment();
+  frag.appendChild(h("h1",{class:"page-title",text:"作品"}));
+  frag.appendChild(h("p",{class:"lead",text:"翻唱、短影音、官方影片與連動。"}));
+  function sec(title, arr, mk, cls){
+    if(!arr.length) return;
+    frag.appendChild(h("h2",{class:"sec",text:title}));
+    var g = h("div",{class:"grid "+cls}); arr.forEach(function(x){ g.appendChild(mk(x)); }); frag.appendChild(g);
+  }
+  function byDate(a){ return a.slice().sort(function(x,y){ return (y.date||"") > (x.date||"") ? 1 : -1; }); }
+  sec("Cover 翻唱", byDate(D.covers), function(v){ return videoCard(v,{credits:v.credits}); }, "g-vid");
+  sec("官方影片", byDate(D.videos), function(v){ return videoCard(v); }, "g-vid");
+  sec("連動紀錄", byDate(D.collabs), function(v){ return videoCard(v,{extra:v.channel}); }, "g-vid");
+  sec("Shorts 短影音", byDate(D.shorts), function(v){ return videoCard(v,{short:true}); }, "g-short");
+  return frag;
+};
+
+pages.looks = function(){
+  var frag = document.createDocumentFragment();
+  frag.appendChild(h("h1",{class:"page-title",text:"造型配件"}));
+  frag.appendChild(h("p",{class:"lead",text:"依日期排列，點圖片可放大。"}));
+  var box = h("div",{class:"looks"});
+  D.gallery.slice().sort(function(a,b){ return (a.date||"") < (b.date||"") ? -1 : 1; }).forEach(function(g){
+    var cap = g.date ? fmtDate(g.date) : "";
+    box.appendChild(h("button",{class:"card look", style:"cursor:zoom-in", "aria-label":"放大 "+cap, onclick:function(){ openImage(g.src, cap); }},
+      h("div",{class:"imgbox"}, h("img",{src:g.src, alt:"造型配件 "+cap, loading:"lazy"})),
+      h("div",{class:"cap",text:cap})));
+  });
+  frag.appendChild(box);
+  return frag;
+};
+
+/* ---------- router ---------- */
+function route(){
+  var p = (location.hash || "#home").slice(1);
+  if(!pages[p]) p = "home";
+  document.querySelectorAll("#nav a").forEach(function(a){
+    if(a.dataset.p === p) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+  });
+  clear(app); app.appendChild(pages[p]());
+  window.scrollTo(0,0);
+  var titles = {home:"", streams:"直播紀錄 · ", songs:"歌單 · ", works:"作品 · ", looks:"造型配件 · "};
+  document.title = titles[p] + (D.profile.name||"").replace(/\.$/,"") + " 資料站";
+}
+window.addEventListener("hashchange", route);
+document.getElementById("brandName").textContent = (D.profile.name||"").replace(/\.$/,"");
+if(D.generatedAt) document.getElementById("foot2").textContent = "資料整理日期：" + D.generatedAt;
+route();
+})();
+</script>
+</body>
+</html>
