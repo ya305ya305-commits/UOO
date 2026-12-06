@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>幽李鈴 Uririn 資料站</title>
-<meta name="description" content="幽李鈴 Uririn 的直播紀錄、歌單、翻唱、短影音與造型配件整理。">
+<meta name="description" content="幽李鈴 Uririn 資料整理。">
 <meta property="og:title" content="幽李鈴 Uririn 資料站">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
@@ -576,7 +576,7 @@ pages.songs = function(){
 pages.works = function(){
   var frag = document.createDocumentFragment();
   frag.appendChild(h("h1",{class:"page-title",text:"作品"}));
-  frag.appendChild(h("p",{class:"lead",text:"翻唱、短影音與官方影片。"}));
+  frag.appendChild(h("p",{class:"lead",text:"Cover 翻唱、官方影片與Shorts。"}));
   function sec(title, arr, mk, cls){
     if(!arr.length) return;
     frag.appendChild(h("h2",{class:"sec",text:title}));
@@ -587,7 +587,7 @@ pages.works = function(){
   sec("官方影片", byDate(D.videos), function(v){ return videoCard(v); }, "g-vid");
   if(D.shorts.length){
     var all = byDate(D.shorts), PAGE = 24, shown = 0;
-    frag.appendChild(h("h2",{class:"sec",text:"Shorts 短影音（"+all.length+"）"}));
+    frag.appendChild(h("h2",{class:"sec",text:"Shorts"}));
     var g = h("div",{class:"grid g-short"}), more = h("div",{style:"text-align:center;margin-top:18px"});
     function showMore(){
       all.slice(shown, shown+PAGE).forEach(function(v){ g.appendChild(videoCard(v,{short:true})); });
