@@ -1490,15 +1490,6 @@ window.SITE_DATA = {
    "duration": "1:59:32"
   },
   {
-   "date": "2026-05-03",
-   "channel": "奇露琪露 / Kirukiru Ch.",
-   "url": null,
-   "videoId": null,
-   "title": "我重生了\n這一世我一定……",
-   "start": "21:00",
-   "duration": null
-  },
-  {
    "date": "2026-04-28",
    "channel": "希妮·亞里絲 / Sinnie Aris",
    "url": "https://www.youtube.com/watch?v=57_XbTgSrs8",
@@ -1562,33 +1553,6 @@ window.SITE_DATA = {
    "duration": "4:34:24"
   },
   {
-   "date": "2026-03-23",
-   "channel": "Letizia ch.蕾蒂希婭",
-   "url": null,
-   "videoId": null,
-   "title": "托里大冒險",
-   "start": "13:30",
-   "duration": null
-  },
-  {
-   "date": "2026-03-21",
-   "channel": "黑銀夜烏 / Karasu Ch.",
-   "url": null,
-   "videoId": null,
-   "title": "【🏮夜屋營夜中🍻】今晚來認識新的大姊姊!!!Ft. @NKStellaEleanor @u00_Vtuber",
-   "start": "20:00",
-   "duration": "3:13:14"
-  },
-  {
-   "date": "2026-03-05",
-   "channel": "光逸幸 / Kouitu Sin Ch.",
-   "url": null,
-   "videoId": null,
-   "title": "【後日談】我們去露營了 feat. @u00_Vtuber @NKStellaEleanor @NKKururun @Lilil_Blanc【光逸 幸 / Kouitu Sin】",
-   "start": "21:00",
-   "duration": "2:21:57"
-  },
-  {
    "date": "2026-01-11",
    "channel": "Letizia ch.蕾蒂希婭",
    "url": "https://www.youtube.com/watch?v=SsRugRmkyVY",
@@ -1605,13 +1569,330 @@ window.SITE_DATA = {
     {
      "date": "2026-09-06",
      "stream": "初歌回，但是送禮物就亂叫",
-     "songs": [],
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "我們都傻",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 633
+      },
+      {
+       "lang": "中文",
+       "title": "幸福在歌唱",
+       "artist": "A-Lin",
+       "note": null,
+       "t": 1242
+      },
+      {
+       "lang": "中文",
+       "title": "甲乙丙丁",
+       "artist": "李佳薇",
+       "note": null,
+       "t": 2010
+      },
+      {
+       "lang": "中文",
+       "title": "雨愛",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 2555
+      },
+      {
+       "lang": "日文",
+       "title": "NIGHT DANCER",
+       "artist": "imase",
+       "note": null,
+       "t": 3244
+      },
+      {
+       "lang": "英文",
+       "title": "bad guy",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": 3627
+      },
+      {
+       "lang": "中文",
+       "title": "喜劇收場",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 4043
+      },
+      {
+       "lang": "中文",
+       "title": "你就不要想起我",
+       "artist": "田馥甄",
+       "note": null,
+       "t": 4935
+      }
+     ],
      "videoId": "AoREwbnvNbM"
     },
     {
      "date": "2026-02-16",
      "stream": "【線上守歲】新年就是要拚酒不然怎麼撐到白天！？",
-     "songs": [],
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "我們不一樣",
+       "artist": "大壯",
+       "note": null,
+       "t": 15342
+      },
+      {
+       "lang": "中文",
+       "title": "因為單身的緣故",
+       "artist": "李宗盛",
+       "note": null,
+       "t": 15512
+      },
+      {
+       "lang": "日文",
+       "title": "Bunny Girl",
+       "artist": "AKASAKI",
+       "note": null,
+       "t": 15612
+      },
+      {
+       "lang": "日文",
+       "title": "プロポーズ",
+       "artist": "なとり",
+       "note": null,
+       "t": 15890
+      },
+      {
+       "lang": "日文",
+       "title": "鬼ノ宴",
+       "artist": "友成空",
+       "note": null,
+       "t": 16039
+      },
+      {
+       "lang": "日文",
+       "title": "ほろよい",
+       "artist": "さんひ",
+       "note": null,
+       "t": 16180
+      },
+      {
+       "lang": "日文",
+       "title": "Overdose",
+       "artist": "なとり",
+       "note": null,
+       "t": 16378
+      },
+      {
+       "lang": "日文",
+       "title": "東京フラッシュ",
+       "artist": "Vaundy",
+       "note": null,
+       "t": 16525
+      },
+      {
+       "lang": "日文",
+       "title": "踊り子",
+       "artist": "Vaundy",
+       "note": null,
+       "t": 16726
+      },
+      {
+       "lang": "英文",
+       "title": "wish you were gay",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": 17056
+      },
+      {
+       "lang": "英文",
+       "title": "i love you",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": 17324
+      },
+      {
+       "lang": "中文",
+       "title": "慢冷",
+       "artist": "梁靜茹",
+       "note": null,
+       "t": 17633
+      },
+      {
+       "lang": "中文",
+       "title": "微加幸福",
+       "artist": "郁可唯",
+       "note": null,
+       "t": 17955
+      },
+      {
+       "lang": "英文",
+       "title": "CoCo",
+       "artist": "O.T. Genasis",
+       "note": null,
+       "t": 18255
+      },
+      {
+       "lang": "日文",
+       "title": "革命道中",
+       "artist": "アイナ・ジ・エンド",
+       "note": null,
+       "t": 18637
+      },
+      {
+       "lang": "日文",
+       "title": "IRIS OUT",
+       "artist": "米津玄師",
+       "note": null,
+       "t": 18843
+      },
+      {
+       "lang": "日文",
+       "title": "JANE DOE",
+       "artist": "米津玄師&宇多田ヒカル",
+       "note": null,
+       "t": 19118
+      },
+      {
+       "lang": "日文",
+       "title": "偽顏",
+       "artist": "yama",
+       "note": null,
+       "t": 19230
+      },
+      {
+       "lang": "日文",
+       "title": "カタオモイ",
+       "artist": "Aimer",
+       "note": null,
+       "t": 19566
+      },
+      {
+       "lang": "日文",
+       "title": "NIGHT DANCER",
+       "artist": "imase",
+       "note": null,
+       "t": 19708
+      },
+      {
+       "lang": "日文",
+       "title": "どうせ無くなるだけ",
+       "artist": "たかやん",
+       "note": null,
+       "t": 20126
+      },
+      {
+       "lang": "日文",
+       "title": "怪獣の花唄",
+       "artist": "Vaundy",
+       "note": null,
+       "t": 20474
+      },
+      {
+       "lang": "日文",
+       "title": "ドライフラワー",
+       "artist": "優里",
+       "note": null,
+       "t": 20589
+      },
+      {
+       "lang": "中文",
+       "title": "Santé",
+       "artist": "壞特",
+       "note": null,
+       "t": 20821
+      },
+      {
+       "lang": "日文",
+       "title": "不可幸力",
+       "artist": "Vaundy",
+       "note": null,
+       "t": 21174
+      },
+      {
+       "lang": "日文",
+       "title": "逆さまの蝶",
+       "artist": "SNoW",
+       "note": null,
+       "t": 21364
+      },
+      {
+       "lang": "中文",
+       "title": "體面",
+       "artist": "于文文",
+       "note": null,
+       "t": 21484
+      },
+      {
+       "lang": "中文",
+       "title": "香水",
+       "artist": "江志豐&張秀卿",
+       "note": null,
+       "t": 21672
+      },
+      {
+       "lang": "日文",
+       "title": "香水",
+       "artist": "瑛人",
+       "note": null,
+       "t": 21791
+      },
+      {
+       "lang": "中文",
+       "title": "捲菸",
+       "artist": "美秀集團",
+       "note": null,
+       "t": 21924
+      },
+      {
+       "lang": "中文",
+       "title": "藍",
+       "artist": "石白其",
+       "note": null,
+       "t": 22280
+      },
+      {
+       "lang": "中文",
+       "title": "刻在我心底的名字",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": 23065
+      },
+      {
+       "lang": "中文",
+       "title": "幾分之幾",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": 23540
+      },
+      {
+       "lang": "中文",
+       "title": "明明就",
+       "artist": "周杰倫",
+       "note": null,
+       "t": 24359
+      },
+      {
+       "lang": "中文",
+       "title": "半句再見",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": 24794
+      },
+      {
+       "lang": "中文",
+       "title": "我不難過",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": 25417
+      },
+      {
+       "lang": "中文",
+       "title": "路過人間",
+       "artist": "郁可唯",
+       "note": null,
+       "t": 25690
+      }
+     ],
      "videoId": "kB2lwa56g7o"
     }
    ]
@@ -2152,7 +2433,7 @@ window.SITE_DATA = {
       {
        "lang": "中文",
        "title": "夢醒時分",
-       "artist": "伍佰",
+       "artist": "伍佰&China Blue",
        "note": null,
        "t": 15779
       },
@@ -2201,7 +2482,7 @@ window.SITE_DATA = {
       {
        "lang": "日文",
        "title": "JANE DOE",
-       "artist": "米津玄師",
+       "artist": "米津玄師&宇多田ヒカル",
        "note": null,
        "t": 1949
       },
@@ -2236,7 +2517,7 @@ window.SITE_DATA = {
       {
        "lang": "中文",
        "title": "挪威的森林",
-       "artist": "伍佰",
+       "artist": "伍佰&China Blue",
        "note": null,
        "t": 3454
       },
@@ -3119,6 +3400,102 @@ window.SITE_DATA = {
   {
    "date": "2026-05-13",
    "src": "images/look-21.webp"
+  },
+  {
+   "date": "2026-05-23",
+   "src": "images/look-22.webp"
+  },
+  {
+   "date": "2026-06-14",
+   "src": "images/look-23.webp"
+  },
+  {
+   "date": "2026-06-14",
+   "src": "images/look-24.webp"
+  },
+  {
+   "date": "2026-07-12",
+   "src": "images/look-25.webp"
+  },
+  {
+   "date": "2026-07-19",
+   "src": "images/look-26.webp"
+  },
+  {
+   "date": "2026-08-04",
+   "src": "images/look-27.webp"
+  },
+  {
+   "date": "2026-08-08",
+   "src": "images/look-28.webp"
+  },
+  {
+   "date": "2026-08-13",
+   "src": "images/look-29.webp"
+  },
+  {
+   "date": "2026-08-14",
+   "src": "images/look-30.webp"
+  },
+  {
+   "date": "2026-08-15",
+   "src": "images/look-31.webp"
+  },
+  {
+   "date": "2026-08-17",
+   "src": "images/look-32.webp"
+  },
+  {
+   "date": "2026-08-17",
+   "src": "images/look-33.webp"
+  },
+  {
+   "date": "2026-08-19",
+   "src": "images/look-34.webp"
+  },
+  {
+   "date": "2026-08-26",
+   "src": "images/look-35.webp"
+  },
+  {
+   "date": "2026-08-29",
+   "src": "images/look-36.webp"
+  },
+  {
+   "date": "2026-09-01",
+   "src": "images/look-37.webp"
+  },
+  {
+   "date": "2026-09-04",
+   "src": "images/look-38.webp"
+  },
+  {
+   "date": "2026-09-30",
+   "src": "images/look-39.webp"
+  },
+  {
+   "date": "2026-10-26",
+   "src": "images/look-40.webp"
+  },
+  {
+   "date": "2026-10-27",
+   "src": "images/look-41.webp"
+  },
+  {
+   "date": "2026-10-29",
+   "src": "images/look-42.webp"
+  },
+  {
+   "date": "2026-11-03",
+   "src": "images/look-43.webp"
+  },
+  {
+   "date": "2026-11-19",
+   "src": "images/look-44.webp"
+  },
+  {
+   "date": "2026-12-03",
+   "src": "images/look-45.webp"
   }
  ],
  "generatedAt": "2026-12-07"

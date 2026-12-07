@@ -8,6 +8,9 @@
 <meta property="og:title" content="幽李鈴 Uririn 資料站">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Iansui&display=swap">
 <style>
 :root{
   --pink:#e8247f; --pink-2:#ff5aa8; --pink-soft:#ffe6f2;
@@ -16,7 +19,7 @@
   --sky:#dff1f6; --lav:#ece6f6;
   --shadow:0 1px 2px rgba(42,31,53,.06),0 8px 24px -12px rgba(42,31,53,.18);
   --r:16px;
-  --font:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font:"Iansui","Noto Sans TC","PingFang TC","Microsoft JhengHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -345,6 +348,19 @@ function videoCard(v, opts){
 /* ---------- pages ---------- */
 var pages = {};
 
+// 把文字裡的 #標籤 轉成 X（Twitter）搜尋連結
+function hashtagNodes(text){
+  var out = [], re = /#[^\s#，,、。]+/g, last = 0, m;
+  while((m = re.exec(text))){
+    if(m.index > last) out.push(text.slice(last, m.index));
+    var tag = m[0].slice(1);
+    out.push(h("a", ext("https://x.com/search?q=%23"+encodeURIComponent(tag)+"&src=hashtag_click"), m[0]));
+    last = m.index + m[0].length;
+  }
+  if(last < text.length) out.push(text.slice(last));
+  return out;
+}
+
 pages.home = function(){
   var P = D.profile, frag = document.createDocumentFragment();
   var today = new Date(); today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
@@ -393,7 +409,7 @@ pages.home = function(){
   function fact(label, node){ f.appendChild(h("div",{class:"card fact"}, h("small",{text:label}), h("div",null,node))); }
   if(P.illustrator && P.illustrator.name) fact("形象設計 Illustrator", P.illustrator.url ? h("a", ext(P.illustrator.url), P.illustrator.name) : P.illustrator.name);
   if(P.modeler && P.modeler.name) fact("Live2D 模型師", P.modeler.url ? h("a", ext(P.modeler.url), P.modeler.name) : P.modeler.name);
-  if(P.hashtags) fact("主題標籤 Hashtag", P.hashtags);
+  if(P.hashtags) fact("主題標籤 Hashtag", hashtagNodes(P.hashtags));
   frag.appendChild(f);
   return frag;
 };
@@ -456,25 +472,17 @@ pages.streams = function(){
 
 pages.collabs = function(){
   var frag = document.createDocumentFragment();
-  var st = {ch:"全部", q:""};
+  var st = {q:""};
   frag.appendChild(h("h1",{class:"page-title",text:"連動紀錄"}));
-  frag.appendChild(h("p",{class:"lead",text:"和其他實況主一起的直播。可依開台頻道或關鍵字查找。"}));
-  var tally = {}; D.collabs.forEach(function(c){ if(c.channel) tally[c.channel] = (tally[c.channel]||0)+1; });
-  var chans = Object.keys(tally).filter(function(k){ return tally[k] >= 2; }).sort(function(a,b){ return tally[b]-tally[a]; });
-  var chBar = h("div",{class:"chips"}), list = h("div"), count = h("p",{class:"count"});
+  frag.appendChild(h("p",{class:"lead",text:"和其他實況主一起的直播。可依頻道或標題關鍵字查找。"}));
+  var list = h("div"), count = h("p",{class:"count"});
   var input = h("input",{type:"search", placeholder:"搜尋頻道或標題…", "aria-label":"搜尋連動", oninput:function(){ st.q = norm(this.value); draw(); }});
-  frag.appendChild(h("div",{class:"toolbar"}, chans.length ? chBar : null, h("div",{class:"search"}, input)));
+  frag.appendChild(h("div",{class:"toolbar"}, h("div",{class:"search",style:"margin-left:0"}, input)));
   frag.appendChild(count); frag.appendChild(list);
-  function bar(){
-    clear(chBar);
-    [["全部", D.collabs.length]].concat(chans.map(function(k){ return [k, tally[k]]; })).forEach(function(it){
-      chBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.ch===it[0]), onclick:function(){ st.ch=it[0]; bar(); draw(); }}, it[0], h("em",{text:it[1]})));
-    });
-  }
   function draw(){
     clear(list);
     var items = D.collabs.filter(function(c){
-      return (st.ch==="全部"||c.channel===st.ch) && (!st.q || norm([c.channel,c.title].join(" ")).indexOf(st.q) >= 0);
+      return (c.url || c.videoId) && (!st.q || norm([c.channel,c.title].join(" ")).indexOf(st.q) >= 0);  // 沒有影片連結的不列出
     }).sort(function(a,b){ return (a.date||"") < (b.date||"") ? 1 : (a.date||"") > (b.date||"") ? -1 : 0; });
     count.textContent = "共 "+items.length+" 場";
     if(!items.length){ list.appendChild(h("div",{class:"empty",text:"沒有符合的連動紀錄。"})); return; }
@@ -489,11 +497,11 @@ pages.collabs = function(){
         h("h3",{text:c.title||""}),
         h("div",{class:"actions"},
           c.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(c.videoId, c.title); }},"▶ 播放") : null,
-          c.url ? h("a", Object.assign({class:"btn"}, ext(c.url)), "開啟連結 ↗") : h("span",{class:"note",text:"無影片連結"})));
+          c.url ? h("a", Object.assign({class:"btn"}, ext(c.url)), "開啟連結 ↗") : null));
       list.appendChild(h("article",{class:"card row"+(c.videoId?"":" nothumb")}, c.videoId ? thumbBox(c.videoId, null, false) : null, info));
     });
   }
-  bar(); draw();
+  draw();
   return frag;
 };
 
@@ -503,18 +511,15 @@ pages.songs = function(){
   var firstFull = 0; for(var i=0;i<srcs.length;i++){ if(srcs[i].sessions.some(function(s){return s.songs.length;})){ firstFull = i; break; } }
   var st = {src:firstFull, lang:"全部", q:""};
 
-  var total = 0, tally = {}, uniq = {};
+  var total = 0;
   srcs.forEach(function(s){ s.sessions.forEach(function(x){ x.songs.forEach(function(g){
-    total++; var k = norm(g.title); uniq[k] = 1; tally[k] = tally[k] || {n:0,t:g.title,a:g.artist}; tally[k].n++;
+    total++;
   }); }); });
-  var top = Object.keys(tally).map(function(k){ return tally[k]; }).filter(function(x){return x.n>=2;}).sort(function(a,b){ return b.n-a.n; }).slice(0,6);
 
   frag.appendChild(h("h1",{class:"page-title",text:"歌單"}));
   frag.appendChild(h("p",{class:"lead",text:"唱過的歌，依來源、語言或關鍵字查找。"}));
   frag.appendChild(h("div",{class:"song-stats"},
-    h("div",{class:"stat"}, h("b",{text:total}), h("span",{text:"總演唱次數"})),
-    h("div",{class:"stat"}, h("b",{text:Object.keys(uniq).length}), h("span",{text:"不重複歌曲"}))));
-  if(top.length) frag.appendChild(h("p",{class:"top-songs"}, "最常唱：", top.map(function(x,i){ return [i?"、":"", h("b",{text:x.t}), " ×"+x.n]; })));
+    h("div",{class:"stat"}, h("b",{text:total}), h("span",{text:"總演唱次數"}))));  // 不重複歌曲、最常唱依需求不顯示
 
   var srcBar = h("div",{class:"chips"}), langBar = h("div",{class:"chips"}), list = h("div"), count = h("p",{class:"count"});
   var input = h("input",{type:"search", placeholder:"搜尋歌名或歌手…", "aria-label":"搜尋歌曲", oninput:function(){ st.q = norm(this.value); draw(); }});
