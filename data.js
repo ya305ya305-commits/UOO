@@ -78,9 +78,9 @@ window.SITE_DATA = {
     "videoId": "Yp2QhS2g0tU"
    },
    {
-    "title": "【神回】直擊！醫院幽靈失蹤事件！",
-    "url": "https://www.youtube.com/watch?v=d0N94cT487Y",
-    "videoId": "d0N94cT487Y"
+    "title": "【生日紀念】我要動起來啦！！！！ #幽李鈴3D",
+    "url": "https://www.youtube.com/watch?v=EzLcHd3jD9Y",
+    "videoId": "EzLcHd3jD9Y"
    }
   ],
   "reference": "images/reference.webp"
@@ -1797,7 +1797,7 @@ window.SITE_DATA = {
       {
        "lang": "中文",
        "title": "Santé",
-       "artist": "壞特",
+       "artist": "?te壞特",
        "note": null,
        "t": 20821
       },
@@ -1823,7 +1823,7 @@ window.SITE_DATA = {
        "t": 21484
       },
       {
-       "lang": "中文",
+       "lang": "台語",
        "title": "香水",
        "artist": "江志豐&張秀卿",
        "note": null,
@@ -1901,19 +1901,874 @@ window.SITE_DATA = {
    "name": "Twitch",
    "sessions": [
     {
+     "date": "2026-12-04",
+     "stream": "測試一下庫東西12點半要出門",
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "不該",
+       "artist": "周杰倫&張惠妹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "尋人啟事",
+       "artist": "徐佳瑩",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我們都傻",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "微加幸福",
+       "artist": "郁可唯",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ドライフラワー",
+       "artist": "優里",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "クリスマスソング",
+       "artist": "back number",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "不該",
+       "artist": "周杰倫&張惠妹",
+       "note": null,
+       "t": null
+      }
+     ]
+    },
+    {
+     "date": "2026-11-07",
+     "stream": "我要唱",
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "假性愛",
+       "artist": "薇薇",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "數到十",
+       "artist": "曾沛慈",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我想要佔據你",
+       "artist": "告五人",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "給她的話",
+       "artist": "艾怡良",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "聽海",
+       "artist": "張惠妹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "曖昧",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "天ノ弱 piano ver.",
+       "artist": "164.0",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "粵語",
+       "title": "原位",
+       "artist": "黃瑋中",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "開始懂了",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "げのげ",
+       "artist": "なきそ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "言って。",
+       "artist": "ヨルシカ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "おちゃめ機能",
+       "artist": "ゴジマジp",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "友達の恋人を寝取る人の曲",
+       "artist": "たかやん",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Te-Te Gyaru",
+       "artist": "Yukipoyo",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我們都傻",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "嘘",
+       "artist": "SID",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ゴールデンタイムラバー",
+       "artist": "スキマスイッチ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Rain",
+       "artist": "SID",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "想幸福的人",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "假性愛",
+       "artist": "薇薇",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "還是要幸福",
+       "artist": "田馥甄",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "フィナーレ。",
+       "artist": "eill",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "聽媽媽的話",
+       "artist": "周杰倫",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "Three Pass",
+       "artist": "那吾克熱&ICE",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Hero's Come Back!!",
+       "artist": "Nobodyknows",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Kidding Me",
+       "artist": "春野",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "藍",
+       "artist": "石白其",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "修煉愛情",
+       "artist": "林俊傑",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "Say So",
+       "artist": "Doja Cat",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "Die With A Smile",
+       "artist": "Lady Gaga&Bruno Mars",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "精舞門",
+       "artist": "羅志祥",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "無人之島",
+       "artist": "任然",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "the WORLD",
+       "artist": "ナイトメア",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "アルミナ",
+       "artist": "ナイトメア",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "unravel",
+       "artist": "TK from 凛として時雨",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "God Knows...",
+       "artist": "平野綾",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "トロイメライ",
+       "artist": "ルルティア",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "旅の途中",
+       "artist": "清浦夏実",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "夏を駆けろ",
+       "artist": "Do As Infinity",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Core Pride",
+       "artist": "UVERworld",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ビードロ模様",
+       "artist": "やなぎなぎ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "RPG",
+       "artist": "School Food Punishment",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ブラック★ロックシューター",
+       "artist": "supercell",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "君の知らない物語",
+       "artist": "supercell",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ケロッ！とマーチ",
+       "artist": "角田信朗＆いはたじゅり",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "グロウアップ",
+       "artist": "Hysteric Blue",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "星間飛行",
+       "artist": "中島愛",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "departure!",
+       "artist": "小野正利",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "コネクト",
+       "artist": "ClariS",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Irony",
+       "artist": "ClariS",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ローリンガール",
+       "artist": "wowaka",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "え?あぁ、そう。",
+       "artist": "蝶々P",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "深海少女",
+       "artist": "ゆうゆ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "恋は戦争",
+       "artist": "Vivid BAD SQUAD&初音ミク",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "メルト",
+       "artist": "supercell",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "午夜の待ち合わせ",
+       "artist": "Hello Sleepwalkers",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "桜キッス",
+       "artist": "河辺千恵子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "HOWLING",
+       "artist": "abingdon boys school",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "緋色の空",
+       "artist": "川田まみ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Hacking to the Gate",
+       "artist": "いとうかなこ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ふわふわ時間",
+       "artist": "放課後ティータイム",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Snow halation",
+       "artist": "μ's",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "愛してるばんざーい！",
+       "artist": "μ's",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "韓文",
+       "title": "지워(Erase)",
+       "artist": "周永&孝琳&鄭憲哲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "逆さまの蝶",
+       "artist": "SNoW",
+       "note": null,
+       "t": null
+      }
+     ]
+    },
+    {
      "date": "2026-09-06",
      "stream": "續攤繼續唱",
-     "songs": []
+     "songs": [
+      {
+       "lang": "日文",
+       "title": "失恋ソング沢山聴いて 泣いてばかりの私はもう",
+       "artist": "りりあ。",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "慢慢喜歡你",
+       "artist": "莫文蔚",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "慢冷",
+       "artist": "梁靜茹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "プロポーズ",
+       "artist": "なとり",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "lovely",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "unholy(中文版)",
+       "artist": null,
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "bad guy(中文版)",
+       "artist": null,
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "傷心酒店",
+       "artist": "施文彬&江蕙",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "愛情限時批",
+       "artist": "伍佰&China Blue&萬芳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "愛情的騙子我問你",
+       "artist": "陳小雲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "渚のバルコニー",
+       "artist": "松田聖子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "真夜中のドア/Stay With Me",
+       "artist": "松原みき",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "NIGHT DANCER(中文版)",
+       "artist": null,
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "接吻",
+       "artist": "ORIGINAL LOVE",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我們都傻",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "是媽媽是女兒",
+       "artist": "黃綺珊&希林娜依·高",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "甲乙丙丁",
+       "artist": "李佳薇",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "舅媽",
+       "artist": "巴大雄",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "藍",
+       "artist": "石白其",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "能不能請你別把我丟下",
+       "artist": "好樂團",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "心牆",
+       "artist": "郭靜",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "說好的幸福呢",
+       "artist": "周杰倫",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我不配",
+       "artist": "周杰倫",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我想我不會愛你",
+       "artist": "田馥甄",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "渺小",
+       "artist": "田馥甄",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "走心",
+       "artist": "賀敬軒",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "心花開",
+       "artist": "李千娜",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "無人之島",
+       "artist": "任然",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我想和你在一起",
+       "artist": "溫蒂漫步",
+       "note": null,
+       "t": null
+      }
+     ]
     },
     {
      "date": "2026-07-21",
      "stream": "狗尿地毯還沒洗",
-     "songs": []
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "幸福在歌唱",
+       "artist": "A-Lin",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "現在那邊是幾點",
+       "artist": "黃小琥",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "唯一",
+       "artist": "告五人",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "路過人間",
+       "artist": "郁可唯",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "微加幸福",
+       "artist": "郁可唯",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "天空",
+       "artist": "蔡依林",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我想和你在一起",
+       "artist": "溫蒂漫步",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "曖昧",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "是媽媽是女兒",
+       "artist": "黃綺珊&希林娜依·高",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "一個人想著一個人",
+       "artist": "曾沛慈",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "太陽與地球",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "買你",
+       "artist": "魏如萱",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "太陽は夜も輝く",
+       "artist": "WINO",
+       "note": null,
+       "t": null
+      }
+     ]
     },
     {
      "date": "2026-05-23",
      "stream": "跑步接力歌回2 線上跑路",
-     "songs": []
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "快樂崇拜",
+       "artist": "潘瑋柏&張韶涵",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "TEQUILA",
+       "artist": "The Orchard",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "歡喜就好",
+       "artist": "陳雷",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "酒矸倘賣無",
+       "artist": "蘇芮",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "崴孟三百天禮物",
+       "artist": "崴崴孟孟",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "超跑情人夢",
+       "artist": "學亮",
+       "note": null,
+       "t": null
+      }
+     ]
     },
     {
      "date": "2026-04-13",
@@ -2040,7 +2895,7 @@ window.SITE_DATA = {
       },
       {
        "lang": "日文",
-       "title": "THE WORLD",
+       "title": "the WORLD",
        "artist": "ナイトメア",
        "note": null,
        "t": 13271
@@ -2123,7 +2978,7 @@ window.SITE_DATA = {
        "t": 4596
       },
       {
-       "lang": "中文",
+       "lang": "台語",
        "title": "舅媽",
        "artist": "巴大雄",
        "note": null,
@@ -2139,7 +2994,7 @@ window.SITE_DATA = {
       {
        "lang": "中文",
        "title": "Santé",
-       "artist": "壞特",
+       "artist": "?te壞特",
        "note": null,
        "t": 5796
       },
@@ -2312,7 +3167,7 @@ window.SITE_DATA = {
        "t": 9324
       },
       {
-       "lang": "中文",
+       "lang": "台語",
        "title": "落雨聲",
        "artist": "江蕙",
        "note": null,
@@ -2438,7 +3293,7 @@ window.SITE_DATA = {
        "t": 15779
       },
       {
-       "lang": "中文",
+       "lang": "台語",
        "title": "我是恁老爸",
        "artist": "豬哥亮",
        "note": null,
@@ -2501,7 +3356,7 @@ window.SITE_DATA = {
        "t": 2683
       },
       {
-       "lang": "中文",
+       "lang": "台語",
        "title": "含淚跳恰恰",
        "artist": "謝金燕",
        "note": null,
@@ -2557,7 +3412,7 @@ window.SITE_DATA = {
        "t": 5111
       },
       {
-       "lang": "中文",
+       "lang": "台語",
        "title": "再會啦心愛的無緣的人",
        "artist": "施文彬",
        "note": null,
