@@ -166,6 +166,10 @@ details.session[open]>summary::after{content:"－"}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .lang{color:#8fd3e0}}
 .mini-play{border:0;background:var(--pink);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700}
 
+.lang-songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 12px;padding:0 8px}
+.lang-songs li{display:block}
+.lang-songs li{background:none!important;border-bottom:1px solid var(--line);border-radius:0}
+.lang-songs .ar{display:block;margin-left:0}
 .empty{padding:40px 20px;text-align:center;color:var(--muted);border:2px dashed var(--line);border-radius:var(--r);margin-top:18px}
 
 /* ---------- looks ---------- */
@@ -516,48 +520,64 @@ pages.collabs = function(){
 pages.songs = function(){
   var frag = document.createDocumentFragment();
   var srcs = D.songSources;
-  var firstFull = 0; for(var i=0;i<srcs.length;i++){ if(srcs[i].sessions.some(function(s){return s.songs.length;})){ firstFull = i; break; } }
-  var st = {src:firstFull, lang:"全部", q:""};
 
-  var total = 0;
+  // 所有歌曲（含場次資訊），並依語言整理成「不重複」的歌曲清單（不統計演唱次數）
+  var LANG_ORDER = ["中文","日文","台語","英文","韓文","粵語"];
+  var byLang = {};
   srcs.forEach(function(s){ s.sessions.forEach(function(x){ x.songs.forEach(function(g){
-    total++;
+    var lang = g.lang || "其他", key = norm(g.title)+"|"+norm(g.artist||"");
+    var L = byLang[lang] || (byLang[lang] = {});
+    if(!L[key]) L[key] = {title:g.title, artist:g.artist||""};
   }); }); });
+  var langs = Object.keys(byLang).sort(function(a,b){
+    var ia = LANG_ORDER.indexOf(a), ib = LANG_ORDER.indexOf(b);
+    return (ia<0?99:ia) - (ib<0?99:ib);
+  });
+  var SESSION = "依直播場次";
+  var tabs = langs.concat([SESSION]);
+  var st = {tab: langs[0] || SESSION, src: 0, q: ""};
+  for(var i=0;i<srcs.length;i++){ if(srcs[i].sessions.some(function(s){return s.songs.length;})){ st.src = i; break; } }
 
   frag.appendChild(h("h1",{class:"page-title",text:"歌單"}));
-  frag.appendChild(h("p",{class:"lead",text:"唱過的歌，依來源、語言或關鍵字查找。"}));
-  frag.appendChild(h("div",{class:"song-stats"},
-    h("div",{class:"stat"}, h("b",{text:total}), h("span",{text:"總演唱次數"}))));  // 不重複歌曲、最常唱依需求不顯示
+  frag.appendChild(h("p",{class:"lead",text:"唱過的歌，依語言分頁整理。也可以切到「依直播場次」查看每場唱了什麼，並直接跳到該段播放。"}));
 
-  var srcBar = h("div",{class:"chips"}), langBar = h("div",{class:"chips"}), list = h("div"), count = h("p",{class:"count"});
+  var tabBar = h("div",{class:"chips tabs",role:"tablist"}), srcBar = h("div",{class:"chips"}), list = h("div");
   var input = h("input",{type:"search", placeholder:"搜尋歌名或歌手…", "aria-label":"搜尋歌曲", oninput:function(){ st.q = norm(this.value); draw(); }});
-  frag.appendChild(h("div",{class:"toolbar"}, srcBar, h("div",{class:"search"}, input)));
-  frag.appendChild(h("div",{class:"toolbar",style:"margin-top:4px"}, langBar));
-  frag.appendChild(count); frag.appendChild(list);
+  frag.appendChild(h("div",{class:"toolbar"}, tabBar, h("div",{class:"search"}, input)));
+  var srcToolbar = h("div",{class:"toolbar",style:"margin-top:4px"}, srcBar);
+  frag.appendChild(srcToolbar);
+  frag.appendChild(list);
 
-  function srcCount(s){ return s.sessions.reduce(function(n,x){ return n + x.songs.length; }, 0); }
   function bars(){
-    clear(srcBar);
-    srcs.forEach(function(s,i){
-      srcBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.src===i), onclick:function(){ st.src=i; st.lang="全部"; bars(); draw(); }}, s.name, h("em",{text:srcCount(s)})));
+    clear(tabBar);
+    tabs.forEach(function(t){
+      tabBar.appendChild(h("button",{class:"chip",role:"tab","aria-selected":String(st.tab===t),"aria-pressed":String(st.tab===t), onclick:function(){ st.tab=t; bars(); draw(); }}, t));
     });
-    clear(langBar);
-    var m = {}; srcs[st.src].sessions.forEach(function(x){ x.songs.forEach(function(g){ if(g.lang) m[g.lang]=(m[g.lang]||0)+1; }); });
-    var langs = Object.keys(m).sort(function(a,b){ return m[b]-m[a]; });
-    if(langs.length > 1) ["全部"].concat(langs).forEach(function(l){
-      langBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.lang===l), onclick:function(){ st.lang=l; bars(); draw(); }}, l, l==="全部"?null:h("em",{text:m[l]})));
+    clear(srcBar);
+    srcToolbar.style.display = st.tab===SESSION ? "" : "none";
+    if(st.tab===SESSION) srcs.forEach(function(s,i){
+      srcBar.appendChild(h("button",{class:"chip","aria-pressed":String(st.src===i), onclick:function(){ st.src=i; bars(); draw(); }}, s.name));
     });
   }
-  function draw(){
-    clear(list);
-    var src = srcs[st.src], shown = 0, any = false, opened = false;
+
+  function drawLang(){
+    var arr = Object.keys(byLang[st.tab]||{}).map(function(k){ return byLang[st.tab][k]; })
+      .filter(function(g){ return !st.q || norm(g.title+" "+g.artist).indexOf(st.q) >= 0; })
+      .sort(function(a,b){ return a.title.localeCompare(b.title, "zh-Hant-TW"); });
+    if(!arr.length){ list.appendChild(h("div",{class:"empty",text:"沒有符合的歌曲。"})); return; }
+    var ul = h("ul",{class:"songs lang-songs"});
+    arr.forEach(function(g){
+      ul.appendChild(h("li",null, h("span",{class:"ti"}, g.title, g.artist ? h("span",{class:"ar",text:g.artist}) : null)));
+    });
+    list.appendChild(h("div",{class:"card",style:"margin-top:14px;padding:8px 0"}, ul));
+  }
+
+  function drawSessions(){
+    var src = srcs[st.src], any = false, shown = false, opened = false;
     src.sessions.forEach(function(ses){
-      var songs = ses.songs.filter(function(g){
-        return (st.lang==="全部"||g.lang===st.lang) && (!st.q || norm(g.title+" "+(g.artist||"")).indexOf(st.q) >= 0);
-      });
+      var songs = ses.songs.filter(function(g){ return !st.q || norm(g.title+" "+(g.artist||"")).indexOf(st.q) >= 0; });
       if(!ses.songs.length) return; any = true;
-      if(!songs.length) return;
-      shown += songs.length;
+      if(!songs.length) return; shown = true;
       var ul = h("ul",{class:"songs"});
       songs.forEach(function(g,i){
         ul.appendChild(h("li",null,
@@ -567,18 +587,18 @@ pages.songs = function(){
             g.lang ? h("span",{class:"lang",text:g.lang}) : null,
             (g.t != null && ses.videoId) ? h("button",{class:"mini-play",onclick:function(){ openVideo(ses.videoId, g.title+"｜"+(ses.stream||""), g.t); }},"▶ 播放") : null)));
       });
-      var open = !!(st.q || st.lang!=="全部" || !opened); opened = true;  // 搜尋/篩選時全部展開，否則只展開最新一場
+      var open = !!(st.q || !opened); opened = true;  // 搜尋時全部展開，否則只展開最新一場
       list.appendChild(h("details",{class:"card session", open:open},
         h("summary",null,
           ses.date ? h("span",{class:"s-date",text:fmtDate(ses.date)}) : null,
-          h("span",{class:"s-title",text: ses.stream || (ses.date ? "" : src.name+"歌單")}),
-          h("span",{class:"s-n",text:songs.length+" 首"})),
-        ul));
+          h("span",{class:"s-title",text: ses.stream || (ses.date ? "" : src.name+"歌單")}))
+        , ul));
     });
-    count.textContent = any ? "顯示 "+shown+" 首" : "";
-    if(!any) list.appendChild(h("div",{class:"empty",text:"「"+srcs[st.src].name+"」在 Excel 裡還沒有歌曲資料。"}));
+    if(!any) list.appendChild(h("div",{class:"empty",text:"「"+src.name+"」在 Excel 裡還沒有歌曲資料。"}));
     else if(!shown) list.appendChild(h("div",{class:"empty",text:"沒有符合的歌曲。"}));
   }
+
+  function draw(){ clear(list); if(st.tab===SESSION) drawSessions(); else drawLang(); }
   bars(); draw();
   return frag;
 };
