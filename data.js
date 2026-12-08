@@ -1992,6 +1992,97 @@ window.SITE_DATA = {
        "artist": null,
        "note": null,
        "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "國歌",
+       "artist": null,
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我的未來不是夢",
+       "artist": "張雨生",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "快樂出航",
+       "artist": "陳芬蘭",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "一支小雨傘",
+       "artist": "洪榮宏",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我巨大的悲傷",
+       "artist": "尋人啟事The Wanted",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "愛在西元前",
+       "artist": "周杰倫",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "青花瓷",
+       "artist": "周杰倫",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "太陽與地球",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "沒有如果",
+       "artist": "梁靜茹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "慢冷",
+       "artist": "梁靜茹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "掰掰",
+       "artist": "持修",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "大魚",
+       "artist": "周深",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "逆光",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": null
       }
      ]
     },
@@ -2188,7 +2279,7 @@ window.SITE_DATA = {
        "t": null
       },
       {
-       "lang": "日文",
+       "lang": "中文",
        "title": "假性愛",
        "artist": "薇薇",
        "note": null,
@@ -4954,5 +5045,5 @@ window.SITE_DATA = {
    "src": "images/notice-59.webp"
   }
  ],
- "generatedAt": "2026-12-08"
+ "generatedAt": "2026-12-09"
 };
