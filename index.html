@@ -176,10 +176,11 @@ details.session[open]>summary::after{content:"－"}
 .look:hover img{transform:scale(1.05)}
 .look .cap{padding:8px 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;flex:1}
 .look .cap .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--ink);font-weight:600;line-height:1.4;margin-top:2px;font-variant-numeric:normal}
-.looks.notices{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
-.looks.notices .look .imgbox{aspect-ratio:auto}
-.looks.notices .look img{height:auto;object-fit:contain}
+.looks.notices{grid-template-columns:repeat(3,minmax(0,1fr))}
+.looks.notices .look .imgbox{aspect-ratio:4/3;background:#17121d;display:grid;place-items:center}
+.looks.notices .look img{width:100%;height:100%;object-fit:contain}
 .looks.notices .look:hover img{transform:none}
+.looks.notices .look .cap .t{min-height:2.8em}
 
 /* ---------- dialogs ---------- */
 dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:#fff}
