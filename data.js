@@ -2099,7 +2099,7 @@ window.SITE_DATA = {
       {
        "lang": "日文",
        "title": "天ノ弱 piano ver.",
-       "artist": "164.0",
+       "artist": "164",
        "note": null,
        "t": null
       },
