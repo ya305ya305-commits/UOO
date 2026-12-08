@@ -1143,7 +1143,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
-   "date": "2026-02-04",
+   "date": "2026-02-05",
    "type": "遊雜",
    "platform": "Twitch",
    "url": "https://www.youtube.com/watch?v=MTNSfXpslA4",
