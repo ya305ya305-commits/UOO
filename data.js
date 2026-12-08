@@ -2286,7 +2286,7 @@ window.SITE_DATA = {
        "t": null
       },
       {
-       "lang": "日文",
+       "lang": "中文",
        "title": "還是要幸福",
        "artist": "田馥甄",
        "note": null,
