@@ -2626,6 +2626,208 @@ window.SITE_DATA = {
      ]
     },
     {
+     "date": "2026-08-24",
+     "stream": "趕上最後一班車",
+     "songs": [
+      {
+       "lang": "日文",
+       "title": "GALisMIND",
+       "artist": "半熟卵っち",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "JANE DOE",
+       "artist": "米津玄師&宇多田ヒカル",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "どうせ無くなるだけ",
+       "artist": "たかやん",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "帶我走",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "NIGHT DANCER",
+       "artist": "imase",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "倒帶",
+       "artist": "蔡依林",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "親愛的你怎麼不在身邊",
+       "artist": "江美琪",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "水星記",
+       "artist": "郭頂",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "太陽與地球",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "幾分之幾",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "天黑黑",
+       "artist": "孫燕姿",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "韓文",
+       "title": "한숨(Breathe)",
+       "artist": "李遐怡",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "下雨天",
+       "artist": "南拳媽媽",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "接吻",
+       "artist": "ORIGINAL LOVE",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "プラスティック・ラブ",
+       "artist": "竹内まりや",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "渚のバルコニー",
+       "artist": "松田聖子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "LET IT OUT",
+       "artist": "福原みほ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "AGAIN",
+       "artist": "YUI",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "深い森",
+       "artist": "Do As Infinity",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "カタオモイ",
+       "artist": "Aimer",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "踊り子",
+       "artist": "Vaundy",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "First Love",
+       "artist": "宇多田ヒカル",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "桜流し",
+       "artist": "宇多田ヒカル",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "真夜中のドア/Stay With Me",
+       "artist": "松原みき",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "萬千花蕊慈母悲哀",
+       "artist": "珂拉琪",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "無人熟識",
+       "artist": "張清芳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "家後",
+       "artist": "江蕙",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "GALisMIND",
+       "artist": "半熟卵っち",
+       "note": null,
+       "t": null
+      }
+     ]
+    },
+    {
      "date": "2026-07-21",
      "stream": "狗尿地毯還沒洗",
      "songs": [
@@ -2782,8 +2984,8 @@ window.SITE_DATA = {
        "t": 1647
       },
       {
-       "lang": "中文",
-       "title": "Breathe",
+       "lang": "韓文",
+       "title": "한숨(Breathe)",
        "artist": "李遐怡",
        "note": null,
        "t": 1960
@@ -2852,8 +3054,8 @@ window.SITE_DATA = {
        "t": 10130
       },
       {
-       "lang": "中文",
-       "title": "Breathe",
+       "lang": "韓文",
+       "title": "한숨(Breathe)",
        "artist": "李遐怡",
        "note": null,
        "t": 10969
@@ -4353,5 +4555,5 @@ window.SITE_DATA = {
    "src": "images/look-45.webp"
   }
  ],
- "generatedAt": "2026-12-07"
+ "generatedAt": "2026-12-08"
 };
