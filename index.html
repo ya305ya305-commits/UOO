@@ -170,11 +170,13 @@ details.session[open]>summary::after{content:"－"}
 
 /* ---------- looks ---------- */
 .looks{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:18px}
-.look{margin:0;padding:0;display:block;width:100%;overflow:hidden;text-align:left}
+.look{margin:0;padding:0;display:flex;flex-direction:column;width:100%;overflow:hidden;text-align:left}
 .look .imgbox{aspect-ratio:1/1;overflow:hidden;background:var(--lav)}
 .look img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .3s}
 .look:hover img{transform:scale(1.05)}
-.look .cap{padding:8px 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.look .cap{padding:8px 12px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;flex:1}
+.look .cap .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--ink);font-weight:600;line-height:1.4;margin-top:2px;font-variant-numeric:normal}
+.looks.notices .look img{object-position:0 0}
 
 /* ---------- dialogs ---------- */
 dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:#fff}
@@ -221,6 +223,7 @@ footer p{margin:2px 0}
       <a href="#songs" data-p="songs">歌單</a>
       <a href="#works" data-p="works">作品</a>
       <a href="#looks" data-p="looks">造型配件</a>
+      <a href="#notices" data-p="notices">Twitch開台通知</a>
     </nav>
   </div>
 </header>
@@ -602,19 +605,30 @@ pages.works = function(){
   return frag;
 };
 
-pages.looks = function(){
+// 造型配件、Twitch開台通知共用的統一尺寸圖片格（點圖片看完整原圖）
+function galleryPage(title, lead, items, cls, altPrefix){
   var frag = document.createDocumentFragment();
-  frag.appendChild(h("h1",{class:"page-title",text:"造型配件"}));
-  frag.appendChild(h("p",{class:"lead",text:"依日期排列，點圖片可看完整原圖。"}));
-  var box = h("div",{class:"looks"});
-  D.gallery.slice().sort(function(a,b){ return (a.date||"") < (b.date||"") ? -1 : 1; }).forEach(function(g){
+  frag.appendChild(h("h1",{class:"page-title",text:title}));
+  frag.appendChild(h("p",{class:"lead",text:lead}));
+  var box = h("div",{class:"looks "+(cls||"")});
+  items.forEach(function(g){
     var cap = g.date ? fmtDate(g.date) : "";
-    box.appendChild(h("button",{class:"card look", style:"cursor:zoom-in", "aria-label":"放大 "+cap, onclick:function(){ openImage(g.src, cap); }},
-      h("div",{class:"imgbox"}, h("img",{src:g.src, alt:"造型配件 "+cap, loading:"lazy"})),
-      h("div",{class:"cap",text:cap})));
+    box.appendChild(h("button",{class:"card look", style:"cursor:zoom-in", "aria-label":"放大 "+cap+(g.title?" "+g.title:""), onclick:function(){ openImage(g.src, [cap, g.title].filter(Boolean).join("　")); }},
+      h("div",{class:"imgbox"}, h("img",{src:g.src, alt:altPrefix+" "+cap+(g.title?" "+g.title:""), loading:"lazy"})),
+      h("div",{class:"cap"}, cap, g.title ? h("span",{class:"t",text:g.title}) : null)));
   });
   frag.appendChild(box);
   return frag;
+}
+
+pages.looks = function(){
+  var items = D.gallery.slice().sort(function(a,b){ return (a.date||"") < (b.date||"") ? -1 : 1; });
+  return galleryPage("造型配件", "依日期排列，點圖片可看完整原圖。", items, "", "造型配件");
+};
+
+pages.notices = function(){
+  // 依 Excel 內的順序排列（日期欄若有誤植，不會因此跑到錯的位置）
+  return galleryPage("Twitch開台通知", "開台通知截圖，點圖片可看完整內容。", D.notices || [], "notices", "Twitch開台通知");
 };
 
 /* ---------- router ---------- */
@@ -626,7 +640,7 @@ function route(){
   });
   clear(app); app.appendChild(pages[p]());
   window.scrollTo(0,0);
-  var titles = {home:"", streams:"直播紀錄 · ", collabs:"連動紀錄 · ", songs:"歌單 · ", works:"作品 · ", looks:"造型配件 · "};
+  var titles = {home:"", streams:"直播紀錄 · ", collabs:"連動紀錄 · ", songs:"歌單 · ", works:"作品 · ", looks:"造型配件 · ", notices:"Twitch開台通知 · "};
   document.title = titles[p] + (D.profile.name||"").replace(/\.$/,"") + " 資料站";
 }
 window.addEventListener("hashchange", route);

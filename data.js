@@ -87,6 +87,17 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-09",
+   "type": "企劃",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=5vf6iuROhmQ",
+   "videoId": "5vf6iuROhmQ",
+   "title": "【重要發表】但是每300同接就吃一顆乒乓球",
+   "start": "21:00",
+   "duration": null,
+   "desc": "那個終於要來了？"
+  },
+  {
    "date": "2026-12-04",
    "type": "遊雜",
    "platform": "Twitch",
@@ -228,6 +239,17 @@ window.SITE_DATA = {
    "start": "21:00",
    "duration": "2:00:21",
    "desc": "又R18!?...我難道是色情主播\n星隕計畫三週年我來了！"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "雜談",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "GTA6要來啦！",
+   "start": "21:10",
+   "duration": null,
+   "desc": null
   },
   {
    "date": "2026-11-18",
@@ -3734,6 +3756,13 @@ window.SITE_DATA = {
  ],
  "shorts": [
   {
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/shorts/EiIuHSQfDQE",
+   "videoId": "EiIuHSQfDQE",
+   "title": "我對醫生的深仇大恨...",
+   "duration": null
+  },
+  {
    "date": "2026-12-02",
    "url": "https://www.youtube.com/shorts/NMIT-X7-JcI",
    "videoId": "NMIT-X7-JcI",
@@ -4553,6 +4582,298 @@ window.SITE_DATA = {
   {
    "date": "2026-12-03",
    "src": "images/look-45.webp"
+  }
+ ],
+ "notices": [
+  {
+   "date": "2026-12-26",
+   "title": "收益化還沒過悲傷歌回",
+   "src": "images/notice-01.webp"
+  },
+  {
+   "date": "2026-01-01",
+   "title": "115年 生物老師 幽李鈴 第八節",
+   "src": "images/notice-02.webp"
+  },
+  {
+   "date": "2026-01-15",
+   "title": "夾子音醫院聯賽 BO5賽事 CALLIN",
+   "src": "images/notice-03.webp"
+  },
+  {
+   "date": "2026-01-22",
+   "title": "賭賭賭 嘟嘟嘟",
+   "src": "images/notice-04.webp"
+  },
+  {
+   "date": "2026-01-23",
+   "title": "讓大家回想起我是護理師",
+   "src": "images/notice-05.webp"
+  },
+  {
+   "date": "2026-01-26",
+   "title": "快閃練歌",
+   "src": "images/notice-06.webp"
+  },
+  {
+   "date": "2026-01-31",
+   "title": "殺個片甲不留",
+   "src": "images/notice-07.webp"
+  },
+  {
+   "date": "2026-02-02",
+   "title": "跟各位牛馬一起上班",
+   "src": "images/notice-08.webp"
+  },
+  {
+   "date": "2026-02-05",
+   "title": "種棒孝媳 幽李鈴漫畫化",
+   "src": "images/notice-09.webp"
+  },
+  {
+   "date": "2026-02-09",
+   "title": "大貨卡司機 幽李財(財哥) 準時發車",
+   "src": "images/notice-10.webp"
+  },
+  {
+   "date": "2026-02-16",
+   "title": "除夕了 | 緊急臨時相親帶位姑娘",
+   "src": "images/notice-11.webp"
+  },
+  {
+   "date": "2026-02-23",
+   "title": "你知道今天「開工」嗎",
+   "src": "images/notice-12.webp"
+  },
+  {
+   "date": "2026-02-24",
+   "title": "即將是讓你看的很安心的直播 晚點可能獎勵自己不打恐怖遊戲",
+   "src": "images/notice-13.webp"
+  },
+  {
+   "date": "2026-03-02",
+   "title": "這是來自2010年的廣播電台",
+   "src": "images/notice-14.webp"
+  },
+  {
+   "date": "2026-03-07",
+   "title": "我遺失了重要的東西",
+   "src": "images/notice-15.webp"
+  },
+  {
+   "date": "2026-03-09",
+   "title": "先等下載 晚點開始自虐",
+   "src": "images/notice-16.webp"
+  },
+  {
+   "date": "2026-03-13",
+   "title": "聊天一下等下載",
+   "src": "images/notice-17.webp"
+  },
+  {
+   "date": "2026-03-15",
+   "title": "這裡是弱者的地獄 勝者為王敗者為奴",
+   "src": "images/notice-18.webp"
+  },
+  {
+   "date": "2026-03-16",
+   "title": "我不要我不要我不要",
+   "src": "images/notice-19.webp"
+  },
+  {
+   "date": "2026-04-06",
+   "title": "你現在在嘲笑一個贏家",
+   "src": "images/notice-20.webp"
+  },
+  {
+   "date": "2026-04-07",
+   "title": "用自瞄10打這ˇ遊戲是我對觀眾的尊重",
+   "src": "images/notice-21.webp"
+  },
+  {
+   "date": "2026-04-08",
+   "title": "商業CP營業中",
+   "src": "images/notice-22.webp"
+  },
+  {
+   "date": "2026-04-13",
+   "title": "警報誤發 請勿那個",
+   "src": "images/notice-23.webp"
+  },
+  {
+   "date": "2026-04-14",
+   "title": "今天一定要洗刷社恐的名號 ft.很多人",
+   "src": "images/notice-24.webp"
+  },
+  {
+   "date": "2026-04-18",
+   "title": "第一次開刀ㄌ",
+   "src": "images/notice-25.webp"
+  },
+  {
+   "date": "2026-05-03",
+   "title": "幽李鈴你在狗叫什麼",
+   "src": "images/notice-26.webp"
+  },
+  {
+   "date": "2026-05-23",
+   "title": "跑步接力歌回2 線上跑路",
+   "src": "images/notice-27.webp"
+  },
+  {
+   "date": "2026-06-10",
+   "title": "出生到現在第一次打麻將 還幫遊戲配音 好羞恥我真的不敢聽",
+   "src": "images/notice-28.webp"
+  },
+  {
+   "date": "2026-06-14",
+   "title": "我將登基成為大王",
+   "src": "images/notice-29.webp"
+  },
+  {
+   "date": "2026-06-25",
+   "title": "我非常憤怒我相當憤怒",
+   "src": "images/notice-30.webp"
+  },
+  {
+   "date": "2026-07-13",
+   "title": "喔嗨喲學妹",
+   "src": "images/notice-31.webp"
+  },
+  {
+   "date": "2026-07-19",
+   "title": "精神上支持閃電日本隊經濟上支持西班牙隊 一日賭徒 晚點看世界盃",
+   "src": "images/notice-32.webp"
+  },
+  {
+   "date": "2026-07-21",
+   "title": "狗尿地毯還沒洗",
+   "src": "images/notice-33.webp"
+  },
+  {
+   "date": "2026-08-15",
+   "title": "我在凶宅的第一天",
+   "src": "images/notice-34.webp"
+  },
+  {
+   "date": "2026-08-19",
+   "title": "我埋Body的第一天",
+   "src": "images/notice-35.webp"
+  },
+  {
+   "date": "2026-08-24",
+   "title": "趕上最後一班車",
+   "src": "images/notice-36.webp"
+  },
+  {
+   "date": "2026-08-26",
+   "title": "我在中油的第一天",
+   "src": "images/notice-37.webp"
+  },
+  {
+   "date": "2026-08-29",
+   "title": "嘎七慎入! 我跟我老公搬家了",
+   "src": "images/notice-38.webp"
+  },
+  {
+   "date": "2026-09-01",
+   "title": "我當攝影師的第一天",
+   "src": "images/notice-39.webp"
+  },
+  {
+   "date": "2026-09-04",
+   "title": "我找到新工作了",
+   "src": "images/notice-40.webp"
+  },
+  {
+   "date": "2026-09-06",
+   "title": "續攤繼續唱",
+   "src": "images/notice-41.webp"
+  },
+  {
+   "date": "2026-09-09",
+   "title": "身上長了奇怪的肉球",
+   "src": "images/notice-42.webp"
+  },
+  {
+   "date": "2026-09-16",
+   "title": "當時退出模仿界是被全球反對的",
+   "src": "images/notice-43.webp"
+  },
+  {
+   "date": "2026-10-06",
+   "title": "我有人生重大改變需要跟大家交代",
+   "src": "images/notice-44.webp"
+  },
+  {
+   "date": "2026-10-29",
+   "title": "轉生了",
+   "src": "images/notice-45.webp"
+  },
+  {
+   "date": "2026-10-30",
+   "title": "恐怖之夜",
+   "src": "images/notice-46.webp"
+  },
+  {
+   "date": "2026-11-05",
+   "title": "多久沒跟我暢聊了 10點連動",
+   "src": "images/notice-47.webp"
+  },
+  {
+   "date": "2026-11-07",
+   "title": "我要唱",
+   "src": "images/notice-48.webp"
+  },
+  {
+   "date": "2026-11-17",
+   "title": "已開始期待GTA6(尊爵PS5擁有者)",
+   "src": "images/notice-49.webp"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "今晚等GTA6發售",
+   "src": "images/notice-50.webp"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "GTA6要來啦！",
+   "src": "images/notice-51.webp"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "繼續GTA",
+   "src": "images/notice-52.webp"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "GTAGTA",
+   "src": "images/notice-53.webp"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "開到凌晨八點少一分打一下",
+   "src": "images/notice-54.webp"
+  },
+  {
+   "date": "2026-11-27",
+   "title": "先跟大家一起排FFK行程然後繼續",
+   "src": "images/notice-55.webp"
+  },
+  {
+   "date": "2026-11-28",
+   "title": "開到早上9點刻不容緩",
+   "src": "images/notice-56.webp"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "測試一下庫東西12點半要出門",
+   "src": "images/notice-57.webp"
+  },
+  {
+   "date": "2026-11-04",
+   "title": "開到早上陪大家排隊 抽獎界的女王",
+   "src": "images/notice-58.webp"
   }
  ],
  "generatedAt": "2026-12-08"
