@@ -98,6 +98,17 @@ window.SITE_DATA = {
    "desc": "那個終於要來了？"
   },
   {
+   "date": "2026-12-08",
+   "type": "歌雜",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "你最i的圖奇歌台回來了",
+   "start": "21:00",
+   "duration": null,
+   "desc": null
+  },
+  {
    "date": "2026-12-04",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1922,6 +1933,68 @@ window.SITE_DATA = {
   {
    "name": "Twitch",
    "sessions": [
+    {
+     "date": "2026-12-08",
+     "stream": "你最i的圖奇歌台回來了",
+     "songs": [
+      {
+       "lang": "中文",
+       "title": "我只怪我自己",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "大人中",
+       "artist": "盧廣仲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "百年好合",
+       "artist": "徐佳瑩",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "不該",
+       "artist": "周杰倫&張惠妹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "數到十",
+       "artist": "曾沛慈",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "像天堂的懸崖",
+       "artist": "李佳薇",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "家後",
+       "artist": "江蕙",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "明天會更好",
+       "artist": null,
+       "note": null,
+       "t": null
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "stream": "測試一下庫東西12點半要出門",
@@ -4871,9 +4944,14 @@ window.SITE_DATA = {
    "src": "images/notice-57.webp"
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-12-04",
    "title": "開到早上陪大家排隊 抽獎界的女王",
    "src": "images/notice-58.webp"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "你最i的圖奇歌台回來了",
+   "src": "images/notice-59.webp"
   }
  ],
  "generatedAt": "2026-12-08"
