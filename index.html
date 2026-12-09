@@ -430,31 +430,33 @@ pages.home = function(){
 
 pages.streams = function(){
   var frag = document.createDocumentFragment();
-  var st = {type:"全部", plat:"全部", q:""};
+  var st = {type:"全部", plat:"全部", year:"全部", q:""};
   frag.appendChild(h("h1",{class:"page-title",text:"直播紀錄"}));
-  frag.appendChild(h("p",{class:"lead",text:"依類型、平台或關鍵字查找。YouTube 直播可直接在頁面內播放。"}));
+  frag.appendChild(h("p",{class:"lead",text:"依年份、類型、平台或關鍵字查找。YouTube 直播可直接在頁面內播放。"}));
 
   function counts(key){
-    var m = {}; D.streams.forEach(function(s){ var k = s[key]; if(k) m[k] = (m[k]||0)+1; });
+    var m = {}; D.streams.forEach(function(s){ var k = key==="year" ? (s.date||"").slice(0,4) : s[key]; if(k) m[k] = (m[k]||0)+1; });
+    if(key==="year") return Object.keys(m).sort().reverse().map(function(k){ return [k, m[k]]; });  // 年份由新到舊
     return Object.keys(m).sort(function(a,b){ return m[b]-m[a]; }).map(function(k){ return [k, m[k]]; });
   }
-  var typeBar = h("div",{class:"chips"}), platBar = h("div",{class:"chips"});
+  var typeBar = h("div",{class:"chips"}), platBar = h("div",{class:"chips"}), yearBar = h("div",{class:"chips"});
   var list = h("div"), count = h("p",{class:"count"});
   function chipBar(bar, items, key){
     clear(bar);
     [["全部", D.streams.length]].concat(items).forEach(function(it){
-      bar.appendChild(h("button",{class:"chip","aria-pressed":String(st[key]===it[0]), onclick:function(){ st[key]=it[0]; chipBar(typeBar,counts("type"),"type"); chipBar(platBar,counts("platform"),"plat"); draw(); }}, it[0], h("em",{text:it[1]})));
+      bar.appendChild(h("button",{class:"chip","aria-pressed":String(st[key]===it[0]), onclick:function(){ st[key]=it[0]; chipBar(yearBar,counts("year"),"year"); chipBar(typeBar,counts("type"),"type"); chipBar(platBar,counts("platform"),"plat"); draw(); }}, it[0], h("em",{text:it[1]})));
     });
   }
   var input = h("input",{type:"search", placeholder:"搜尋標題、簡介…", "aria-label":"搜尋直播", oninput:function(){ st.q = norm(this.value); draw(); }});
   frag.appendChild(h("div",{class:"toolbar"}, platBar, h("div",{class:"search"}, input)));
+  frag.appendChild(h("div",{class:"toolbar", style:"margin-top:4px"}, yearBar));
   frag.appendChild(h("div",{class:"toolbar", style:"margin-top:4px"}, typeBar));
   frag.appendChild(count); frag.appendChild(list);
 
   function draw(){
     clear(list);
     var items = D.streams.filter(function(s){
-      return (st.type==="全部"||s.type===st.type) && (st.plat==="全部"||s.platform===st.plat) &&
+      return (st.type==="全部"||s.type===st.type) && (st.plat==="全部"||s.platform===st.plat) && (st.year==="全部"||(s.date||"").slice(0,4)===st.year) &&
         (!st.q || norm([s.title,s.desc,s.type].join(" ")).indexOf(st.q) >= 0);
     }).sort(function(a,b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
     count.textContent = "共 "+items.length+" 場";
@@ -479,6 +481,7 @@ pages.streams = function(){
     });
   }
   chipBar(platBar, counts("platform"), "plat");
+  chipBar(yearBar, counts("year"), "year");
   chipBar(typeBar, counts("type"), "type");
   draw();
   return frag;
