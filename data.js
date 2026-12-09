@@ -2083,6 +2083,202 @@ window.SITE_DATA = {
        "artist": "孫燕姿",
        "note": null,
        "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "喜劇收場",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "走建國路回家但後座少ㄌ泥",
+       "artist": "多多&以捷",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "路過人間",
+       "artist": "郁可唯",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "說謊",
+       "artist": "林宥嘉",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "是媽媽是女兒",
+       "artist": "黃綺珊&希林娜依·高",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "孤兒樂園",
+       "artist": "王雪晶",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "醜八怪",
+       "artist": "薛之謙",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "後來",
+       "artist": "劉若英",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ハナミズキ",
+       "artist": "一青窈",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "First Love",
+       "artist": "宇多田ヒカル",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "百年好合",
+       "artist": "徐佳瑩",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "有一種悲傷",
+       "artist": "A-Lin",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "心牆",
+       "artist": "郭靜",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "月牙灣",
+       "artist": "F.I.R.",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "歐若拉",
+       "artist": "張韶涵",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "我們的愛",
+       "artist": "F.I.R.",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "舞女",
+       "artist": "陳小雲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "愛情的騙子我問你",
+       "artist": "陳小雲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "含淚跳恰恰",
+       "artist": "謝金燕",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "愛情恰恰",
+       "artist": "羅又華&陳小雲",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "甜蜜蜜",
+       "artist": "鄧麗君",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "妳是我的花朵",
+       "artist": "伍佰&China Blue",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "追追追",
+       "artist": "黃妃",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "台語",
+       "title": "無人熟識",
+       "artist": "張清芳",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "魯冰花",
+       "artist": "曾淑勤",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "隱形的翅膀",
+       "artist": "張韶涵",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "榕樹下",
+       "artist": "余天",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "朋友",
+       "artist": "周華健",
+       "note": null,
+       "t": null
       }
      ]
     },
