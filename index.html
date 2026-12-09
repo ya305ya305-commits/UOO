@@ -517,7 +517,7 @@ pages.collabs = function(){
           h("span",{class:"meta",style:"margin:0",text:[fmtDate(c.date,true), c.start, c.duration ? "直播 "+c.duration : ""].filter(Boolean).join(" · ")})),
         h("h3",{text:c.title||""}),
         h("div",{class:"actions"},
-          c.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(c.videoId, c.title, ap); }},"▶ 播放"+(ap?"（從登場處）":"")) : null,
+          c.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(c.videoId, c.title, ap); }},"▶ 播放") : null,
           href ? h("a", Object.assign({class:"btn"}, ext(href)), "開啟連結 ↗") : null));
       list.appendChild(h("article",{class:"card row"+(c.videoId?"":" nothumb")}, c.videoId ? thumbBox(c.videoId, null, false) : null, info));
     });
