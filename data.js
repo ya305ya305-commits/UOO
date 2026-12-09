@@ -2232,7 +2232,7 @@ window.SITE_DATA = {
        "t": null
       },
       {
-       "lang": "台語",
+       "lang": "中文",
        "title": "妳是我的花朵",
        "artist": "伍佰&China Blue",
        "note": null,
