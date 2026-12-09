@@ -507,14 +507,18 @@ pages.collabs = function(){
     items.forEach(function(c){
       var d = parseDate(c.date), m = d ? d.getFullYear()+" 年 "+(d.getMonth()+1)+" 月" : "";
       if(m !== month){ month = m; list.appendChild(h("div",{class:"month",text:m})); }
+      var ap = c.appear > 0 ? c.appear : null;  // 登場時間（秒）：有值時，播放與連結都從這裡開始
+      var apText = ap ? Math.floor(ap/3600)+":"+String(Math.floor(ap%3600/60)).padStart(2,"0")+":"+String(ap%60).padStart(2,"0") : "";
+      var href = c.videoId ? "https://www.youtube.com/watch?v="+encodeURIComponent(c.videoId)+(ap?"&t="+ap+"s":"") : c.url;
       var info = h("div",null,
         h("div",{class:"badges"},
           c.channel ? h("span",{class:"badge type",text:c.channel}) : null,
+          ap ? h("span",{class:"badge",text:"登場 "+apText}) : null,
           h("span",{class:"meta",style:"margin:0",text:[fmtDate(c.date,true), c.start, c.duration ? "直播 "+c.duration : ""].filter(Boolean).join(" · ")})),
         h("h3",{text:c.title||""}),
         h("div",{class:"actions"},
-          c.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(c.videoId, c.title); }},"▶ 播放") : null,
-          c.url ? h("a", Object.assign({class:"btn"}, ext(c.url)), "開啟連結 ↗") : null));
+          c.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(c.videoId, c.title, ap); }},"▶ 播放"+(ap?"（從登場處）":"")) : null,
+          href ? h("a", Object.assign({class:"btn"}, ext(href)), "開啟連結 ↗") : null));
       list.appendChild(h("article",{class:"card row"+(c.videoId?"":" nothumb")}, c.videoId ? thumbBox(c.videoId, null, false) : null, info));
     });
   }
