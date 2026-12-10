@@ -390,9 +390,9 @@ pages.home = function(){
 
   frag.appendChild(h("section", {class:"hero"}, h("div",{class:"hero-grid"},
     h("div",{class:"hero-text"},
-      h("div",{class:"kicker",text:"非官方資料庫"}),
+      h("div",{class:"kicker",text:"Fan-made archive"}),
       h("h1",{text:(P.name||"").replace(/\.$/,"")}),
-      h("p",{text:"一些整理"})),
+      h("p",{text:"資料整理"})),
     P.reference ? h("div",{class:"hero-img"}, h("img",{src:P.reference, alt:"角色三視圖"})) : null)));
 
   // quick numbers
@@ -712,7 +712,7 @@ function route(){
   clear(app); app.appendChild(pages[p]());
   window.scrollTo(0,0);
   var titles = {home:"", streams:"直播紀錄 · ", collabs:"連動紀錄 · ", songs:"時間軸歌單 · ", songlist:"歌單 · ", works:"作品 · ", looks:"造型配件 · ", notices:"Twitch開台通知 · "};
-  document.title = titles[p] + (D.profile.name||"").replace(/\.$/,"") + " 資料站";
+  document.title = titles[p] + (D.profile.name||"").replace(/\.$/,"") + " 資料庫";
 }
 window.addEventListener("hashchange", route);
 document.getElementById("brandName").textContent = (D.profile.name||"").replace(/\.$/,"");
