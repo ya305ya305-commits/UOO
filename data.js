@@ -87,6 +87,17 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-10",
+   "type": "遊雜",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "早安公主王子",
+   "start": "08:00",
+   "duration": null,
+   "desc": null
+  },
+  {
    "date": "2026-12-09",
    "type": "企劃",
    "platform": "YouTube",
@@ -5287,6 +5298,11 @@ window.SITE_DATA = {
    "date": "2026-12-08",
    "title": "你最i的圖奇歌台回來了",
    "src": "images/notice-59.webp"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "早安公主王子",
+   "src": "images/notice-60.webp"
   }
  ],
  "generatedAt": "2026-12-10"
