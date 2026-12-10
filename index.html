@@ -387,16 +387,12 @@ pages.home = function(){
     var left = Math.round((next - today)/864e5);
     bdText = left === 0 ? "今天生日 🎂" : "還有 "+left+" 天";
   }
-  var stats = h("div", {class:"stats"});
-  if(days) stats.appendChild(h("div",{class:"stat"}, h("b",{text:days+" 天"}), h("span",{text:"出道 "+fmtDate(P.debut)})));
-  if(bdText) stats.appendChild(h("div",{class:"stat"}, h("b",{text:bdText}), h("span",{text:"生日 "+P.birthday.replace("-","/")})));
 
   frag.appendChild(h("section", {class:"hero"}, h("div",{class:"hero-grid"},
     h("div",{class:"hero-text"},
       h("div",{class:"kicker",text:"Fan-made archive"}),
       h("h1",{text:(P.name||"").replace(/\.$/,"")}),
-      h("p",{text:"資料整理"}),
-      stats),
+      h("p",{text:"資料整理"})),
     P.reference ? h("div",{class:"hero-img"}, h("img",{src:P.reference, alt:"角色三視圖"})) : null)));
 
   // quick numbers
@@ -419,10 +415,12 @@ pages.home = function(){
   frag.appendChild(h("h2",{class:"sec",text:"關於"}));
   var f = h("div",{class:"facts"});
   function fact(label, node){ f.appendChild(h("div",{class:"card fact"}, h("small",{text:label}), h("div",null,node))); }
-  if(P.fanName) fact("粉絲名", P.fanName);
-  if(P.height) fact("身高", P.height);
   if(P.illustrator && P.illustrator.name) fact("形象設計 Illustrator", P.illustrator.url ? h("a", ext(P.illustrator.url), P.illustrator.name) : P.illustrator.name);
   if(P.modeler && P.modeler.name) fact("Live2D 模型師", P.modeler.url ? h("a", ext(P.modeler.url), P.modeler.name) : P.modeler.name);
+  if(P.fanName) fact("粉絲名", P.fanName);
+  if(days) fact("出道", fmtDate(P.debut)+"（第 "+days+" 天）");
+  if(bdText) fact("生日", P.birthday.replace("-","/")+"（"+bdText+"）");
+  if(P.height) fact("身高", P.height);
   if(P.hashtags) fact("主題標籤 Hashtag", hashtagNodes(P.hashtags));
   frag.appendChild(f);
   return frag;
