@@ -94,7 +94,7 @@ window.SITE_DATA = {
    "videoId": "5vf6iuROhmQ",
    "title": "【重要發表】但是每300同接就吃一顆乒乓球",
    "start": "21:00",
-   "duration": null,
+   "duration": "1:04:07",
    "desc": "那個終於要來了？"
   },
   {
@@ -1452,6 +1452,16 @@ window.SITE_DATA = {
    "appear": null
   },
   {
+   "date": "2026-09-18",
+   "channel": "麵音白湯 Paitan",
+   "url": "https://www.youtube.com/watch?v=m2JKEnX83DI",
+   "videoId": "m2JKEnX83DI",
+   "title": "🍜 【今天我有哪裡不一樣】一點都難不倒我吧 對吧...【白湯】",
+   "start": "21:00",
+   "duration": "2:22:14",
+   "appear": 6316
+  },
+  {
    "date": "2026-09-17",
    "channel": "宅宅軍團長 VTuber Ch.",
    "url": "https://www.youtube.com/watch?v=RRMVAeiA5G0",
@@ -1599,6 +1609,16 @@ window.SITE_DATA = {
    "title": "【酒雜女子會】約了上次露營的夥伴們暢聊暢飲！┊音羽りる",
    "start": "20:12",
    "duration": "4:34:24",
+   "appear": null
+  },
+  {
+   "date": "2026-03-13",
+   "channel": "Letizia ch.蕾蒂希婭",
+   "url": "https://www.youtube.com/watch?v=d0CjYVhQTG4",
+   "videoId": "d0CjYVhQTG4",
+   "title": "【銳評討論】Vtuber不該做的25件事情，真督假督？ ft.@u00_Vtuber /幽李鈴【蕾蒂希婭 Letizia",
+   "start": "20:00",
+   "duration": "2:12:36",
    "appear": null
   },
   {
@@ -2249,7 +2269,7 @@ window.SITE_DATA = {
        "t": null
       },
       {
-       "lang": "台語",
+       "lang": "中文",
        "title": "妳是我的花朵",
        "artist": "伍佰&China Blue",
        "note": null,
@@ -4133,6 +4153,13 @@ window.SITE_DATA = {
  ],
  "shorts": [
   {
+   "date": "2026-12-10",
+   "url": "https://www.youtube.com/shorts/85_VCFgllUU",
+   "videoId": "85_VCFgllUU",
+   "title": "【耳機推薦】受不了你們欸！只能一下下喔...",
+   "duration": null
+  },
+  {
    "date": "2026-12-07",
    "url": "https://www.youtube.com/shorts/EiIuHSQfDQE",
    "videoId": "EiIuHSQfDQE",
@@ -4959,6 +4986,10 @@ window.SITE_DATA = {
   {
    "date": "2026-12-03",
    "src": "images/look-45.webp"
+  },
+  {
+   "date": "2026-12-09",
+   "src": "images/look-46.webp"
   }
  ],
  "notices": [
@@ -5258,5 +5289,5 @@ window.SITE_DATA = {
    "src": "images/notice-59.webp"
   }
  ],
- "generatedAt": "2026-12-09"
+ "generatedAt": "2026-12-10"
 };
