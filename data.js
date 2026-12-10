@@ -1457,7 +1457,7 @@ window.SITE_DATA = {
    "channel": "希洛萊昂 Shiro Leon",
    "url": "https://www.youtube.com/watch?v=bx3NHXXtrhA",
    "videoId": "bx3NHXXtrhA",
-   "title": "【新手帶娃模擬室】來看看誰會是最合格的家長神隊友？ feat.格萊伊、幽李鈴、宵【希洛萊昂 Shiro Leon】#萊覲見 #初見歓迎",
+   "title": "【新手帶娃模擬室】來看看誰會是最合格的家長神隊友？ feat.格萊伊、幽李鈴、宵、野獸先生MrBeast【希洛萊昂 Shiro Leon】#萊覲見 #初見歓迎",
    "start": "20:00",
    "duration": "2:31:03",
    "appear": null
