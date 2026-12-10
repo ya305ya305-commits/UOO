@@ -390,8 +390,6 @@ pages.home = function(){
   var stats = h("div", {class:"stats"});
   if(days) stats.appendChild(h("div",{class:"stat"}, h("b",{text:days+" 天"}), h("span",{text:"出道 "+fmtDate(P.debut)})));
   if(bdText) stats.appendChild(h("div",{class:"stat"}, h("b",{text:bdText}), h("span",{text:"生日 "+P.birthday.replace("-","/")})));
-  if(P.height) stats.appendChild(h("div",{class:"stat"}, h("b",{text:P.height}), h("span",{text:"身高"})));
-  if(P.fanName) stats.appendChild(h("div",{class:"stat"}, h("b",{text:P.fanName}), h("span",{text:"粉絲名"})));
 
   frag.appendChild(h("section", {class:"hero"}, h("div",{class:"hero-grid"},
     h("div",{class:"hero-text"},
@@ -421,6 +419,8 @@ pages.home = function(){
   frag.appendChild(h("h2",{class:"sec",text:"關於"}));
   var f = h("div",{class:"facts"});
   function fact(label, node){ f.appendChild(h("div",{class:"card fact"}, h("small",{text:label}), h("div",null,node))); }
+  if(P.fanName) fact("粉絲名", P.fanName);
+  if(P.height) fact("身高", P.height);
   if(P.illustrator && P.illustrator.name) fact("形象設計 Illustrator", P.illustrator.url ? h("a", ext(P.illustrator.url), P.illustrator.name) : P.illustrator.name);
   if(P.modeler && P.modeler.name) fact("Live2D 模型師", P.modeler.url ? h("a", ext(P.modeler.url), P.modeler.name) : P.modeler.name);
   if(P.hashtags) fact("主題標籤 Hashtag", hashtagNodes(P.hashtags));
