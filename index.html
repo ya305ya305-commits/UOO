@@ -245,7 +245,7 @@ footer p{margin:2px 0}
 
 <footer>
   <div class="wrap">
-    <p id="foot1">本站為粉絲整理,並非本人經營,僅供交流。</p>
+    <p id="foot1">本站為觀眾整理,並非本人經營,僅供交流。</p>
     <p>影片、圖片與歌曲的著作權皆屬各權利人所有。</p>
     <p id="foot2"></p>
   </div>
@@ -390,9 +390,9 @@ pages.home = function(){
 
   frag.appendChild(h("section", {class:"hero"}, h("div",{class:"hero-grid"},
     h("div",{class:"hero-text"},
-      h("div",{class:"kicker",text:"Fan-made archive"}),
+      h("div",{class:"kicker",text:"非官方"}),
       h("h1",{text:(P.name||"").replace(/\.$/,"")}),
-      h("p",{text:"資料整理"})),
+      h("p",{text:"整理了一些"})),
     P.reference ? h("div",{class:"hero-img"}, h("img",{src:P.reference, alt:"角色三視圖"})) : null)));
 
   // quick numbers
