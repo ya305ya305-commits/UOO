@@ -51,6 +51,11 @@ window.SITE_DATA = {
     "url": "https://www.facebook.com/profile.php?id=61581848154045"
    },
    {
+    "label": "Discord",
+    "text": "U00幽靈病院",
+    "url": "https://discord.com/invite/Xu5PxCv3Mx"
+   },
+   {
     "label": "棉花糖 Marshmallow",
     "text": "幽李鈴女士",
     "url": "https://marshmallow-qa.com/p787ypn8ix7y44x?t=xvIID2&utm_medium=url_text&utm_source=promotion"
