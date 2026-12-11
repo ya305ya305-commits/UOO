@@ -27,7 +27,7 @@ window.SITE_DATA = {
    },
    {
     "label": "X",
-    "text": "幽李鈴 Uririn👻 護士Vtuber💗",
+    "text": "幽李鈴 Uririn 👻💉💗",
     "url": "https://x.com/U00Vtuber"
    },
    {
@@ -86,6 +86,17 @@ window.SITE_DATA = {
   "reference": "images/reference.webp"
  },
  "streams": [
+  {
+   "date": "2026-12-11",
+   "type": "遊雜",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "暫時頑逆GTA一天 0.0",
+   "start": "09:00",
+   "duration": null,
+   "desc": null
+  },
   {
    "date": "2026-12-10",
    "type": "遊雜",
@@ -5303,7 +5314,12 @@ window.SITE_DATA = {
    "date": "2026-12-10",
    "title": "早安公主王子",
    "src": "images/notice-60.webp"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "暫時頑逆GTA一天 0.0",
+   "src": "images/notice-61.webp"
   }
  ],
- "generatedAt": "2026-12-10"
+ "generatedAt": "2026-12-11"
 };
