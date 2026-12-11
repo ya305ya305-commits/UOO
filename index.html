@@ -230,7 +230,7 @@ footer p{margin:2px 0}
     <nav id="nav" aria-label="主要選單">
       <a href="#home" data-p="home">首頁</a>
       <a href="#streams" data-p="streams">直播紀錄</a>
-      <a href="#collabs" data-p="collabs">連動紀錄</a>
+      <a href="#collabs" data-p="collabs">他台連動</a>
       <a href="#songs" data-p="songs">時間軸歌單</a>
       <a href="#songlist" data-p="songlist">歌單</a>
       <a href="#works" data-p="works">作品</a>
@@ -489,7 +489,7 @@ pages.streams = function(){
 pages.collabs = function(){
   var frag = document.createDocumentFragment();
   var st = {q:""};
-  frag.appendChild(h("h1",{class:"page-title",text:"連動紀錄"}));
+  frag.appendChild(h("h1",{class:"page-title",text:"他台連動"}));
   frag.appendChild(h("p",{class:"lead",text:"和其他實況主一起的直播。可依頻道或標題關鍵字查找。"}));
   var list = h("div"), count = h("p",{class:"count"});
   var input = h("input",{type:"search", placeholder:"搜尋頻道或標題…", "aria-label":"搜尋連動", oninput:function(){ st.q = norm(this.value); draw(); }});
@@ -501,7 +501,7 @@ pages.collabs = function(){
       return (c.url || c.videoId) && (!st.q || norm([c.channel,c.title].join(" ")).indexOf(st.q) >= 0);  // 沒有影片連結的不列出
     }).sort(function(a,b){ return (a.date||"") < (b.date||"") ? 1 : (a.date||"") > (b.date||"") ? -1 : 0; });
     count.textContent = "共 "+items.length+" 場";
-    if(!items.length){ list.appendChild(h("div",{class:"empty",text:"沒有符合的連動紀錄。"})); return; }
+    if(!items.length){ list.appendChild(h("div",{class:"empty",text:"沒有符合的他台連動。"})); return; }
     var month = "";
     items.forEach(function(c){
       var d = parseDate(c.date), m = d ? d.getFullYear()+" 年 "+(d.getMonth()+1)+" 月" : "";
@@ -712,7 +712,7 @@ function route(){
   });
   clear(app); app.appendChild(pages[p]());
   window.scrollTo(0,0);
-  var titles = {home:"", streams:"直播紀錄 · ", collabs:"連動紀錄 · ", songs:"時間軸歌單 · ", songlist:"歌單 · ", works:"作品 · ", looks:"造型配件 · ", notices:"Twitch開台通知 · "};
+  var titles = {home:"", streams:"直播紀錄 · ", collabs:"他台連動 · ", songs:"時間軸歌單 · ", songlist:"歌單 · ", works:"作品 · ", looks:"造型配件 · ", notices:"Twitch開台通知 · "};
   document.title = titles[p] + (D.profile.name||"").replace(/\.$/,"") + " 資料庫";
 }
 window.addEventListener("hashchange", route);
