@@ -92,6 +92,28 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-13",
+   "type": "歌雜",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "動漫妹妹在海邊",
+   "start": "19:00",
+   "duration": null,
+   "desc": null
+  },
+  {
+   "date": "2026-12-12",
+   "type": "遊雜",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "今天要跟大家看ONLY FANS",
+   "start": "08:30",
+   "duration": null,
+   "desc": null
+  },
+  {
    "date": "2026-12-11",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1469,6 +1491,16 @@ window.SITE_DATA = {
  ],
  "collabs": [
   {
+   "date": "2026-12-12",
+   "channel": "宮氏海水浴場 🌊  公視VTuber幽夜南栖、海月波波、凱文布魯",
+   "url": "https://www.youtube.com/watch?v=66u8i0tIwX4",
+   "videoId": "66u8i0tIwX4",
+   "title": "【LIVE】2026第四屆金V獎頒獎典禮！Hebi首次台灣公演舞台，豬哥亮傳奇現身！",
+   "start": "17:00",
+   "duration": "5:42:23",
+   "appear": 15129
+  },
+  {
    "date": "2026-09-30",
    "channel": "希洛萊昂 Shiro Leon",
    "url": "https://www.youtube.com/watch?v=bx3NHXXtrhA",
@@ -1997,6 +2029,375 @@ window.SITE_DATA = {
   {
    "name": "Twitch",
    "sessions": [
+    {
+     "date": "2026-12-13",
+     "stream": "動漫妹妹在海邊",
+     "songs": [
+      {
+       "lang": "日文",
+       "title": "変わらないもの",
+       "artist": "奥華子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "わかってるよ。",
+       "artist": "さんひ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "たばこ",
+       "artist": "コレサワ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "キミを忘れないよ",
+       "artist": "大原櫻子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "フィナーレ。",
+       "artist": "eill",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "トロイメライ",
+       "artist": "ルルティア",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "CHOCOLAT",
+       "artist": "TCY FORCE feat. Mariya Ise",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "sign 0",
+       "artist": "Chouchou",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ほろよい",
+       "artist": "さんひ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "いかないで",
+       "artist": "想太",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "夏の幻",
+       "artist": "Omoinotake",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "i love you",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "PINK BLOOD",
+       "artist": "宇多田ヒカル",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "失恋ソング沢山聴いて 泣いてばかりの私はもう",
+       "artist": "りりあ。",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "わかってるよ。",
+       "artist": "さんひ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ほろよい",
+       "artist": "さんひ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "恋は混沌の隷也",
+       "artist": "後ろから這いより隊G",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Fast Forward",
+       "artist": "Monkey Majik",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Perfect-area complete!",
+       "artist": "麻生夏子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "美しき残酷な世界",
+       "artist": "日笠陽子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "魂のルフラン",
+       "artist": "高橋洋子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "残酷な天使のテーゼ",
+       "artist": "高橋洋子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "中文",
+       "title": "哈姆太郎(中文版)",
+       "artist": null,
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "チチをもげ！",
+       "artist": "高橋広樹",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ホウキ雲",
+       "artist": "RYTHEM",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Butter-Fly",
+       "artist": "和田光司",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "R★O★C★K★S",
+       "artist": "HOUND DOG",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "遙か彼方",
+       "artist": "ASIAN KUNG-FU GENERATION",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "AGAIN",
+       "artist": "YUI",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "空想メソロギヰ",
+       "artist": "妖精帝國",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "粉雪",
+       "artist": "Remioromen",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "空色デイズ",
+       "artist": "中川翔子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "CHANGE THE WORLD",
+       "artist": "V6",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "I am",
+       "artist": "hitomi",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Grip!",
+       "artist": "Every Little Thing",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ひぐらしのなく頃に",
+       "artist": "島みやえい子",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "瞬間センチメンタル",
+       "artist": "SCANDAL",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Period",
+       "artist": "CHEMISTRY",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "鬼ノ宴",
+       "artist": "友成空",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "東京フラッシュ",
+       "artist": "Vaundy",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "No Time To Die",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "英文",
+       "title": "everything i wanted",
+       "artist": "Billie Eilish",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "不可幸力",
+       "artist": "Vaundy",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "踊り子",
+       "artist": "Vaundy",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "Bunny Girl",
+       "artist": "AKASAKI",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "ド屑",
+       "artist": "なきそ",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "死ぬのがいいわ",
+       "artist": "藤井風",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "死ぬのがいいわ(米版)",
+       "artist": null,
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "蝶々結び",
+       "artist": "Aimer",
+       "note": null,
+       "t": null
+      },
+      {
+       "lang": "日文",
+       "title": "10月無口な君を忘れる",
+       "artist": "あたらよ",
+       "note": null,
+       "t": null
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "stream": "今天要跟大家看ONLY FANS",
+     "songs": [
+      {
+       "lang": "日文",
+       "title": "チチをもげ！",
+       "artist": "高橋広樹",
+       "note": null,
+       "t": null
+      }
+     ]
+    },
     {
      "date": "2026-12-08",
      "stream": "你最i的圖奇歌台回來了",
@@ -2986,7 +3387,7 @@ window.SITE_DATA = {
        "t": null
       },
       {
-       "lang": "台語",
+       "lang": "中文",
        "title": "舅媽",
        "artist": "巴大雄",
        "note": null,
@@ -3626,7 +4027,7 @@ window.SITE_DATA = {
        "t": 4596
       },
       {
-       "lang": "台語",
+       "lang": "中文",
        "title": "舅媽",
        "artist": "巴大雄",
        "note": null,
@@ -5017,6 +5418,10 @@ window.SITE_DATA = {
   {
    "date": "2026-12-09",
    "src": "images/look-46.webp"
+  },
+  {
+   "date": "2026-12-13",
+   "src": "images/look-47.webp"
   }
  ],
  "notices": [
@@ -5324,7 +5729,17 @@ window.SITE_DATA = {
    "date": "2026-12-11",
    "title": "暫時頑逆GTA一天 0.0",
    "src": "images/notice-61.webp"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "今天要跟大家看ONLY FANS",
+   "src": "images/notice-62.webp"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "動漫妹妹在海邊",
+   "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-11"
+ "generatedAt": "2026-12-14"
 };
