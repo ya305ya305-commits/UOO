@@ -264,7 +264,7 @@ window.SITE_DATA = {
    "videoId": "9pO9vCW5Lns",
    "title": "股市賠得很慘嗎 沒有一杯酒解決不了的問題",
    "start": "23:00",
-   "duration": null,
+   "duration": "3:49:32",
    "desc": null
   },
   {
@@ -407,7 +407,7 @@ window.SITE_DATA = {
    "videoId": "zJR2xslaPho",
    "title": "【會限】 好多東西要偷偷給大家看",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:30:36",
    "desc": null
   },
   {
@@ -605,7 +605,7 @@ window.SITE_DATA = {
    "videoId": "zVMO5fCmqWw",
    "title": "【會員限定】講秘密",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:53:54",
    "desc": null
   },
   {
@@ -737,7 +737,7 @@ window.SITE_DATA = {
    "videoId": "icqz9tf0tkY",
    "title": "【對到眼20次】就當作新男友介紹給我媽【幽李鈴／Uririn】",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:17:07",
    "desc": null
   },
   {
@@ -748,7 +748,7 @@ window.SITE_DATA = {
    "videoId": "0-ISidVOhoM",
    "title": "【急】會員快來幫我想辦法【幽李鈴／Uririn】",
    "start": "23:05",
-   "duration": null,
+   "duration": "2:19:50",
    "desc": null
   },
   {
@@ -836,7 +836,7 @@ window.SITE_DATA = {
    "videoId": "lU14OrwDTVM",
    "title": "【會員限定】喝點小酒跟你們說說心裡話【幽李鈴／Uririn】",
    "start": "21:15",
-   "duration": null,
+   "duration": "4:47:04",
    "desc": null
   },
   {
@@ -880,7 +880,7 @@ window.SITE_DATA = {
    "videoId": "YAttpmHJB0c",
    "title": "第一次開刀ㄌ",
    "start": "21:00",
-   "duration": null,
+   "duration": "1:52:23",
    "desc": null
   },
   {
@@ -891,7 +891,7 @@ window.SITE_DATA = {
    "videoId": "br58_n6wpRY",
    "title": "今天一定要洗刷社恐的名號 ft.很多人",
    "start": "21:00",
-   "duration": null,
+   "duration": "4:36:22",
    "desc": null
   },
   {
@@ -902,7 +902,7 @@ window.SITE_DATA = {
    "videoId": "f8TplxOC-1Q",
    "title": "警報誤發 請勿那個",
    "start": "17:40",
-   "duration": null,
+   "duration": "6:12:06",
    "desc": null
   },
   {
@@ -924,7 +924,7 @@ window.SITE_DATA = {
    "videoId": "1hxdIF6Uiyw",
    "title": "商業CP營業中",
    "start": "21:30",
-   "duration": null,
+   "duration": "2:31:20",
    "desc": null
   },
   {
@@ -946,7 +946,7 @@ window.SITE_DATA = {
    "videoId": "N6VkENwF-Sg",
    "title": "你現在在嘲笑一個贏家",
    "start": "23:00",
-   "duration": null,
+   "duration": "3:34:49",
    "desc": null
   },
   {
@@ -979,7 +979,7 @@ window.SITE_DATA = {
    "videoId": "tpAusymoJ5I",
    "title": "慶祝我獲得˙紫勾勾  接下來就是獲得天下",
    "start": "20:00",
-   "duration": null,
+   "duration": "3:56:35",
    "desc": null
   },
   {
@@ -990,7 +990,7 @@ window.SITE_DATA = {
    "videoId": "Ny8gfYGmcd8",
    "title": "【會員限定】猜猜我要幹嘛",
    "start": "21:00",
-   "duration": null,
+   "duration": "5:30:04",
    "desc": null
   },
   {
@@ -1001,7 +1001,7 @@ window.SITE_DATA = {
    "videoId": "fyhiArNSYlI",
    "title": "時間管理大師",
    "start": "17:15",
-   "duration": null,
+   "duration": "2:15:12",
    "desc": null
   },
   {
@@ -1012,7 +1012,7 @@ window.SITE_DATA = {
    "videoId": "gQGomfHYcFs",
    "title": "我快過世了",
    "start": "7:40",
-   "duration": null,
+   "duration": "4:24:10",
    "desc": null
   },
   {
@@ -1067,7 +1067,7 @@ window.SITE_DATA = {
    "videoId": "6ioAHZx2ryw",
    "title": "我不要我不要我不要",
    "start": "07:40",
-   "duration": null,
+   "duration": "2:20:37",
    "desc": null
   },
   {
@@ -1078,7 +1078,7 @@ window.SITE_DATA = {
    "videoId": "qQsnu55_NH4",
    "title": "這裡是弱者的地獄 勝者為王敗者為奴",
    "start": "16:10",
-   "duration": null,
+   "duration": "4:51:26",
    "desc": null
   },
   {
@@ -1100,7 +1100,7 @@ window.SITE_DATA = {
    "videoId": "rEilEYuWrIA",
    "title": "聊天一下等下載",
    "start": "23:00",
-   "duration": null,
+   "duration": "3:09:15",
    "desc": null
   },
   {
@@ -1122,7 +1122,7 @@ window.SITE_DATA = {
    "videoId": "BR9E0zSB5EE",
    "title": "我遺失了重要的東西",
    "start": "09:00",
-   "duration": null,
+   "duration": "3:04:56",
    "desc": null
   },
   {
@@ -1133,7 +1133,7 @@ window.SITE_DATA = {
    "videoId": "OSUtfe_-lpg",
    "title": "這是來自2010年的廣播電台",
    "start": "06:30",
-   "duration": null,
+   "duration": "4:35:35",
    "desc": null
   },
   {
@@ -1144,7 +1144,7 @@ window.SITE_DATA = {
    "videoId": "edlcKlwVgQk",
    "title": "【會員限定】坐巴士突然有人在旁邊唱歌",
    "start": "21:00",
-   "duration": null,
+   "duration": "4:19:00",
    "desc": null
   },
   {
@@ -1155,7 +1155,7 @@ window.SITE_DATA = {
    "videoId": "VRFQTncnXtQ",
    "title": "即將是讓你看的很安心的直播    晚點可能獎勵自己不打恐怖遊戲",
    "start": "20:00",
-   "duration": null,
+   "duration": "5:21:00",
    "desc": null
   },
   {
@@ -1166,7 +1166,7 @@ window.SITE_DATA = {
    "videoId": "aWzMAJ7afj0",
    "title": "你知道今天「開工」嗎",
    "start": "06:00",
-   "duration": null,
+   "duration": "6:17:53",
    "desc": null
   },
   {
@@ -1188,7 +1188,7 @@ window.SITE_DATA = {
    "videoId": "QecR29OI2ck",
    "title": "除夕了 | 緊急臨時相親帶位姑娘",
    "start": "06:40",
-   "duration": null,
+   "duration": "6:18:02",
    "desc": null
   },
   {
@@ -1221,7 +1221,7 @@ window.SITE_DATA = {
    "videoId": "lm8bQmDQp-8",
    "title": "大貨卡司機 幽李財(財哥) 準時發車",
    "start": "06:00",
-   "duration": null,
+   "duration": "6:28:29",
    "desc": null
   },
   {
@@ -1232,7 +1232,7 @@ window.SITE_DATA = {
    "videoId": "MTNSfXpslA4",
    "title": "種棒孝媳 幽李鈴漫畫化",
    "start": "21:00",
-   "duration": null,
+   "duration": "9:35:05",
    "desc": null
   },
   {
@@ -1254,7 +1254,7 @@ window.SITE_DATA = {
    "videoId": "eLcS_t9bu54",
    "title": "跟各位牛馬一起上班",
    "start": "05:30",
-   "duration": null,
+   "duration": "5:25:38",
    "desc": null
   },
   {
@@ -1276,7 +1276,7 @@ window.SITE_DATA = {
    "videoId": "pBt-pk4Jm8s",
    "title": "殺個片甲不留",
    "start": "20:00",
-   "duration": null,
+   "duration": "3:44:15",
    "desc": null
   },
   {
@@ -1287,7 +1287,7 @@ window.SITE_DATA = {
    "videoId": "Rt-E_RI0ffw",
    "title": "快閃練歌",
    "start": "04:00",
-   "duration": null,
+   "duration": "2:34:38",
    "desc": null
   },
   {
@@ -1309,7 +1309,7 @@ window.SITE_DATA = {
    "videoId": "Q3ffqBot4OI",
    "title": "讓大家回想起我是護理師",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:42:20",
    "desc": null
   },
   {
@@ -1320,7 +1320,7 @@ window.SITE_DATA = {
    "videoId": "GOTc2xgBHq4",
    "title": "賭賭賭 嘟嘟嘟",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:26:57",
    "desc": null
   },
   {
@@ -1353,7 +1353,7 @@ window.SITE_DATA = {
    "videoId": "HunY1CF0ezs",
    "title": "夾子音醫院聯賽 BO5賽事 CALLIN",
    "start": "21:00",
-   "duration": null,
+   "duration": "1:08:44",
    "desc": null
   },
   {
@@ -1364,7 +1364,7 @@ window.SITE_DATA = {
    "videoId": "KIAUz5M13wo",
    "title": "【會員限定】秘密",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:38:58",
    "desc": null
   },
   {
@@ -1408,7 +1408,7 @@ window.SITE_DATA = {
    "videoId": "v0BAHTKUHho",
    "title": "115年 生物老師 幽李鈴 第八節",
    "start": "21:00",
-   "duration": null,
+   "duration": "0:49:56",
    "desc": null
   },
   {
@@ -1419,7 +1419,7 @@ window.SITE_DATA = {
    "videoId": "7LmRg4qqk4M",
    "title": "【會員限定】看沒看到的履歷！！順便跨年啦！！！",
    "start": "22:15",
-   "duration": null,
+   "duration": "2:49:03",
    "desc": null
   },
   {
@@ -4581,626 +4581,619 @@ window.SITE_DATA = {
  ],
  "shorts": [
   {
-   "date": "2026-12-10",
-   "url": "https://www.youtube.com/shorts/85_VCFgllUU",
-   "videoId": "85_VCFgllUU",
-   "title": "【耳機推薦】受不了你們欸！只能一下下喔...",
-   "duration": null
-  },
-  {
-   "date": "2026-12-07",
-   "url": "https://www.youtube.com/shorts/EiIuHSQfDQE",
-   "videoId": "EiIuHSQfDQE",
-   "title": "我對醫生的深仇大恨...",
-   "duration": null
+   "date": "2026-12-12",
+   "url": "https://www.youtube.com/shorts/7Th6GcVlss4",
+   "videoId": "7Th6GcVlss4",
+   "title": "被BAN台前的垂死掙扎.. #short #shorts",
+   "duration": "0:00:29"
   },
   {
    "date": "2026-12-02",
    "url": "https://www.youtube.com/shorts/NMIT-X7-JcI",
    "videoId": "NMIT-X7-JcI",
-   "title": "調查我的觀眾都花了多少錢在我身上？！..",
-   "duration": null
+   "title": "調查我的觀眾都花了多少錢在我身上？！..#shorts #short",
+   "duration": "0:00:38"
   },
   {
    "date": "2026-11-28",
    "url": "https://www.youtube.com/shorts/YjGd6Tb9e-o",
    "videoId": "YjGd6Tb9e-o",
-   "title": "我的台連續兩天開出gta6的序號！？...",
-   "duration": null
+   "title": "我的台連續兩天開出gta6的序號！？...#shorts #short",
+   "duration": "0:00:56"
   },
   {
    "date": "2026-11-26",
    "url": "https://www.youtube.com/shorts/7u-2VGSLJSo",
    "videoId": "7u-2VGSLJSo",
-   "title": "前護理師玩護理師模擬器的樣子...",
-   "duration": null
+   "title": "前護理師玩護理師模擬器的樣子...#shorts #short",
+   "duration": "0:00:58"
   },
   {
    "date": "2026-11-19",
    "url": "https://www.youtube.com/shorts/uMvD5XsTEfM",
    "videoId": "uMvD5XsTEfM",
-   "title": "Vtuber 玩GTA6遇到的bug太好笑",
-   "duration": null
+   "title": "Vtuber 玩GTA6遇到的bug太好笑 #shorts #short #gta6",
+   "duration": "0:00:35"
   },
   {
    "date": "2026-11-10",
    "url": "https://www.youtube.com/shorts/3lc4sulspt0",
    "videoId": "3lc4sulspt0",
-   "title": "Vtuber差點在外面暴露身份!?...",
-   "duration": null
+   "title": "Vtuber差點在外面暴露身份!?...#shorts #short",
+   "duration": "0:00:49"
   },
   {
    "date": "2026-11-04",
    "url": "https://www.youtube.com/shorts/oUFyt-BuaMo",
    "videoId": "oUFyt-BuaMo",
-   "title": "好像話題越聊越敏感了...",
-   "duration": null
+   "title": "好像話題越聊越敏感了...#shorts #short",
+   "duration": "0:00:58"
   },
   {
    "date": "2026-10-31",
    "url": "https://www.youtube.com/shorts/M4DRh3Qunuw",
    "videoId": "M4DRh3Qunuw",
-   "title": "我人生中誤會最大最荒謬的事情...",
-   "duration": null
+   "title": "我人生中誤會最大最荒謬的事情...#shorts #short",
+   "duration": "0:01:20"
   },
   {
    "date": "2026-10-28",
    "url": "https://www.youtube.com/shorts/jx6gd4AYN64",
    "videoId": "jx6gd4AYN64",
-   "title": "Vtuber沒抽到卡要送觀眾一萬!?",
-   "duration": null
+   "title": "Vtuber沒抽到卡要送觀眾一萬!? #shorts #short",
+   "duration": "0:00:35"
   },
   {
    "date": "2026-10-23",
    "url": "https://www.youtube.com/shorts/Xg-Vd1YtIsU",
    "videoId": "Xg-Vd1YtIsU",
-   "title": "為什麼要問別人的媽媽是不是單身啦...",
-   "duration": null
+   "title": "為什麼要問別人的媽媽是不是單身啦...#shorts #short",
+   "duration": "0:00:33"
   },
   {
    "date": "2026-10-20",
    "url": "https://www.youtube.com/shorts/ywI5y2x-BII",
    "videoId": "ywI5y2x-BII",
-   "title": "朋友覺得我是瘋子才來做V...",
-   "duration": null
+   "title": "朋友覺得我是瘋子才來做V...#shorts #short",
+   "duration": "0:00:40"
   },
   {
    "date": "2026-10-14",
    "url": "https://www.youtube.com/shorts/OSOw27WZU-A",
    "videoId": "OSOw27WZU-A",
-   "title": "被護校同學爆料感情狀況...",
-   "duration": null
+   "title": "被護校同學爆料感情狀況...#shorts #short",
+   "duration": "0:00:34"
   },
   {
    "date": "2026-10-08",
    "url": "https://www.youtube.com/shorts/uhFcp1yUkkw",
    "videoId": "uhFcp1yUkkw",
-   "title": "護士跟病人交往的案例..?",
-   "duration": null
+   "title": "護士跟病人交往的案例..? #short #shorts",
+   "duration": "0:00:42"
   },
   {
    "date": "2026-10-03",
    "url": "https://www.youtube.com/shorts/rw3kDBZvTTE",
    "videoId": "rw3kDBZvTTE",
-   "title": "被護校同學暴露我的真實年齡!?...",
-   "duration": null
+   "title": "被護校同學暴露我的真實年齡!?...#shorts #short",
+   "duration": "0:00:30"
   },
   {
    "date": "2026-09-28",
    "url": "https://www.youtube.com/shorts/sxnXihi2HQc",
    "videoId": "sxnXihi2HQc",
-   "title": "找護校學生時期的朋友來爆我的料!?...",
-   "duration": null
+   "title": "找護校學生時期的朋友來爆我的料!?...#shorts #short",
+   "duration": "0:00:39"
   },
   {
    "date": "2026-09-24",
    "url": "https://www.youtube.com/shorts/hGSq3KS3Pkc",
    "videoId": "hGSq3KS3Pkc",
-   "title": "問了觀眾這個問題後，我後悔了...",
-   "duration": null
+   "title": "問了觀眾這個問題後，我後悔了...#shorts #short",
+   "duration": "0:00:27"
   },
   {
    "date": "2026-09-21",
    "url": "https://www.youtube.com/shorts/ICsaGGsCEgM",
    "videoId": "ICsaGGsCEgM",
-   "title": "Vtuber對粉絲的差別待遇...",
-   "duration": null
+   "title": "Vtuber對粉絲的差別待遇...#shorts #short",
+   "duration": "0:00:31"
   },
   {
    "date": "2026-09-17",
    "url": "https://www.youtube.com/shorts/Fe2Kyi9aaa4",
    "videoId": "Fe2Kyi9aaa4",
-   "title": "女V直接公開真實罩杯...",
-   "duration": null
+   "title": "女V直接公開真實罩杯...#shorts #short",
+   "duration": "0:00:28"
   },
   {
    "date": "2026-09-09",
    "url": "https://www.youtube.com/shorts/Pjiws4thYZs",
    "videoId": "Pjiws4thYZs",
-   "title": "拜託不要再浪費醫療資源了😰..",
-   "duration": null
+   "title": "拜託不要再浪費醫療資源了😰..#shorts #short",
+   "duration": "0:00:29"
   },
   {
    "date": "2026-09-05",
    "url": "https://www.youtube.com/shorts/7VmhlGtSUq0",
    "videoId": "7VmhlGtSUq0",
-   "title": "遇到抽煙的病人就是只能這樣...",
-   "duration": null
+   "title": "遇到抽煙的病人就是只能這樣...#shorts #short",
+   "duration": "0:00:25"
   },
   {
    "date": "2026-09-02",
    "url": "https://www.youtube.com/shorts/M2mPND1hi1I",
    "videoId": "M2mPND1hi1I",
-   "title": "Vtuber公開護理師離職的原因...🤐",
-   "duration": null
+   "title": "Vtuber公開護理師離職的原因...🤐 #short #shorts",
+   "duration": "0:00:43"
   },
   {
    "date": "2026-08-30",
    "url": "https://www.youtube.com/shorts/Rf1A9jDskec",
    "videoId": "Rf1A9jDskec",
-   "title": "不藏了，公布我住的地方...",
-   "duration": null
+   "title": "不藏了，公布我住的地方... #shorts #short",
+   "duration": "0:00:23"
   },
   {
    "date": "2026-08-27",
    "url": "https://www.youtube.com/shorts/WtUJ2NOaV28",
    "videoId": "WtUJ2NOaV28",
-   "title": "問的那麼隱私我也只好回答了...",
-   "duration": null
+   "title": "問的那麼隱私我也只好回答了...#shorts #short",
+   "duration": "0:00:25"
   },
   {
    "date": "2026-08-24",
    "url": "https://www.youtube.com/shorts/Ju-4cSOSikU",
    "videoId": "Ju-4cSOSikU",
-   "title": "不要再問我什麼時候要畢業了...因為...",
-   "duration": null
+   "title": "不要再問我什麼時候要畢業了...因為...#shorts #short",
+   "duration": "0:00:31"
   },
   {
    "date": "2026-08-22",
    "url": "https://www.youtube.com/shorts/zWCV7f1LAkA",
    "videoId": "zWCV7f1LAkA",
-   "title": "Vtuber西瓜挑戰開鏡頭意外打翻！？…",
-   "duration": null
+   "title": "Vtuber西瓜挑戰開鏡頭意外打翻！？…#shorts #short",
+   "duration": "0:00:57"
   },
   {
    "date": "2026-08-20",
    "url": "https://www.youtube.com/shorts/_pH26xZFt30",
    "videoId": "_pH26xZFt30",
-   "title": "Vtuber操作失誤不小心露出D槽...!?",
-   "duration": null
+   "title": "Vtuber操作失誤不小心露出D槽...!? #short #shorts",
+   "duration": "0:00:25"
   },
   {
    "date": "2026-08-17",
    "url": "https://www.youtube.com/shorts/5ihz0IfvBHw",
    "videoId": "5ihz0IfvBHw",
-   "title": "實測把錢丟地上，台灣人的撿錢速度...",
-   "duration": null
+   "title": "實測把錢丟地上，台灣人的撿錢速度...#shorts #short",
+   "duration": "0:01:18"
   },
   {
    "date": "2026-08-14",
    "url": "https://www.youtube.com/shorts/3-n39TEwJuk",
    "videoId": "3-n39TEwJuk",
-   "title": "Vtuber不小心在外面暴露中之人....",
-   "duration": null
+   "title": "Vtuber不小心在外面暴露中之人....#shorts #short",
+   "duration": "0:00:47"
   },
   {
    "date": "2026-07-31",
    "url": "https://www.youtube.com/shorts/gLUMnZTMLr4",
    "videoId": "gLUMnZTMLr4",
-   "title": "首次公開當時做護理師的月薪😳...",
-   "duration": null
+   "title": "首次公開當時做護理師的月薪😳...#shorts #short",
+   "duration": "0:00:50"
   },
   {
    "date": "2026-07-23",
    "url": "https://www.youtube.com/shorts/Vh7cdJFSE1A",
    "videoId": "Vh7cdJFSE1A",
-   "title": "在世足成功翻身的女人幽李鈴😤...",
-   "duration": null
+   "title": "在世足成功翻身的女人幽李鈴😤...#shorts #short",
+   "duration": "0:00:28"
   },
   {
    "date": "2026-07-18",
    "url": "https://www.youtube.com/shorts/7j-_uyUwioA",
    "videoId": "7j-_uyUwioA",
-   "title": "亞洲父母幽李鈴差不多要讓兒子上班了...",
-   "duration": null
+   "title": "亞洲父母幽李鈴差不多要讓兒子上班了...#shorts #short #vtuber",
+   "duration": "0:00:40"
   },
   {
    "date": "2026-07-13",
    "url": "https://www.youtube.com/shorts/pMQFgNuoABY",
    "videoId": "pMQFgNuoABY",
-   "title": "Vtuber直播宣布有了小孩...",
-   "duration": null
+   "title": "Vtuber直播宣布有了小孩...#shorts #short",
+   "duration": "0:01:03"
   },
   {
    "date": "2026-07-04",
    "url": "https://www.youtube.com/shorts/-Buft6JShL8",
    "videoId": "-Buft6JShL8",
-   "title": "家人們不要再被騙了...",
-   "duration": null
+   "title": "家人們不要再被騙了...#shorts #short",
+   "duration": "0:00:37"
   },
   {
    "date": "2026-06-30",
    "url": "https://www.youtube.com/shorts/q0XsQ-ilcaM",
    "videoId": "q0XsQ-ilcaM",
-   "title": "男性們要傳照片就要傳這種的好嗎...",
-   "duration": null
+   "title": "男性們要傳照片就要傳這種的好嗎...#shorts #short",
+   "duration": "0:00:34"
   },
   {
    "date": "2026-06-25",
    "url": "https://www.youtube.com/shorts/BcT5dL4iBc4",
    "videoId": "BcT5dL4iBc4",
-   "title": "兩性大師幽李鈴的金句語錄又多了一句...",
-   "duration": null
+   "title": "兩性大師幽李鈴的金句語錄又多了一句...#shorts #short",
+   "duration": "0:00:39"
   },
   {
    "date": "2026-06-15",
    "url": "https://www.youtube.com/shorts/akBKU_OYuMU",
    "videoId": "akBKU_OYuMU",
-   "title": "玩遊戲聽自己配音的角色整個都害羞起來了😳..",
-   "duration": null
+   "title": "玩遊戲聽自己配音的角色整個都害羞起來了😳..#shorts #short",
+   "duration": "0:00:37"
   },
   {
    "date": "2026-06-13",
    "url": "https://www.youtube.com/shorts/zlmR_HXJ_7M",
    "videoId": "zlmR_HXJ_7M",
-   "title": "我的觀眾小時候都沒有好好上健康教育是不是啊😰..",
-   "duration": null
+   "title": "我的觀眾小時候都沒有好好上健康教育是不是啊😰..#shorts #short",
+   "duration": "0:00:51"
   },
   {
    "date": "2026-06-09",
    "url": "https://www.youtube.com/shorts/_UF5qGmPwp0",
    "videoId": "_UF5qGmPwp0",
-   "title": "健身房洗澡時，突然有一條黃色的水流過來..",
-   "duration": null
+   "title": "健身房洗澡時，突然有一條黃色的水流過來..#shorts #short",
+   "duration": "0:00:34"
   },
   {
    "date": "2026-06-06",
    "url": "https://www.youtube.com/shorts/ac6uY_TI8Z8",
    "videoId": "ac6uY_TI8Z8",
-   "title": "台灣的情侶們拜託你們一下😥...",
-   "duration": null
+   "title": "台灣的情侶們拜託你們一下😥...#shorts #short",
+   "duration": "0:01:16"
   },
   {
    "date": "2026-06-02",
    "url": "https://www.youtube.com/shorts/ShD19pruPWY",
    "videoId": "ShD19pruPWY",
-   "title": "整個聊天室只有腸子是直的...",
-   "duration": null
+   "title": "整個聊天室只有腸子是直的...#shorts #short",
+   "duration": "0:00:44"
   },
   {
    "date": "2026-05-30",
    "url": "https://www.youtube.com/shorts/Iu8NW50UrYU",
    "videoId": "Iu8NW50UrYU",
-   "title": "這裡沒有收養任何小孩喔😇...",
-   "duration": null
+   "title": "這裡沒有收養任何小孩喔😇...#shorts #short",
+   "duration": "0:00:47"
   },
   {
    "date": "2026-05-27",
    "url": "https://www.youtube.com/shorts/7TyAI374Jy8",
    "videoId": "7TyAI374Jy8",
-   "title": "問醫生請問有被病人扁過嗎",
-   "duration": null
+   "title": "問醫生請問有被病人扁過嗎 #shorts #short",
+   "duration": "0:00:55"
   },
   {
    "date": "2026-05-25",
    "url": "https://www.youtube.com/shorts/asOZC277i_w",
    "videoId": "asOZC277i_w",
-   "title": "(看觀眾YT)這到底是誰為什麼一直出現啦🤬...",
-   "duration": null
+   "title": "(看觀眾YT)這到底是誰為什麼一直出現啦🤬...#shorts #short",
+   "duration": "0:00:39"
   },
   {
    "date": "2026-05-21",
    "url": "https://www.youtube.com/shorts/EgnvFwz7nxE",
    "videoId": "EgnvFwz7nxE",
-   "title": "我不是故意的阿伯～～😭",
-   "duration": null
+   "title": "我不是故意的阿伯～～😭#short #short",
+   "duration": "0:00:55"
   },
   {
    "date": "2026-05-18",
    "url": "https://www.youtube.com/shorts/36N6hlQdRIo",
    "videoId": "36N6hlQdRIo",
-   "title": "拜託曹賊們放過別人媽媽好嗎😭...",
-   "duration": null
+   "title": "拜託曹賊們放過別人媽媽好嗎😭...#shorts #short",
+   "duration": "0:00:37"
   },
   {
    "date": "2026-05-16",
    "url": "https://www.youtube.com/shorts/MQFua8pUO_Q",
    "videoId": "MQFua8pUO_Q",
-   "title": "聊天室我只是在裝笨喔🤪...",
-   "duration": null
+   "title": "聊天室我只是在裝笨喔🤪...#shorts #short",
+   "duration": "0:00:26"
   },
   {
    "date": "2026-05-13",
    "url": "https://www.youtube.com/shorts/V35eQKoEICY",
    "videoId": "V35eQKoEICY",
-   "title": "偷看你們平常都在看什麼影片🤔..",
-   "duration": null
+   "title": "偷看你們平常都在看什麼影片🤔..#shorts #short",
+   "duration": "0:00:38"
   },
   {
    "date": "2026-05-11",
    "url": "https://www.youtube.com/shorts/edbGgD8zHPw",
    "videoId": "edbGgD8zHPw",
-   "title": "人生最重要的兩個東西我都失去了😀...",
-   "duration": null
+   "title": "人生最重要的兩個東西我都失去了😀...#shorts #short",
+   "duration": "0:00:26"
   },
   {
    "date": "2026-05-09",
    "url": "https://www.youtube.com/shorts/CSZE3tpjG2U",
    "videoId": "CSZE3tpjG2U",
-   "title": "不要再讓我媽做奇怪的事情了",
-   "duration": null
+   "title": "不要再讓我媽做奇怪的事情了😭...#shorts #short",
+   "duration": "0:00:50"
   },
   {
    "date": "2026-05-07",
    "url": "https://www.youtube.com/shorts/Y6T00OU7waw",
    "videoId": "Y6T00OU7waw",
-   "title": "再問現役醫生一個白痴的問題...",
-   "duration": null
+   "title": "再問現役醫生一個白痴的問題...#shorts #short",
+   "duration": "0:00:50"
   },
   {
    "date": "2026-05-05",
    "url": "https://www.youtube.com/shorts/u9ZTrRdiutc",
    "videoId": "u9ZTrRdiutc",
-   "title": "這個主播只是在狗叫，不要在意",
-   "duration": null
+   "title": "這個主播只是在狗叫，不要在意😇...#shorts #short",
+   "duration": "0:00:31"
   },
   {
    "date": "2026-05-03",
    "url": "https://www.youtube.com/shorts/FCrtA6gOfL0",
    "videoId": "FCrtA6gOfL0",
-   "title": "我對女同沒有興趣！！！",
-   "duration": null
+   "title": "我對女同沒有興趣！！！😫#shorts #short",
+   "duration": "0:00:27"
   },
   {
    "date": "2026-05-01",
    "url": "https://www.youtube.com/shorts/b4SIW1ZZfgQ",
    "videoId": "b4SIW1ZZfgQ",
-   "title": "玩遊戲時發現自己的臉出現在裡面...",
-   "duration": null
+   "title": "玩遊戲時發現自己的臉出現在裡面...#shorts #short",
+   "duration": "0:00:45"
   },
   {
    "date": "2026-04-27",
    "url": "https://www.youtube.com/shorts/RKjdxdz8dH4",
    "videoId": "RKjdxdz8dH4",
-   "title": "我媽好像很容易讓觀眾瘋狂...",
-   "duration": null
+   "title": "我媽好像很容易讓觀眾瘋狂...#shorts #short",
+   "duration": "0:00:47"
   },
   {
    "date": "2026-04-22",
    "url": "https://www.youtube.com/shorts/EbGHrmTmpro",
    "videoId": "EbGHrmTmpro",
-   "title": "學姐，請相信我真的是好學妹",
-   "duration": null
+   "title": "學姐，請相信我真的是好學妹😇...#shorts #short",
+   "duration": "0:00:49"
   },
   {
    "date": "2026-04-20",
    "url": "https://www.youtube.com/shorts/xLj6StSoPFs",
    "videoId": "xLj6StSoPFs",
-   "title": "Vtuber護理師時期工作遇到的恐怖病人...?",
-   "duration": null
+   "title": "Vtuber護理師時期工作遇到的恐怖病人...?#shorts",
+   "duration": "0:00:39"
   },
   {
    "date": "2026-04-16",
    "url": "https://www.youtube.com/shorts/5RqYVeYrCaM",
    "videoId": "5RqYVeYrCaM",
-   "title": "紳士才懂玩的遊戲，小朋友不懂啦！...",
-   "duration": null
+   "title": "紳士才懂玩的遊戲，小朋友不懂啦！...#shorts",
+   "duration": "0:00:27"
   },
   {
    "date": "2026-04-13",
    "url": "https://www.youtube.com/shorts/I7AVjNBku_Y",
    "videoId": "I7AVjNBku_Y",
-   "title": "幽媽媽證實主播小時候是個恐怖的小瘋子...",
-   "duration": null
+   "title": "幽媽媽證實主播小時候是個恐怖的小瘋子...#shorts",
+   "duration": "0:01:00"
   },
   {
    "date": "2026-04-09",
    "url": "https://www.youtube.com/shorts/hbHF8seTaAM",
    "videoId": "hbHF8seTaAM",
-   "title": "原來大家都在偷笑我...",
-   "duration": null
+   "title": "原來大家都在偷笑我...#shorts #short",
+   "duration": "0:00:41"
   },
   {
    "date": "2026-04-07",
    "url": "https://www.youtube.com/shorts/m9yDi0qTjcY",
    "videoId": "m9yDi0qTjcY",
-   "title": "新的3D姿態漂亮到讓觀眾們都受不了...",
-   "duration": null
+   "title": "新的3D姿態漂亮到讓觀眾們都受不了...#shorts",
+   "duration": "0:00:55"
   },
   {
    "date": "2026-04-03",
    "url": "https://www.youtube.com/shorts/yq2lG32jgvE",
    "videoId": "yq2lG32jgvE",
-   "title": "問現役急診醫生很白痴的問題...",
-   "duration": null
+   "title": "問現役急診醫生很白痴的問題...#shorts #short",
+   "duration": "0:00:33"
   },
   {
    "date": "2026-03-29",
    "url": "https://www.youtube.com/shorts/4681bKsivMw",
    "videoId": "4681bKsivMw",
-   "title": "Vtuber的親生母親其實一直都有在偷看自己的影片...",
-   "duration": null
+   "title": "Vtuber的親生母親其實一直都有在偷看自己的影片...#shorts",
+   "duration": "0:00:58"
   },
   {
    "date": "2026-03-26",
    "url": "https://www.youtube.com/shorts/xeIColaiXLk",
    "videoId": "xeIColaiXLk",
-   "title": "我媽媽的聲音怎麼可能比我年輕啦！",
-   "duration": null
+   "title": "我媽媽的聲音怎麼可能比我年輕啦！..#shorts",
+   "duration": "0:00:39"
   },
   {
    "date": "2026-03-24",
    "url": "https://www.youtube.com/shorts/fWSwWbq8RW8",
    "videoId": "fWSwWbq8RW8",
-   "title": "被松鼠醫生覺得是白癡...",
-   "duration": null
+   "title": "被松鼠醫生覺得是白癡... #shorts",
+   "duration": "0:00:34"
   },
   {
    "date": "2026-03-20",
    "url": "https://www.youtube.com/shorts/Q61xAqSZgd4",
    "videoId": "Q61xAqSZgd4",
-   "title": "護理師V被醫院同事爆料直播上都是人設！？",
-   "duration": null
+   "title": "護理師V被醫院同事爆料直播上都是人設！？ #shorts",
+   "duration": "0:00:30"
   },
   {
    "date": "2026-03-13",
    "url": "https://www.youtube.com/shorts/chopCpe3ePs",
    "videoId": "chopCpe3ePs",
-   "title": "不要提到我最討厭的直播主",
-   "duration": null
+   "title": "不要提到我最討厭的直播主#shorts",
+   "duration": "0:00:20"
   },
   {
    "date": "2026-03-11",
    "url": "https://www.youtube.com/shorts/jheFsxOAZOg",
    "videoId": "jheFsxOAZOg",
-   "title": "觀眾餐廳放我唱的歌結果被客人嘴",
-   "duration": null
+   "title": "觀眾餐廳放我唱的歌結果被客人嘴#shorts",
+   "duration": "0:00:43"
   },
   {
    "date": "2026-03-03",
    "url": "https://www.youtube.com/shorts/nMV433Mx0jg",
    "videoId": "nMV433Mx0jg",
-   "title": "水毒姊姊的數學小教室喔~",
-   "duration": null
+   "title": "水毒姊姊的數學小教室喔~#shorts",
+   "duration": "0:00:37"
   },
   {
    "date": "2026-02-26",
    "url": "https://www.youtube.com/shorts/BM4UOlIYvSY",
    "videoId": "BM4UOlIYvSY",
-   "title": "Vtuber聽到觀眾看台旁邊有家人的反應",
-   "duration": null
+   "title": "Vtuber聽到觀眾看台旁邊有家人的反應#shorts",
+   "duration": "0:00:37"
   },
   {
    "date": "2026-02-21",
    "url": "https://www.youtube.com/shorts/QMHanCqOmLw",
    "videoId": "QMHanCqOmLw",
-   "title": "能不能別對我媽有非分之想",
-   "duration": null
+   "title": "能不能別對我媽有非分之想#shorts",
+   "duration": "0:00:14"
   },
   {
    "date": "2026-02-20",
    "url": "https://www.youtube.com/shorts/6KhwlOCcWX0",
    "videoId": "6KhwlOCcWX0",
-   "title": "Vtuber倒立喝水拜年差點被嗆死",
-   "duration": null
+   "title": "Vtuber倒立喝水拜年差點被嗆死#shorts",
+   "duration": "0:00:22"
   },
   {
    "date": "2026-02-14",
    "url": "https://www.youtube.com/shorts/yaFetbwh46Q",
    "videoId": "yaFetbwh46Q",
-   "title": "觀眾想考驗我的主持功力…",
-   "duration": null
+   "title": "觀眾想考驗我的主持功力…#shorts",
+   "duration": "0:00:26"
   },
   {
    "date": "2026-02-10",
    "url": "https://www.youtube.com/shorts/WRqMoYxNPRc",
    "videoId": "WRqMoYxNPRc",
-   "title": "剛出道台差點被變不見",
-   "duration": null
+   "title": "剛出道台差點被變不見#shorts",
+   "duration": "0:00:24"
   },
   {
    "date": "2026-02-07",
    "url": "https://www.youtube.com/shorts/3H_1wWjGmZ8",
    "videoId": "3H_1wWjGmZ8",
-   "title": "Vtuber被觀眾問年齡馬上爆氣",
-   "duration": null
+   "title": "Vtuber被觀眾問年齡馬上爆氣#shorts",
+   "duration": "0:00:26"
   },
   {
    "date": "2026-02-06",
    "url": "https://www.youtube.com/shorts/EdzPGKlvANY",
    "videoId": "EdzPGKlvANY",
-   "title": "Vtuber對女角發情被噴防狼噴霧...",
-   "duration": null
+   "title": "Vtuber對女角發情被噴防狼噴霧...#shorts",
+   "duration": "0:00:45"
   },
   {
    "date": "2026-01-20",
    "url": "https://www.youtube.com/shorts/8QaQAxQsWog",
    "videoId": "8QaQAxQsWog",
-   "title": "Vtuber忘記關麥偷罵人全被錄下！？",
-   "duration": null
+   "title": "Vtuber忘記關麥偷罵人全被錄下！？#shorts",
+   "duration": "0:00:35"
   },
   {
    "date": "2026-01-16",
    "url": "https://www.youtube.com/shorts/rpY6w5VACfE",
    "videoId": "rpY6w5VACfE",
-   "title": "Vtuber澄清已婚的謠言",
-   "duration": null
+   "title": "Vtuber澄清已婚的謠言#shorts",
+   "duration": "0:00:23"
   },
   {
    "date": "2026-01-13",
    "url": "https://www.youtube.com/shorts/EaPmdBvtYjQ",
    "videoId": "EaPmdBvtYjQ",
-   "title": "開變聲器被發現了...",
-   "duration": null
+   "title": "開變聲器被發現了...#shorts",
+   "duration": "0:00:18"
   },
   {
    "date": "2026-01-09",
    "url": "https://www.youtube.com/shorts/6INBOb2zJVA",
    "videoId": "6INBOb2zJVA",
-   "title": "欸這可以講喔？",
-   "duration": null
+   "title": "欸這可以講喔？#shorts",
+   "duration": "0:00:26"
   },
   {
    "date": "2026-01-08",
    "url": "https://www.youtube.com/shorts/8yjz5A3DMA0",
    "videoId": "8yjz5A3DMA0",
-   "title": "Vtuber被觀眾質問是不是在裝新人",
-   "duration": null
+   "title": "Vtuber被觀眾質問是不是在裝新人#shorts",
+   "duration": "0:00:31"
   },
   {
    "date": "2026-01-04",
    "url": "https://www.youtube.com/shorts/qWJV3Whhh7E",
    "videoId": "qWJV3Whhh7E",
-   "title": "Vtuber年齡被觀眾推算出來",
-   "duration": null
+   "title": "Vtuber年齡被觀眾推算出來#shorts",
+   "duration": "0:00:16"
   },
   {
    "date": "2025-12-26",
    "url": "https://www.youtube.com/shorts/L14sQab1_x4",
    "videoId": "L14sQab1_x4",
-   "title": "Vtuber一個月賺多少",
+   "title": "Vtuber一個月賺多少#shorts",
    "duration": "0:00:18"
   },
   {
    "date": "2025-12-25",
    "url": "https://www.youtube.com/shorts/ZBueD4pex6o",
    "videoId": "ZBueD4pex6o",
-   "title": "Vtuber私下都會吃藥?",
+   "title": "Vtuber私下都會吃藥? #shorts",
    "duration": "0:00:23"
   },
   {
    "date": "2025-12-21",
    "url": "https://www.youtube.com/shorts/-3YG0M-gpFg",
    "videoId": "-3YG0M-gpFg",
-   "title": "Vtuber直播自爆有前世",
+   "title": "Vtuber直播自爆有前世#shorts",
    "duration": "0:00:18"
   },
   {
    "date": "2025-12-17",
    "url": "https://www.youtube.com/shorts/zdc-c0XgjtY",
    "videoId": "zdc-c0XgjtY",
-   "title": "Vtuber自爆有對象",
+   "title": "Vtuber自爆有對象#shorts",
    "duration": "0:00:12"
   },
   {
    "date": "2025-12-15",
    "url": "https://www.youtube.com/shorts/S88oPLJ_m1A",
    "videoId": "S88oPLJ_m1A",
-   "title": "Vtuber被嘴夾子音…",
+   "title": "Vtuber被嘴夾子音…#shorts",
    "duration": "0:00:16"
   },
   {
    "date": "2025-12-13",
    "url": "https://www.youtube.com/shorts/9kI2OGsGVvw",
    "videoId": "9kI2OGsGVvw",
-   "title": "別鬧🤓哪有這麼難的…",
+   "title": "別鬧🤓哪有這麼難的… #shorts",
    "duration": "0:00:34"
   },
   {
    "date": "2025-12-11",
    "url": "https://www.youtube.com/shorts/FkAlF1IPZ-A",
    "videoId": "FkAlF1IPZ-A",
-   "title": "兄弟們我們不提敏感話題",
+   "title": "兄弟們我們不提敏感話題#shorts",
    "duration": "0:00:23"
   }
  ],
@@ -5210,28 +5203,28 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=d0N94cT487Y",
    "videoId": "d0N94cT487Y",
    "title": "【神回】直擊！醫院幽靈失蹤事件！",
-   "duration": "0:02:41"
+   "duration": "0:02:42"
   },
   {
    "date": "2025-12-20",
    "url": "https://www.youtube.com/watch?v=BH_IHRUDy_Q",
    "videoId": "BH_IHRUDy_Q",
    "title": "?????",
-   "duration": "0:00:27"
+   "duration": "0:00:28"
   },
   {
    "date": "2025-12-20",
    "url": "https://www.youtube.com/watch?v=y_6XDNwD-Ks",
    "videoId": "y_6XDNwD-Ks",
    "title": "【一人捉迷藏】恐怖！直播片段丟失！？",
-   "duration": "0:00:16"
+   "duration": "0:00:17"
   },
   {
    "date": "2025-12-09",
    "url": "https://www.youtube.com/watch?v=jd0h91vnRxU",
    "videoId": "jd0h91vnRxU",
    "title": "【幽李鈴】將在12/20 21:00 初配信啦！💗",
-   "duration": "0:01:21"
+   "duration": "0:01:22"
   }
  ],
  "gallery": [
