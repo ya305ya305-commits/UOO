@@ -5426,7 +5426,7 @@ window.SITE_DATA = {
  ],
  "notices": [
   {
-   "date": "2026-12-26",
+   "date": "2025-12-26",
    "title": "收益化還沒過悲傷歌回",
    "src": "images/notice-01.webp"
   },
@@ -5741,5 +5741,5 @@ window.SITE_DATA = {
    "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-14"
+ "generatedAt": "2026-12-16"
 };
