@@ -4537,6 +4537,13 @@ window.SITE_DATA = {
  ],
  "covers": [
   {
+   "date": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=zau8rSUpi50",
+   "videoId": "zau8rSUpi50",
+   "title": "【金V獎】幽李鈴 '歡喜就好' (陳雷)",
+   "credits": "原唱：陳雷\n作詞／作曲：吳嘉祥\n舞台效果／影像：Yi-Ting\n歌詞／後製：Tombo"
+  },
+  {
    "date": "2026-12-04",
    "url": "https://www.youtube.com/watch?v=B-iJgRJ69iA",
    "videoId": "B-iJgRJ69iA",
@@ -5734,5 +5741,5 @@ window.SITE_DATA = {
    "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-16"
+ "generatedAt": "2026-12-17"
 };
