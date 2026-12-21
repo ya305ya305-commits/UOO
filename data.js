@@ -86,6 +86,11 @@ window.SITE_DATA = {
     "title": "【生日紀念】我要動起來啦！！！！ #幽李鈴3D",
     "url": "https://www.youtube.com/watch?v=EzLcHd3jD9Y",
     "videoId": "EzLcHd3jD9Y"
+   },
+   {
+    "videoId": "JM7Ar0DknpM",
+    "url": "https://www.youtube.com/watch?v=JM7Ar0DknpM",
+    "title": "【 一周年新衣裝 】 出紕漏啦！！！！！！"
    }
   ],
   "reference": "images/reference.webp"
