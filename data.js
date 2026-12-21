@@ -92,6 +92,17 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-21",
+   "type": "周年",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=JM7Ar0DknpM",
+   "videoId": "JM7Ar0DknpM",
+   "title": "【 一周年新衣裝 】 出紕漏啦！！！！！！",
+   "start": "21:01",
+   "duration": "1:58:23",
+   "desc": "我的周年是12/21沒錯"
+  },
+  {
    "date": "2026-12-13",
    "type": "歌雜",
    "platform": "Twitch",
@@ -4517,6 +4528,13 @@ window.SITE_DATA = {
  ],
  "covers": [
   {
+   "date": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=FYTNdDHtqjE",
+   "videoId": "FYTNdDHtqjE",
+   "title": "GAL is MIND   / 幽李鈴 (Cover)",
+   "credits": "Illust ｜九品\nMixing / Recording Engineer ｜raxio\nMotion Design｜BASA\nAnimation｜U00"
+  },
+  {
    "date": "2026-12-17",
    "url": "https://www.youtube.com/watch?v=zau8rSUpi50",
    "videoId": "zau8rSUpi50",
@@ -4567,6 +4585,13 @@ window.SITE_DATA = {
   }
  ],
  "shorts": [
+  {
+   "date": "2026-12-18",
+   "url": "https://www.youtube.com/shorts/tSUbMagTbyw",
+   "videoId": "tSUbMagTbyw",
+   "title": "護理師在學校有被欺負過？#shorts #short",
+   "duration": "0:00:48"
+  },
   {
    "date": "2026-12-12",
    "url": "https://www.youtube.com/shorts/7Th6GcVlss4",
@@ -5721,5 +5746,5 @@ window.SITE_DATA = {
    "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-17"
+ "generatedAt": "2026-12-22"
 };
