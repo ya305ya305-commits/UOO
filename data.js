@@ -1512,6 +1512,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=66u8i0tIwX4",
    "videoId": "66u8i0tIwX4",
    "title": "【LIVE】2026第四屆金V獎頒獎典禮！Hebi首次台灣公演舞台，豬哥亮傳奇現身！",
+   "appear": 15129,
    "start": "17:00",
    "duration": "5:42:23"
   },
@@ -1521,6 +1522,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=bx3NHXXtrhA",
    "videoId": "bx3NHXXtrhA",
    "title": "【新手帶娃模擬室】來看看誰會是最合格的家長神隊友？ feat.格萊伊、幽李鈴、宵、野獸先生MrBeast【希洛萊昂 Shiro Leon】#萊覲見 #初見歓迎",
+   "appear": null,
    "start": "20:00",
    "duration": "2:31:03"
   },
@@ -1530,6 +1532,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=m2JKEnX83DI",
    "videoId": "m2JKEnX83DI",
    "title": "🍜 【今天我有哪裡不一樣】一點都難不倒我吧 對吧...【白湯】",
+   "appear": 6316,
    "start": "21:00",
    "duration": "2:22:14"
   },
@@ -1539,6 +1542,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=RRMVAeiA5G0",
    "videoId": "RRMVAeiA5G0",
    "title": "交友檔案評審團｜來電五十只當朋友復刻版！ ft. 希珥 @shir_ch 、詩雨蔻達 @SHIUCODA 、幽李鈴 @u00_Vtuber",
+   "appear": null,
    "start": "21:00",
    "duration": "2:22:06"
   },
@@ -1548,6 +1552,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=cUEtHSVOrAo",
    "videoId": "cUEtHSVOrAo",
    "title": "【七夕特企】新詩x聲音演出，來看看大家精湛的表演吧！ft. 羽芝扉扉 | 🌙鯨諾whalefall🐋 | #whalefall #鯨諾",
+   "appear": 6855,
    "start": "20:00",
    "duration": "2:10:53"
   },
@@ -1557,6 +1562,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=2Cd5rn6kLtA",
    "videoId": "2Cd5rn6kLtA",
    "title": "【偶像問答】歡迎來到！真理果主播＆U00主播都是偶像的世界線！？ ft. 真理果、幽李鈴 #初見歡迎 ｜福栗 Fukuri｜VerseLink",
+   "appear": null,
    "start": "20:30",
    "duration": "1:58:42"
   },
@@ -1566,6 +1572,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=3_dLtdf4vfU",
    "videoId": "3_dLtdf4vfU",
    "title": "🐙1925生日🐙今天壽星 壽星我最大！！！９點公布重大消息!!【MiroLive/塔芭絲可】",
+   "appear": 5125,
    "start": "20:18",
    "duration": "1:58:10"
   },
@@ -1575,6 +1582,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=bZn2uiXpNvE",
    "videoId": "bZn2uiXpNvE",
    "title": "【二週年新衣裝紀念合唱（下）】一生一次大合唱今天又要和V朋朋帶來哪些歌曲呢🔥🔥 | 知花Chika",
+   "appear": 13311,
    "start": "20:00",
    "duration": "4:19:01"
   },
@@ -1584,6 +1592,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=-Z9coQ4RyEE",
    "videoId": "-Z9coQ4RyEE",
    "title": "【2026以聲傳豬系列★台V霹靂火】DIKA豚足姬 (·⚇·)❤️‍🔥我若是袂爽，我會送你一桶汽油、一支番仔火❤️‍🔥今仔日絕對是台灣上Hito ê 配信節目!!!",
+   "appear": null,
    "start": "20:00",
    "duration": "2:45:30"
   },
@@ -1593,6 +1602,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=ZlHAwVwidVQ",
    "videoId": "ZlHAwVwidVQ",
    "title": "【特別企劃】不准笑ASMR♡誰會先忍不住笑出來？【羽芝扉扉 Uchi Fifi】",
+   "appear": null,
    "start": "20:00",
    "duration": "2:05:34"
   },
@@ -1602,6 +1612,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=5ORwZjOEgFU",
    "videoId": "5ORwZjOEgFU",
    "title": "【通靈之戰】各方靈能者齊聚一堂，角逐最佳靈能者之位！ft.幽李鈴/真理果/羽芝扉扉/煌Kirali【瓦西瓦瓦 / Vaswawa】",
+   "appear": null,
    "start": "19:00",
    "duration": "1:59:32"
   },
@@ -1611,6 +1622,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=57_XbTgSrs8",
    "videoId": "57_XbTgSrs8",
    "title": "✧該誰說詞了#04✧我重生了，這一世我是一名火辣護士！！||希妮·亞里絲🤍SinnieAris✨ @uchififi @u00_Vtuber",
+   "appear": null,
    "start": "20:00",
    "duration": "2:06:10"
   },
@@ -1620,6 +1632,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=ndjtD3GVxtg",
    "videoId": "ndjtD3GVxtg",
    "title": "【生日企劃】今天連線邀請一拖拉庫人來幫我辦慶生派對｜諾鴉・奈菲墨｜",
+   "appear": 6782,
    "start": "18:00",
    "duration": "6:19:16"
   },
@@ -1629,6 +1642,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=KeE97dFKUJs",
    "videoId": "KeE97dFKUJs",
    "title": "【人生遊戲】人生重啟怎麼那麼難！財富自由就靠這回了😊 ft.@NKKururun、@NKStellaEleanor 、 @u00_Vtuber 【 虎屋レイ / Vtuber 】",
+   "appear": null,
    "start": "20:00",
    "duration": "3:33:02"
   },
@@ -1638,6 +1652,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=sF1e4ks119k",
    "videoId": "sF1e4ks119k",
    "title": "【神的選拔遊戲】看不見的花色，躲不過的背叛—在信任與謊言的牢房裡，你敢相信誰？決賽 單人牢房",
+   "appear": null,
    "start": "20:00",
    "duration": "2:28:46"
   },
@@ -1647,6 +1662,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=BroGEqgKpT8",
    "videoId": "BroGEqgKpT8",
    "title": "【神的選拔遊戲】這是一場神賜的晚宴，也是一場人性的審判 初賽第三場 偽善者的餐桌",
+   "appear": null,
    "start": "20:00",
    "duration": "2:28:15"
   },
@@ -1656,6 +1672,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=wtUcVjU81D0",
    "videoId": "wtUcVjU81D0",
    "title": "【公審Vtuber聊天室膩梗】不忍了‼聊天室「這幾句」真的超膩‼😡🔥 Ft.妮卡沃爾、Aoi、兔姬、幽李鈴【薬袋アルマ／VTuber】",
+   "appear": null,
    "start": "21:00",
    "duration": "2:27:31"
   },
@@ -1665,6 +1682,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=0318qA4bi98",
    "videoId": "0318qA4bi98",
    "title": "【酒雜女子會】約了上次露營的夥伴們暢聊暢飲！┊音羽りる",
+   "appear": null,
    "start": "20:12",
    "duration": "4:34:24"
   },
@@ -1674,6 +1692,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=d0CjYVhQTG4",
    "videoId": "d0CjYVhQTG4",
    "title": "【銳評討論】Vtuber不該做的25件事情，真督假督？ ft.@u00_Vtuber /幽李鈴【蕾蒂希婭 Letizia",
+   "appear": null,
    "start": "20:00",
    "duration": "2:12:36"
   },
@@ -1683,6 +1702,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=SsRugRmkyVY",
    "videoId": "SsRugRmkyVY",
    "title": "【Who's at the door? 】與偽人一起玩遊戲，所以誰在門外？ft.幽李鈴 @u00_Vtuber ｜慘叫實況【蕾蒂希婭 Letizia】",
+   "appear": null,
    "start": "20:00",
    "duration": "2:41:25"
   }
