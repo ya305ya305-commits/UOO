@@ -1512,7 +1512,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=66u8i0tIwX4",
    "videoId": "66u8i0tIwX4",
    "title": "【LIVE】2026第四屆金V獎頒獎典禮！Hebi首次台灣公演舞台，豬哥亮傳奇現身！",
-   "appear": 15129,
+   "appear": 14740,
    "start": "17:00",
    "duration": "5:42:23"
   },
