@@ -88,14 +88,25 @@ window.SITE_DATA = {
     "videoId": "EzLcHd3jD9Y"
    },
    {
-    "videoId": "JM7Ar0DknpM",
+    "title": "【 一周年新衣裝 】 出紕漏啦！！！！！！",
     "url": "https://www.youtube.com/watch?v=JM7Ar0DknpM",
-    "title": "【 一周年新衣裝 】 出紕漏啦！！！！！！"
+    "videoId": "JM7Ar0DknpM"
    }
   ],
   "reference": "images/reference.webp"
  },
  "streams": [
+  {
+   "date": "2026-12-22",
+   "type": "會員限定",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=_IfagAxAnxQ",
+   "videoId": "_IfagAxAnxQ",
+   "title": "【會員限定】 看不夠新衣裝的朋友有福了",
+   "start": "21:00",
+   "duration": "3:12:16",
+   "desc": null
+  },
   {
    "date": "2026-12-21",
    "type": "周年",
@@ -5771,5 +5782,5 @@ window.SITE_DATA = {
    "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-22"
+ "generatedAt": "2026-12-23"
 };
