@@ -97,6 +97,17 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-22",
+   "type": "會員限定",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=_IfagAxAnxQ",
+   "videoId": "_IfagAxAnxQ",
+   "title": "【會員限定】 看不夠新衣裝的朋友有福了",
+   "start": "21:00",
+   "duration": "3:12:16",
+   "desc": null
+  },
+  {
    "date": "2026-12-21",
    "type": "周年",
    "platform": "YouTube",
@@ -1512,7 +1523,7 @@ window.SITE_DATA = {
    "url": "https://www.youtube.com/watch?v=66u8i0tIwX4",
    "videoId": "66u8i0tIwX4",
    "title": "【LIVE】2026第四屆金V獎頒獎典禮！Hebi首次台灣公演舞台，豬哥亮傳奇現身！",
-   "appear": 15129,
+   "appear": 14740,
    "start": "17:00",
    "duration": "5:42:23"
   },
@@ -5771,5 +5782,5 @@ window.SITE_DATA = {
    "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-23"
+ "generatedAt": "2026-12-24"
 };
