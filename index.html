@@ -172,6 +172,13 @@ details.session[open]>summary::after{content:"－"}
 .artist h3{font-size:15px;color:var(--pink);padding:0 12px 6px;overflow-wrap:anywhere}
 .artist .songs{padding:0 4px}
 .artist .songs li{display:block;padding:5px 8px}
+details.songshows>summary{list-style:none;cursor:pointer;display:flex;gap:10px;align-items:baseline}
+details.songshows>summary::-webkit-details-marker{display:none}
+details.songshows>summary::after{content:"＋";margin-left:auto;color:var(--pink);font-weight:800}
+details.songshows[open]>summary::after{content:"－"}
+.shows{list-style:none;margin:4px 0 4px;padding:0;font-size:13px;color:var(--muted)}
+.artist .songs .shows li{padding:0;background:none;line-height:1.5;overflow-wrap:anywhere}
+.shows a{color:var(--pink);text-decoration-color:var(--pink-2);text-underline-offset:3px}
 .empty{padding:40px 20px;text-align:center;color:var(--muted);border:2px dashed var(--line);border-radius:var(--r);margin-top:18px}
 
 /* ---------- looks ---------- */
@@ -603,8 +610,15 @@ pages.songlist = function(){
   D.songSources.forEach(function(s){ s.sessions.forEach(function(x){ x.songs.forEach(function(g){
     var lang = g.lang || "其他", key = (norm(g.title)+"|"+norm(g.artist||"")).normalize("NFKC");
     var L = byLang[lang] || (byLang[lang] = {});
-    if(!L[key]) L[key] = {title:g.title, artist:(g.artist||"").trim()};
+    var it = L[key] || (L[key] = {title:g.title, artist:(g.artist||"").trim(), shows:[]});
+    var label = x.stream || fmtDate(x.date);
+    if(!label) return;
+    var dup = it.shows.some(function(w){ return w.date === x.date && w.label === label; });
+    if(!dup) it.shows.push({date:x.date||"", label:label, videoId:x.videoId||null, t:g.t});
   }); }); });
+  Object.keys(byLang).forEach(function(l){ Object.keys(byLang[l]).forEach(function(k){
+    byLang[l][k].shows.sort(function(a,b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+  }); });
   var langs = Object.keys(byLang).sort(function(a,b){
     var ia = LANG_ORDER.indexOf(a), ib = LANG_ORDER.indexOf(b);
     return (ia<0?99:ia) - (ib<0?99:ib);
@@ -613,7 +627,7 @@ pages.songlist = function(){
   function cmp(a,b){ return a.localeCompare(b, "zh-Hant-TW"); }
 
   frag.appendChild(h("h1",{class:"page-title",text:"歌單"}));
-  frag.appendChild(h("p",{class:"lead",text:"唱過的歌，依語言分頁，並依歌手整理。"}));
+  frag.appendChild(h("p",{class:"lead",text:"唱過的歌，依語言分頁，並依歌手整理，點「＋」可展開演唱過的直播。"}));
 
   var tabBar = h("div",{class:"chips tabs",role:"tablist"}), list = h("div");
   var input = h("input",{type:"search", placeholder:"搜尋歌名或歌手…", "aria-label":"搜尋歌曲", oninput:function(){ st.q = norm(this.value); draw(); }});
@@ -631,8 +645,8 @@ pages.songlist = function(){
     var groups = {};
     Object.keys(byLang[st.tab]||{}).forEach(function(k){
       var g = byLang[st.tab][k];
-      if(st.q && norm(g.title+" "+g.artist).indexOf(st.q) < 0) return;
-      (groups[g.artist || NOART] = groups[g.artist || NOART] || []).push(g.title);
+      if(st.q && norm(g.title+" "+g.artist+" "+g.shows.map(function(w){ return w.label; }).join(" ")).indexOf(st.q) < 0) return;
+      (groups[g.artist || NOART] = groups[g.artist || NOART] || []).push(g);
     });
     var artists = Object.keys(groups).sort(function(a,b){
       if(a===NOART) return 1; if(b===NOART) return -1; return cmp(a,b);
@@ -641,7 +655,19 @@ pages.songlist = function(){
     var box = h("div",{class:"artist-grid"});
     artists.forEach(function(a){
       var ul = h("ul",{class:"songs"});
-      groups[a].sort(cmp).forEach(function(t){ ul.appendChild(h("li",null, h("span",{class:"ti",text:t}))); });
+      groups[a].sort(function(x,y){ return cmp(x.title,y.title); }).forEach(function(g){
+        var shows = h("ul",{class:"shows"});
+        g.shows.forEach(function(w){
+          var text = (w.date ? fmtDate(w.date)+"　" : "") + w.label;
+          var url = w.videoId ? "https://www.youtube.com/watch?v="+encodeURIComponent(w.videoId)+(w.t ? "&t="+w.t+"s" : "") : null;
+          shows.appendChild(h("li",null, url ? h("a", ext(url), text) : text));
+        });
+        ul.appendChild(h("li",null, g.shows.length
+          ? h("details",{class:"songshows", open:!!st.q},
+              h("summary",null, h("span",{class:"ti",text:g.title}), h("span",{class:"s-n",text:g.shows.length+" 場"})),
+              shows)
+          : h("span",{class:"ti",text:g.title})));
+      });
       box.appendChild(h("section",{class:"card artist"}, h("h3",{text:a}), ul));
     });
     list.appendChild(box);
