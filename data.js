@@ -901,6 +901,18 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-07-16.webp",
+   "date": "2026-07-16",
+   "type": "會員限定",
+   "platform": "YouTube",
+   "url": null,
+   "videoId": null,
+   "title": "【會員限定】偷偷摸摸講秘密",
+   "start": null,
+   "duration": null,
+   "desc": null
+  },
+  {
    "cover": "images/stream-2026-07-13.webp",
    "date": "2026-07-13",
    "type": "雜談",
