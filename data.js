@@ -97,6 +97,17 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-25",
+   "type": "企劃",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=p6N0GnuAgcU",
+   "videoId": "p6N0GnuAgcU",
+   "title": "找我男友來上節目了...♡    (※真人視訊注意)",
+   "start": "21:00",
+   "duration": "1:20:13",
+   "desc": "你們會祝福我們吧..."
+  },
+  {
    "date": "2026-12-22",
    "type": "會員限定",
    "platform": "YouTube",
@@ -5463,6 +5474,10 @@ window.SITE_DATA = {
   {
    "date": "2026-12-13",
    "src": "images/look-47.webp"
+  },
+  {
+   "date": "2026-12-25",
+   "src": "images/look-48.webp"
   }
  ],
  "notices": [
@@ -5782,5 +5797,5 @@ window.SITE_DATA = {
    "src": "images/notice-63.webp"
   }
  ],
- "generatedAt": "2026-12-24"
+ "generatedAt": "2026-12-26"
 };
