@@ -97,6 +97,17 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "date": "2026-12-26",
+   "type": "連動",
+   "platform": "Twitch",
+   "url": null,
+   "videoId": null,
+   "title": "幹今天是我在圖奇實況一周年",
+   "start": "14:00",
+   "duration": null,
+   "desc": null
+  },
+  {
    "date": "2026-12-25",
    "type": "企劃",
    "platform": "YouTube",
@@ -5478,6 +5489,10 @@ window.SITE_DATA = {
   {
    "date": "2026-12-25",
    "src": "images/look-48.webp"
+  },
+  {
+   "date": "2026-12-26",
+   "src": "images/look-49.webp"
   }
  ],
  "notices": [
@@ -5795,6 +5810,11 @@ window.SITE_DATA = {
    "date": "2026-12-13",
    "title": "動漫妹妹在海邊",
    "src": "images/notice-63.webp"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "幹今天是我在圖奇實況一周年",
+   "src": "images/notice-64.webp"
   }
  ],
  "generatedAt": "2026-12-26"
