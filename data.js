@@ -97,6 +97,7 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "cover": "images/stream-2026-12-26.webp",
    "date": "2026-12-26",
    "type": "連動",
    "platform": "Twitch",
@@ -108,6 +109,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-25",
    "type": "企劃",
    "platform": "YouTube",
@@ -119,6 +121,7 @@ window.SITE_DATA = {
    "desc": "你們會祝福我們吧..."
   },
   {
+   "cover": null,
    "date": "2026-12-22",
    "type": "會員限定",
    "platform": "YouTube",
@@ -130,6 +133,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-21",
    "type": "周年",
    "platform": "YouTube",
@@ -141,6 +145,7 @@ window.SITE_DATA = {
    "desc": "我的周年是12/21沒錯"
   },
   {
+   "cover": "images/stream-2026-12-13.webp",
    "date": "2026-12-13",
    "type": "歌雜",
    "platform": "Twitch",
@@ -152,6 +157,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-12-12.webp",
    "date": "2026-12-12",
    "type": "遊雜",
    "platform": "Twitch",
@@ -163,6 +169,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-12-11.webp",
    "date": "2026-12-11",
    "type": "遊雜",
    "platform": "Twitch",
@@ -174,6 +181,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-12-10.webp",
    "date": "2026-12-10",
    "type": "遊雜",
    "platform": "Twitch",
@@ -185,6 +193,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-09",
    "type": "企劃",
    "platform": "YouTube",
@@ -196,6 +205,7 @@ window.SITE_DATA = {
    "desc": "那個終於要來了？"
   },
   {
+   "cover": "images/stream-2026-12-08.webp",
    "date": "2026-12-08",
    "type": "歌雜",
    "platform": "Twitch",
@@ -207,6 +217,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-12-04.webp",
    "date": "2026-12-04",
    "type": "遊雜",
    "platform": "Twitch",
@@ -218,6 +229,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-04",
    "type": "連動",
    "platform": "YouTube",
@@ -229,6 +241,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-04",
    "type": "歌雜",
    "platform": "Twitch",
@@ -240,6 +253,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-03",
    "type": "工商",
    "platform": "YouTube",
@@ -251,6 +265,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-12-01",
    "type": "連動",
    "platform": "YouTube",
@@ -262,6 +277,7 @@ window.SITE_DATA = {
    "desc": "會被當場逮捕嗎"
   },
   {
+   "cover": "images/stream-2026-11-28.webp",
    "date": "2026-11-28",
    "type": "遊雜",
    "platform": "Twitch",
@@ -273,6 +289,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-11-28",
    "type": "企劃",
    "platform": "YouTube",
@@ -284,6 +301,7 @@ window.SITE_DATA = {
    "desc": "．．．．．．"
   },
   {
+   "cover": "images/stream-2026-11-27.webp",
    "date": "2026-11-27",
    "type": "遊雜",
    "platform": "Twitch",
@@ -295,6 +313,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-11-26.webp",
    "date": "2026-11-26",
    "type": "遊雜",
    "platform": "Twitch",
@@ -306,6 +325,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-11-21",
    "type": "會員限定",
    "platform": "YouTube",
@@ -317,6 +337,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-11-20",
    "type": "遊雜",
    "platform": "Twitch",
@@ -328,6 +349,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-11-19.webp",
    "date": "2026-11-19",
    "type": "雜談",
    "platform": "Twitch",
@@ -339,6 +361,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-11-19",
    "type": "工商",
    "platform": "YouTube",
@@ -350,6 +373,7 @@ window.SITE_DATA = {
    "desc": "又R18!?...我難道是色情主播\n星隕計畫三週年我來了！"
   },
   {
+   "cover": "images/stream-2026-11-18.webp",
    "date": "2026-11-18",
    "type": "雜談",
    "platform": "Twitch",
@@ -361,6 +385,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-11-18-2.webp",
    "date": "2026-11-18",
    "type": "雜談",
    "platform": "Twitch",
@@ -372,6 +397,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-11-17",
    "type": "企劃",
    "platform": "YouTube",
@@ -383,6 +409,7 @@ window.SITE_DATA = {
    "desc": "我會當場領手冊嗎？"
   },
   {
+   "cover": "images/stream-2026-11-17.webp",
    "date": "2026-11-17",
    "type": "雜談",
    "platform": "Twitch",
@@ -394,6 +421,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-11-07.webp",
    "date": "2026-11-07",
    "type": "歌雜",
    "platform": "Twitch",
@@ -405,6 +433,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-11-05.webp",
    "date": "2026-11-05",
    "type": "連動",
    "platform": "Twitch",
@@ -416,6 +445,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-11-03",
    "type": "企劃",
    "platform": "YouTube",
@@ -427,7 +457,8 @@ window.SITE_DATA = {
    "desc": "放心交給我！！"
   },
   {
-   "date": "2026-10-30",
+   "cover": "images/stream-2026-10-31.webp",
+   "date": "2026-10-31",
    "type": "遊雜",
    "platform": "Twitch",
    "url": null,
@@ -438,6 +469,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-10-29.webp",
    "date": "2026-10-29",
    "type": "遊雜",
    "platform": "Twitch",
@@ -449,6 +481,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-10-28",
    "type": "會員限定",
    "platform": "YouTube",
@@ -460,6 +493,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-10-27",
    "type": "遊雜",
    "platform": "YouTube",
@@ -471,6 +505,7 @@ window.SITE_DATA = {
    "desc": "輕鬆拿捏的...吧"
   },
   {
+   "cover": null,
    "date": "2026-10-26",
    "type": "工商",
    "platform": "YouTube",
@@ -482,6 +517,7 @@ window.SITE_DATA = {
    "desc": "應該扛的住吧老哥"
   },
   {
+   "cover": null,
    "date": "2026-10-26",
    "type": "雜談",
    "platform": "YouTube",
@@ -493,6 +529,7 @@ window.SITE_DATA = {
    "desc": "修電腦啦"
   },
   {
+   "cover": "images/stream-2026-10-06.webp",
    "date": "2026-10-06",
    "type": "連動",
    "platform": "Twitch",
@@ -504,6 +541,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-09-30",
    "type": "雜談",
    "platform": "YouTube",
@@ -515,6 +553,7 @@ window.SITE_DATA = {
    "desc": "BUY IT!!!!!"
   },
   {
+   "cover": null,
    "date": "2026-09-23",
    "type": "連動",
    "platform": "YouTube",
@@ -526,6 +565,7 @@ window.SITE_DATA = {
    "desc": "我真的很怕"
   },
   {
+   "cover": null,
    "date": "2026-09-20",
    "type": "企劃",
    "platform": "YouTube",
@@ -537,6 +577,7 @@ window.SITE_DATA = {
    "desc": "可以留言推薦"
   },
   {
+   "cover": "images/stream-2026-09-19.webp",
    "date": "2026-09-19",
    "type": "連動",
    "platform": "Twitch",
@@ -548,6 +589,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-09-09.webp",
    "date": "2026-09-09",
    "type": "雜談",
    "platform": "Twitch",
@@ -559,6 +601,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-09-06.webp",
    "date": "2026-09-06",
    "type": "歌雜",
    "platform": "Twitch",
@@ -570,6 +613,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-09-06",
    "type": "歌雜",
    "platform": "YouTube",
@@ -581,6 +625,7 @@ window.SITE_DATA = {
    "desc": "..."
   },
   {
+   "cover": "images/stream-2026-09-04.webp",
    "date": "2026-09-04",
    "type": "遊雜",
    "platform": "Twitch",
@@ -592,6 +637,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-09-03",
    "type": "連動",
    "platform": "YouTube",
@@ -603,6 +649,7 @@ window.SITE_DATA = {
    "desc": "主播終於有新朋友了..."
   },
   {
+   "cover": null,
    "date": "2026-09-02",
    "type": "雜談",
    "platform": "YouTube",
@@ -614,6 +661,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-09-01.webp",
    "date": "2026-09-01",
    "type": "遊雜",
    "platform": "Twitch",
@@ -625,6 +673,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-30",
    "type": "企劃",
    "platform": "YouTube",
@@ -636,6 +685,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-08-29.webp",
    "date": "2026-08-29",
    "type": "雜談",
    "platform": "Twitch",
@@ -647,6 +697,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-27",
    "type": "會員限定",
    "platform": "YouTube",
@@ -658,6 +709,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-08-26.webp",
    "date": "2026-08-26",
    "type": "遊雜",
    "platform": "Twitch",
@@ -669,6 +721,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-26",
    "type": "企劃",
    "platform": "YouTube",
@@ -680,6 +733,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-08-24.webp",
    "date": "2026-08-24",
    "type": "歌雜",
    "platform": "Twitch",
@@ -691,6 +745,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-22",
    "type": "酒雜",
    "platform": "YouTube",
@@ -702,6 +757,7 @@ window.SITE_DATA = {
    "desc": "愛上我的酒 香檳\n參展辛苦了我要喝掛！"
   },
   {
+   "cover": null,
    "date": "2026-08-20",
    "type": "企劃",
    "platform": "YouTube",
@@ -713,6 +769,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-08-19.webp",
    "date": "2026-08-19",
    "type": "遊雜",
    "platform": "Twitch",
@@ -724,6 +781,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-18",
    "type": "工商",
    "platform": "YouTube",
@@ -735,6 +793,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-16",
    "type": "企劃",
    "platform": "YouTube",
@@ -746,6 +805,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-08-15.webp",
    "date": "2026-08-15",
    "type": "遊雜",
    "platform": "Twitch",
@@ -757,6 +817,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-15",
    "type": "工商",
    "platform": "YouTube",
@@ -768,6 +829,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-14",
    "type": "企劃",
    "platform": "YouTube",
@@ -779,6 +841,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-13",
    "type": "會員限定",
    "platform": "YouTube",
@@ -790,6 +853,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-12",
    "type": "會員限定",
    "platform": "YouTube",
@@ -801,6 +865,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-08-12",
    "type": "雜談",
    "platform": "YouTube",
@@ -812,6 +877,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-07-21.webp",
    "date": "2026-07-21",
    "type": "歌雜",
    "platform": "Twitch",
@@ -823,6 +889,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-07-19.webp",
    "date": "2026-07-19",
    "type": "雜談",
    "platform": "Twitch",
@@ -834,6 +901,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-07-13.webp",
    "date": "2026-07-13",
    "type": "雜談",
    "platform": "Twitch",
@@ -845,6 +913,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-07-12",
    "type": "雜談",
    "platform": "YouTube",
@@ -856,6 +925,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-06-25.webp",
    "date": "2026-06-25",
    "type": "雜談",
    "platform": "Twitch",
@@ -867,6 +937,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-06-14.webp",
    "date": "2026-06-14",
    "type": "遊雜",
    "platform": "Twitch",
@@ -878,6 +949,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-06-11",
    "type": "會員限定",
    "platform": "YouTube",
@@ -889,6 +961,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-06-10.webp",
    "date": "2026-06-10",
    "type": "工商",
    "platform": "Twitch",
@@ -900,6 +973,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-05-23.webp",
    "date": "2026-05-23",
    "type": "連動",
    "platform": "Twitch",
@@ -911,6 +985,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-05-03.webp",
    "date": "2026-05-03",
    "type": "遊雜",
    "platform": "Twitch",
@@ -922,6 +997,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-04-18",
    "type": "雜談",
    "platform": "Twitch",
@@ -933,6 +1009,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-04-14",
    "type": "連動",
    "platform": "Twitch",
@@ -944,6 +1021,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-04-13",
    "type": "歌雜",
    "platform": "Twitch",
@@ -955,6 +1033,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-04-12",
    "type": "工商",
    "platform": "YouTube",
@@ -966,6 +1045,7 @@ window.SITE_DATA = {
    "desc": "真護理師看護士瑟瑟只能無能狂怒"
   },
   {
+   "cover": null,
    "date": "2026-04-08",
    "type": "連動",
    "platform": "Twitch",
@@ -977,6 +1057,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-04-07.webp",
    "date": "2026-04-07",
    "type": "遊雜",
    "platform": "Twitch",
@@ -988,6 +1069,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-04-06",
    "type": "遊雜",
    "platform": "Twitch",
@@ -999,6 +1081,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-04-04",
    "type": "酒雜",
    "platform": "YouTube",
@@ -1010,6 +1093,7 @@ window.SITE_DATA = {
    "desc": "我們過第一個生日了"
   },
   {
+   "cover": null,
    "date": "2026-04-04",
    "type": "生日",
    "platform": "YouTube",
@@ -1021,6 +1105,7 @@ window.SITE_DATA = {
    "desc": "嗚呼呼"
   },
   {
+   "cover": null,
    "date": "2026-03-31",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1032,6 +1117,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-28",
    "type": "會員限定",
    "platform": "YouTube",
@@ -1043,6 +1129,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-27",
    "type": "歌雜",
    "platform": "Twitch",
@@ -1054,6 +1141,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-27",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1065,6 +1153,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-25",
    "type": "連動",
    "platform": "YouTube",
@@ -1076,6 +1165,7 @@ window.SITE_DATA = {
    "desc": "媽咪手下留情謝謝"
   },
   {
+   "cover": null,
    "date": "2026-03-21",
    "type": "酒雜",
    "platform": "YouTube",
@@ -1087,6 +1177,7 @@ window.SITE_DATA = {
    "desc": "感謝大家的愛與支持"
   },
   {
+   "cover": "images/stream-2026-03-17.webp",
    "date": "2026-03-17",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1098,6 +1189,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-16",
    "type": "連動",
    "platform": "YouTube",
@@ -1109,6 +1201,7 @@ window.SITE_DATA = {
    "desc": "一起浪費醫生的時間"
   },
   {
+   "cover": null,
    "date": "2026-03-16",
    "type": "雜談",
    "platform": "Twitch",
@@ -1120,6 +1213,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-15",
    "type": "雜談",
    "platform": "Twitch",
@@ -1131,6 +1225,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-14",
    "type": "企劃",
    "platform": "YouTube",
@@ -1142,6 +1237,7 @@ window.SITE_DATA = {
    "desc": "不怕我把帳號拿去賣的勇士謝寫你們"
   },
   {
+   "cover": null,
    "date": "2026-03-13",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1153,6 +1249,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": "images/stream-2026-03-09.webp",
    "date": "2026-03-09",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1164,6 +1261,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-07",
    "type": "雜談",
    "platform": "Twitch",
@@ -1175,6 +1273,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-03-02",
    "type": "歌雜",
    "platform": "Twitch",
@@ -1186,6 +1285,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-28",
    "type": "會員限定",
    "platform": "YouTube",
@@ -1197,6 +1297,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-24",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1208,6 +1309,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-23",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1219,6 +1321,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-16",
    "type": "酒雜",
    "platform": "YouTube",
@@ -1230,6 +1333,7 @@ window.SITE_DATA = {
    "desc": "祝大家新年快快樂"
   },
   {
+   "cover": null,
    "date": "2026-02-16",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1241,6 +1345,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-14",
    "type": "連動",
    "platform": "YouTube",
@@ -1252,6 +1357,7 @@ window.SITE_DATA = {
    "desc": "好緊張喔"
   },
   {
+   "cover": null,
    "date": "2026-02-13",
    "type": "企劃",
    "platform": "YouTube",
@@ -1263,6 +1369,7 @@ window.SITE_DATA = {
    "desc": "對不起了台語歌回我想倒立"
   },
   {
+   "cover": null,
    "date": "2026-02-09",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1274,6 +1381,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-05",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1285,6 +1393,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-03",
    "type": "工商",
    "platform": "YouTube",
@@ -1296,6 +1405,7 @@ window.SITE_DATA = {
    "desc": "我不沉迷女色"
   },
   {
+   "cover": null,
    "date": "2026-02-02",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1307,6 +1417,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-02-01",
    "type": "企劃",
    "platform": "YouTube",
@@ -1318,6 +1429,7 @@ window.SITE_DATA = {
    "desc": "我實在不齒"
   },
   {
+   "cover": null,
    "date": "2026-01-31",
    "type": "連動",
    "platform": "Twitch",
@@ -1329,6 +1441,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-01-26",
    "type": "歌雜",
    "platform": "Twitch",
@@ -1340,6 +1453,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-01-24",
    "type": "酒雜",
    "platform": "YouTube",
@@ -1351,6 +1465,7 @@ window.SITE_DATA = {
    "desc": "深夜談談心配小酒"
   },
   {
+   "cover": null,
    "date": "2026-01-23",
    "type": "雜談",
    "platform": "Twitch",
@@ -1362,6 +1477,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-01-22",
    "type": "遊雜",
    "platform": "Twitch",
@@ -1373,6 +1489,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-01-21",
    "type": "企劃",
    "platform": "YouTube",
@@ -1384,6 +1501,7 @@ window.SITE_DATA = {
    "desc": "我不會手語"
   },
   {
+   "cover": null,
    "date": "2026-01-17",
    "type": "企劃",
    "platform": "YouTube",
@@ -1395,6 +1513,7 @@ window.SITE_DATA = {
    "desc": "記得要聽爸爸馬麻的話喔"
   },
   {
+   "cover": null,
    "date": "2026-01-15",
    "type": "企劃",
    "platform": "Twitch",
@@ -1406,6 +1525,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-01-13",
    "type": "會員限定",
    "platform": "YouTube",
@@ -1417,6 +1537,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2026-01-10",
    "type": "企劃",
    "platform": "YouTube",
@@ -1428,6 +1549,7 @@ window.SITE_DATA = {
    "desc": "視聽後果自行負責"
   },
   {
+   "cover": null,
    "date": "2026-01-08",
    "type": "企劃",
    "platform": "YouTube",
@@ -1439,6 +1561,7 @@ window.SITE_DATA = {
    "desc": "好爛...精神污染...好爛..."
   },
   {
+   "cover": null,
    "date": "2026-01-06",
    "type": "連動",
    "platform": "YouTube",
@@ -1450,6 +1573,7 @@ window.SITE_DATA = {
    "desc": "真的不是唬爛的..太智障了"
   },
   {
+   "cover": null,
    "date": "2026-01-01",
    "type": "企劃",
    "platform": "Twitch",
@@ -1461,6 +1585,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2025-12-31",
    "type": "會員限定",
    "platform": "YouTube",
@@ -1472,6 +1597,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2025-12-30",
    "type": "企劃",
    "platform": "YouTube",
@@ -1483,6 +1609,7 @@ window.SITE_DATA = {
    "desc": "12/31就會全體開放啦～"
   },
   {
+   "cover": null,
    "date": "2025-12-27",
    "type": "酒雜",
    "platform": "YouTube",
@@ -1494,6 +1621,7 @@ window.SITE_DATA = {
    "desc": "未成年不可以喝喔"
   },
   {
+   "cover": "images/stream-2025-12-26.webp",
    "date": "2025-12-26",
    "type": "歌雜",
    "platform": "Twitch",
@@ -1505,6 +1633,7 @@ window.SITE_DATA = {
    "desc": null
   },
   {
+   "cover": null,
    "date": "2025-12-24",
    "type": "連動",
    "platform": "YouTube",
@@ -1516,6 +1645,7 @@ window.SITE_DATA = {
    "desc": "沒有伴就相親"
   },
   {
+   "cover": null,
    "date": "2025-12-22",
    "type": "雜談",
    "platform": "YouTube",
@@ -1527,6 +1657,7 @@ window.SITE_DATA = {
    "desc": "打太極的時間到了！"
   },
   {
+   "cover": null,
    "date": "2025-12-20",
    "type": "初配信",
    "platform": "YouTube",
@@ -5722,7 +5853,7 @@ window.SITE_DATA = {
    "src": "images/notice-45.webp"
   },
   {
-   "date": "2026-10-30",
+   "date": "2026-10-31",
    "title": "恐怖之夜",
    "src": "images/notice-46.webp"
   },
@@ -5817,5 +5948,5 @@ window.SITE_DATA = {
    "src": "images/notice-64.webp"
   }
  ],
- "generatedAt": "2026-12-26"
+ "generatedAt": "2026-12-27"
 };
