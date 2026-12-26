@@ -128,6 +128,7 @@ details.credits pre{white-space:pre-wrap;font:inherit;margin:6px 0 0}
 .row{display:grid;grid-template-columns:168px 1fr;gap:14px;padding:12px;margin-bottom:10px;align-items:start}
 .row.nothumb{grid-template-columns:1fr}
 .row .thumb{border-radius:10px}
+.row .thumb.cover{aspect-ratio:1/1;display:block;width:100%}
 .row h3{font-size:16px;font-weight:700}
 .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
 .badge{font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--chip);color:var(--muted)}
@@ -482,7 +483,11 @@ pages.streams = function(){
           s.videoId ? h("button",{class:"btn primary",onclick:function(){ openVideo(s.videoId, s.title); }},"▶ 播放") : null,
           s.url ? h("a", Object.assign({class:"btn"}, ext(s.url)), "開啟連結 ↗") : null,
           !s.url ? h("span",{class:"note",text: plat==="Twitch" ? "Twitch 直播（無影片連結）" : "無影片連結"}) : null));
-      var row = h("article",{class:"card row"+(s.videoId?"":" nothumb")}, s.videoId ? thumbBox(s.videoId, null, false) : null, info);
+      var media = s.videoId ? thumbBox(s.videoId, null, false)
+        : s.cover ? h("button",{class:"thumb cover", style:"cursor:zoom-in;border:0;padding:0", "aria-label":"放大封面："+(s.title||""), onclick:function(){ openImage(s.cover, [fmtDate(s.date), s.title].filter(Boolean).join("　")); }},
+            h("img",{src:s.cover, alt:"", loading:"lazy"}))
+        : null;
+      var row = h("article",{class:"card row"+(media?"":" nothumb")}, media, info);
       list.appendChild(row);
     });
   }
