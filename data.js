@@ -97,6 +97,18 @@ window.SITE_DATA = {
  },
  "streams": [
   {
+   "cover": "images/stream-2026-12-28.webp",
+   "date": "2026-12-28",
+   "type": "遊雜",
+   "platform": "YouTube",
+   "url": null,
+   "videoId": null,
+   "title": "幹今天是我在圖奇實況一周年又二天",
+   "start": "11:00",
+   "duration": null,
+   "desc": null
+  },
+  {
    "cover": "images/stream-2026-12-26.webp",
    "date": "2026-12-26",
    "type": "連動",
@@ -5958,7 +5970,12 @@ window.SITE_DATA = {
    "date": "2026-12-26",
    "title": "幹今天是我在圖奇實況一周年",
    "src": "images/notice-64.webp"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "幹今天是我在圖奇實況一周年又二天",
+   "src": "images/notice-65.webp"
   }
  ],
- "generatedAt": "2026-12-27"
+ "generatedAt": "2026-12-28"
 };
