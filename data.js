@@ -3131,8 +3131,8 @@ window.SITE_DATA = {
       },
       {
        "lang": "粵語",
-       "title": "原位",
-       "artist": "黃瑋中",
+       "title": "地球與隕石",
+       "artist": "黃俊榮",
        "note": null,
        "t": null
       },
@@ -3817,8 +3817,8 @@ window.SITE_DATA = {
       },
       {
        "lang": "粵語",
-       "title": "原位",
-       "artist": "黃瑋中",
+       "title": "地球與隕石",
+       "artist": "黃俊榮",
        "note": null,
        "t": 4836
       },
@@ -3848,7 +3848,7 @@ window.SITE_DATA = {
        "title": "下雨天",
        "artist": "南拳媽媽",
        "note": null,
-       "t": 7322
+       "t": 7337
       },
       {
        "lang": "日文",
@@ -3918,7 +3918,7 @@ window.SITE_DATA = {
        "title": "桜流し",
        "artist": "宇多田ヒカル",
        "note": null,
-       "t": 10798
+       "t": 10738
       },
       {
        "lang": "日文",
@@ -4055,8 +4055,8 @@ window.SITE_DATA = {
       },
       {
        "lang": "粵語",
-       "title": "原位",
-       "artist": "黃瑋中",
+       "title": "地球與隕石",
+       "artist": "黃俊榮",
        "note": null,
        "t": 12977
       },
