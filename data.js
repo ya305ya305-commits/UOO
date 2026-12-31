@@ -3576,207 +3576,214 @@ window.SITE_DATA = {
      "stream": "續攤繼續唱",
      "songs": [
       {
+       "lang": "中文",
+       "title": "想幸福的人",
+       "artist": "楊丞琳",
+       "note": null,
+       "t": 2190
+      },
+      {
        "lang": "日文",
        "title": "失恋ソング沢山聴いて 泣いてばかりの私はもう",
        "artist": "りりあ。",
        "note": null,
-       "t": null
+       "t": 2672
       },
       {
        "lang": "中文",
        "title": "慢慢喜歡你",
        "artist": "莫文蔚",
        "note": null,
-       "t": null
+       "t": 3258
       },
       {
        "lang": "中文",
        "title": "慢冷",
        "artist": "梁靜茹",
        "note": null,
-       "t": null
+       "t": 3678
       },
       {
        "lang": "日文",
        "title": "プロポーズ",
        "artist": "なとり",
        "note": null,
-       "t": null
+       "t": 4033
       },
       {
        "lang": "英文",
        "title": "lovely",
        "artist": "Billie Eilish",
        "note": null,
-       "t": null
+       "t": 4542
       },
       {
        "lang": "中文",
        "title": "unholy(中文版)",
        "artist": null,
        "note": null,
-       "t": null
+       "t": 4914
       },
       {
        "lang": "中文",
        "title": "bad guy(中文版)",
        "artist": null,
        "note": null,
-       "t": null
+       "t": 5167
       },
       {
        "lang": "台語",
        "title": "傷心酒店",
        "artist": "施文彬&江蕙",
        "note": null,
-       "t": null
+       "t": 5434
       },
       {
        "lang": "台語",
        "title": "愛情限時批",
        "artist": "伍佰&China Blue&萬芳",
        "note": null,
-       "t": null
+       "t": 5749
       },
       {
        "lang": "台語",
        "title": "愛情的騙子我問你",
        "artist": "陳小雲",
        "note": null,
-       "t": null
+       "t": 6366
       },
       {
        "lang": "日文",
        "title": "渚のバルコニー",
        "artist": "松田聖子",
        "note": null,
-       "t": null
+       "t": 6810
       },
       {
        "lang": "日文",
        "title": "真夜中のドア/Stay With Me",
        "artist": "松原みき",
        "note": null,
-       "t": null
+       "t": 7093
       },
       {
        "lang": "中文",
        "title": "NIGHT DANCER(中文版)",
        "artist": null,
        "note": null,
-       "t": null
+       "t": 7548
       },
       {
        "lang": "日文",
        "title": "接吻",
        "artist": "ORIGINAL LOVE",
        "note": null,
-       "t": null
+       "t": 7860
       },
       {
        "lang": "中文",
        "title": "我們都傻",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 8205
       },
       {
        "lang": "中文",
        "title": "是媽媽是女兒",
        "artist": "黃綺珊&希林娜依·高",
        "note": null,
-       "t": null
+       "t": 8570
       },
       {
        "lang": "中文",
        "title": "甲乙丙丁",
        "artist": "李佳薇",
        "note": null,
-       "t": null
+       "t": 9021
       },
       {
        "lang": "中文",
        "title": "舅媽",
        "artist": "巴大雄",
        "note": null,
-       "t": null
+       "t": 9250
       },
       {
        "lang": "中文",
        "title": "藍",
        "artist": "石白其",
        "note": null,
-       "t": null
+       "t": 10124
       },
       {
        "lang": "中文",
        "title": "能不能請你別把我丟下",
        "artist": "好樂團",
        "note": null,
-       "t": null
+       "t": 10565
       },
       {
        "lang": "中文",
        "title": "心牆",
        "artist": "郭靜",
        "note": null,
-       "t": null
+       "t": 10948
       },
       {
        "lang": "中文",
        "title": "說好的幸福呢",
        "artist": "周杰倫",
        "note": null,
-       "t": null
+       "t": 11227
       },
       {
        "lang": "中文",
        "title": "我不配",
        "artist": "周杰倫",
        "note": null,
-       "t": null
+       "t": 11350
       },
       {
        "lang": "中文",
        "title": "我想我不會愛你",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 11714
       },
       {
        "lang": "中文",
        "title": "渺小",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 12099
       },
       {
        "lang": "中文",
        "title": "走心",
        "artist": "賀敬軒",
        "note": null,
-       "t": null
+       "t": 12419
       },
       {
        "lang": "台語",
        "title": "心花開",
        "artist": "李千娜",
        "note": null,
-       "t": null
+       "t": 12780
       },
       {
        "lang": "中文",
        "title": "無人之島",
        "artist": "任然",
        "note": null,
-       "t": null
+       "t": 12971
       },
       {
        "lang": "中文",
        "title": "我想和你在一起",
        "artist": "溫蒂漫步",
        "note": null,
-       "t": null
+       "t": 13299
       }
      ],
      "videoId": "nT7_eApysuk"
@@ -6119,5 +6126,5 @@ window.SITE_DATA = {
    "src": "images/notice-65.webp"
   }
  ],
- "generatedAt": "2026-12-31"
+ "generatedAt": "2027-01-01"
 };
