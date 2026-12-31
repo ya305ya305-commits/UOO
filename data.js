@@ -98,6 +98,18 @@ window.SITE_DATA = {
  "streams": [
   {
    "cover": null,
+   "date": "2026-12-31",
+   "type": "酒雜",
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/watch?v=_Ek9lmZ6Lwc",
+   "videoId": "_Ek9lmZ6Lwc",
+   "title": "【 喝酒啦 】穿新衣跟大家一起跨年...！",
+   "start": "22:00",
+   "duration": null,
+   "desc": null
+  },
+  {
+   "cover": null,
    "date": "2026-12-28",
    "type": "遊雜",
    "platform": "Twitch",
@@ -105,7 +117,7 @@ window.SITE_DATA = {
    "videoId": "iAZO1YLMnx8",
    "title": "幹今天是我在圖奇實況一周年又二天",
    "start": "11:00",
-   "duration": null,
+   "duration": "7:17:29",
    "desc": null
   },
   {
@@ -117,7 +129,7 @@ window.SITE_DATA = {
    "videoId": "Qa8Z8O5AZx4",
    "title": "幹今天是我在圖奇實況一周年",
    "start": "14:00",
-   "duration": null,
+   "duration": "4:37:08",
    "desc": null
   },
   {
@@ -165,7 +177,7 @@ window.SITE_DATA = {
    "videoId": "PZGtPyn68JI",
    "title": "動漫妹妹在海邊",
    "start": "19:00",
-   "duration": null,
+   "duration": "5:38:24",
    "desc": null
   },
   {
@@ -177,7 +189,7 @@ window.SITE_DATA = {
    "videoId": "iVuCmqULJ28",
    "title": "今天要跟大家看ONLY FANS",
    "start": "08:30",
-   "duration": null,
+   "duration": "7:06:09",
    "desc": null
   },
   {
@@ -189,7 +201,7 @@ window.SITE_DATA = {
    "videoId": "3xtM2Yjd4m8",
    "title": "暫時頑逆GTA一天 0.0",
    "start": "09:00",
-   "duration": null,
+   "duration": "6:26:40",
    "desc": null
   },
   {
@@ -201,7 +213,7 @@ window.SITE_DATA = {
    "videoId": "KmKLelujzlU",
    "title": "早安公主王子",
    "start": "08:00",
-   "duration": null,
+   "duration": "5:28:54",
    "desc": null
   },
   {
@@ -225,7 +237,7 @@ window.SITE_DATA = {
    "videoId": "Mb2DSqjC_Rg",
    "title": "你最i的圖奇歌台回來了",
    "start": "21:00",
-   "duration": null,
+   "duration": "5:12:52",
    "desc": null
   },
   {
@@ -237,11 +249,11 @@ window.SITE_DATA = {
    "videoId": "n4jotSh0pSk",
    "title": "開到早上陪大家排隊 抽獎界的女王",
    "start": "23:30",
-   "duration": null,
+   "duration": "8:13:57",
    "desc": null
   },
   {
-   "cover": null,
+   "cover": "images/stream-2026-12-04.webp",
    "date": "2026-12-04",
    "type": "連動",
    "platform": "YouTube",
@@ -297,7 +309,7 @@ window.SITE_DATA = {
    "videoId": "ClskqrVtzKg",
    "title": "開到早上9點刻不容緩",
    "start": "23:05",
-   "duration": null,
+   "duration": "9:38:21",
    "desc": null
   },
   {
@@ -321,7 +333,7 @@ window.SITE_DATA = {
    "videoId": "QxtbAVHixP8",
    "title": "先跟大家一起排FFK行程然後繼續 -2",
    "start": "21:00",
-   "duration": null,
+   "duration": "7:20:53",
    "desc": null
   },
   {
@@ -333,7 +345,7 @@ window.SITE_DATA = {
    "videoId": "ZY1DeQxN0xU",
    "title": "先跟大家一起排FFK行程然後繼續 -1",
    "start": "21:00",
-   "duration": null,
+   "duration": "6:03:17",
    "desc": null
   },
   {
@@ -345,7 +357,7 @@ window.SITE_DATA = {
    "videoId": "5XJ3ddp2-nQ",
    "title": "開到凌晨八點少一分打一下",
    "start": "20:05",
-   "duration": null,
+   "duration": "13:21:25",
    "desc": null
   },
   {
@@ -369,7 +381,7 @@ window.SITE_DATA = {
    "videoId": "uWWUqP6OO78",
    "title": "GTAGTA",
    "start": "19:05",
-   "duration": null,
+   "duration": "6:28:38",
    "desc": null
   },
   {
@@ -381,7 +393,7 @@ window.SITE_DATA = {
    "videoId": "a8-6HQ2u1GI",
    "title": "繼續GTA",
    "start": "21:10",
-   "duration": null,
+   "duration": "4:52:32",
    "desc": null
   },
   {
@@ -405,7 +417,7 @@ window.SITE_DATA = {
    "videoId": "OuAB5GB9zcw",
    "title": "GTA6要來啦！ -3",
    "start": "21:10",
-   "duration": null,
+   "duration": "6:16:42",
    "desc": null
   },
   {
@@ -417,7 +429,7 @@ window.SITE_DATA = {
    "videoId": "Yh0oDZVA7sI",
    "title": "GTA6要來啦！ -2",
    "start": "21:10",
-   "duration": null,
+   "duration": "0:03:13",
    "desc": null
   },
   {
@@ -429,7 +441,7 @@ window.SITE_DATA = {
    "videoId": "GWNi4UA6XSo",
    "title": "GTA6要來啦！ -1",
    "start": "21:10",
-   "duration": null,
+   "duration": "0:26:20",
    "desc": null
   },
   {
@@ -441,7 +453,7 @@ window.SITE_DATA = {
    "videoId": "R5AGSTvceZA",
    "title": "今晚等GTA6發售",
    "start": "09:10",
-   "duration": null,
+   "duration": "4:27:36",
    "desc": null
   },
   {
@@ -465,7 +477,7 @@ window.SITE_DATA = {
    "videoId": "6L9C0Qmp_RM",
    "title": "已開始期待GTA6(尊爵PS5擁有者)",
    "start": "09:10",
-   "duration": null,
+   "duration": "3:48:22",
    "desc": null
   },
   {
@@ -477,7 +489,7 @@ window.SITE_DATA = {
    "videoId": "ZAozTossF_I",
    "title": "我要唱",
    "start": "21:00",
-   "duration": null,
+   "duration": "5:33:53",
    "desc": null
   },
   {
@@ -489,7 +501,7 @@ window.SITE_DATA = {
    "videoId": "HmhIqI__g6I",
    "title": "多久沒跟我暢聊了 10點連動",
    "start": "21:00",
-   "duration": null,
+   "duration": "4:12:11",
    "desc": null
   },
   {
@@ -513,7 +525,7 @@ window.SITE_DATA = {
    "videoId": "RO3Q0E0_6J4",
    "title": "恐怖之夜",
    "start": "21:00",
-   "duration": null,
+   "duration": "4:46:00",
    "desc": null
   },
   {
@@ -525,7 +537,7 @@ window.SITE_DATA = {
    "videoId": "QmzAQRLtBoE",
    "title": "轉生了",
    "start": "21:00",
-   "duration": null,
+   "duration": "4:08:58",
    "desc": null
   },
   {
@@ -633,7 +645,7 @@ window.SITE_DATA = {
    "videoId": "ViF-PQgadkI",
    "title": "當時退出模仿界是被全球反對的",
    "start": "21:00",
-   "duration": null,
+   "duration": "3:05:51",
    "desc": null
   },
   {
@@ -645,7 +657,7 @@ window.SITE_DATA = {
    "videoId": "zgpCdUlzP0I",
    "title": "身上長了奇怪的肉球",
    "start": "14:00",
-   "duration": null,
+   "duration": "2:54:18",
    "desc": null
   },
   {
@@ -657,7 +669,7 @@ window.SITE_DATA = {
    "videoId": "nT7_eApysuk",
    "title": "續攤繼續唱",
    "start": "22:50",
-   "duration": null,
+   "duration": "3:47:12",
    "desc": null
   },
   {
@@ -681,7 +693,7 @@ window.SITE_DATA = {
    "videoId": "j8PhVNw2Wyk",
    "title": "我找到新工作了 -2",
    "start": "21:00",
-   "duration": null,
+   "duration": "4:00:51",
    "desc": null
   },
   {
@@ -693,7 +705,7 @@ window.SITE_DATA = {
    "videoId": "IEKmAjxIeUM",
    "title": "我找到新工作了 -1",
    "start": "21:00",
-   "duration": null,
+   "duration": "0:30:34",
    "desc": null
   },
   {
@@ -729,7 +741,7 @@ window.SITE_DATA = {
    "videoId": "hg1dplBnnmk",
    "title": "我當攝影師的第一天",
    "start": "21:00",
-   "duration": null,
+   "duration": "5:05:55",
    "desc": null
   },
   {
@@ -753,7 +765,7 @@ window.SITE_DATA = {
    "videoId": "inxljHHStoI",
    "title": "嘎七慎入! 我跟我老公搬家了",
    "start": "21:00",
-   "duration": null,
+   "duration": "2:39:59",
    "desc": null
   },
   {
@@ -777,7 +789,7 @@ window.SITE_DATA = {
    "videoId": "NzblVssbwhc",
    "title": "我在中油的第一天",
    "start": "23:00",
-   "duration": null,
+   "duration": "2:36:27",
    "desc": null
   },
   {
@@ -801,7 +813,7 @@ window.SITE_DATA = {
    "videoId": "DnIfnHQsMgw",
    "title": "趕上最後一班車",
    "start": "00:20",
-   "duration": null,
+   "duration": "3:35:44",
    "desc": null
   },
   {
@@ -837,7 +849,7 @@ window.SITE_DATA = {
    "videoId": "zDgEX0-n7s8",
    "title": "我埋Body的第一天",
    "start": "21:00",
-   "duration": null,
+   "duration": "5:21:28",
    "desc": null
   },
   {
@@ -873,7 +885,7 @@ window.SITE_DATA = {
    "videoId": "arG_uPrjXKU",
    "title": "我在凶宅的第一天",
    "start": "23:05",
-   "duration": null,
+   "duration": "2:31:23",
    "desc": null
   },
   {
@@ -945,7 +957,7 @@ window.SITE_DATA = {
    "videoId": "avP1Is8EsIg",
    "title": "狗尿地毯還沒洗",
    "start": "23:30",
-   "duration": null,
+   "duration": "4:00:46",
    "desc": null
   },
   {
@@ -957,7 +969,7 @@ window.SITE_DATA = {
    "videoId": "GDwEumflbnU",
    "title": "精神上支持閃電日本隊 經濟上支持西班牙隊  ｜ 一日賭徒 晚點看世界盃",
    "start": "23:00",
-   "duration": null,
+   "duration": "7:09:49",
    "desc": null
   },
   {
@@ -981,7 +993,7 @@ window.SITE_DATA = {
    "videoId": "Xjb6jrVdW30",
    "title": "喔嗨喲學妹",
    "start": "09:30",
-   "duration": null,
+   "duration": "5:43:15",
    "desc": null
   },
   {
@@ -1005,7 +1017,7 @@ window.SITE_DATA = {
    "videoId": "soDJiPXAxEY",
    "title": "我非常憤怒我相當憤怒",
    "start": "21:00",
-   "duration": null,
+   "duration": "6:38:41",
    "desc": null
   },
   {
@@ -1017,7 +1029,7 @@ window.SITE_DATA = {
    "videoId": "w9iM8T61_DI",
    "title": "我將登基成為大王",
    "start": "17:30",
-   "duration": null,
+   "duration": "6:13:24",
    "desc": null
   },
   {
@@ -1065,7 +1077,7 @@ window.SITE_DATA = {
    "videoId": "f8Cwqy07Ev0",
    "title": "幽李鈴你在狗叫什麼",
    "start": "09:30",
-   "duration": null,
+   "duration": "10:04:58",
    "desc": null
   },
   {
@@ -1137,7 +1149,7 @@ window.SITE_DATA = {
    "videoId": "C0mmcORiFqQ",
    "title": "用自瞄10打這ˇ遊戲是我對觀眾的尊重 -2",
    "start": "09:00",
-   "duration": null,
+   "duration": "4:22:21",
    "desc": null
   },
   {
@@ -1149,7 +1161,7 @@ window.SITE_DATA = {
    "videoId": "VKjvTNCNCfg",
    "title": "用自瞄10打這ˇ遊戲是我對觀眾的尊重 -1",
    "start": "09:00",
-   "duration": null,
+   "duration": "0:58:39",
    "desc": null
   },
   {
@@ -1341,7 +1353,7 @@ window.SITE_DATA = {
    "videoId": "HECxlbhFDW4",
    "title": "先等下載 晚點開始自虐",
    "start": "07:30",
-   "duration": null,
+   "duration": "4:55:43",
    "desc": null
   },
   {
@@ -3085,455 +3097,476 @@ window.SITE_DATA = {
        "title": "假性愛",
        "artist": "薇薇",
        "note": null,
-       "t": null
+       "t": 765
       },
       {
        "lang": "中文",
        "title": "數到十",
        "artist": "曾沛慈",
        "note": null,
-       "t": null
+       "t": 1211
       },
       {
        "lang": "中文",
        "title": "我想要佔據你",
        "artist": "告五人",
        "note": null,
-       "t": null
+       "t": 1883
       },
       {
        "lang": "中文",
        "title": "給她的話",
        "artist": "艾怡良",
        "note": null,
-       "t": null
+       "t": 2195
       },
       {
        "lang": "中文",
        "title": "聽海",
        "artist": "張惠妹",
        "note": null,
-       "t": null
+       "t": 2518
       },
       {
        "lang": "中文",
        "title": "曖昧",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 2937
       },
       {
        "lang": "日文",
        "title": "天ノ弱 piano ver.",
        "artist": "164",
        "note": null,
-       "t": null
+       "t": 3276
       },
       {
        "lang": "粵語",
        "title": "地球與隕石",
        "artist": "黃俊榮",
        "note": null,
-       "t": null
+       "t": 3660
       },
       {
        "lang": "中文",
        "title": "開始懂了",
        "artist": "孫燕姿",
        "note": null,
-       "t": null
+       "t": 4101
       },
       {
        "lang": "日文",
        "title": "げのげ",
        "artist": "なきそ",
        "note": null,
-       "t": null
+       "t": 4496
       },
       {
        "lang": "日文",
        "title": "言って。",
        "artist": "ヨルシカ",
        "note": null,
-       "t": null
+       "t": 4724
       },
       {
        "lang": "日文",
        "title": "おちゃめ機能",
        "artist": "ゴジマジp",
        "note": null,
-       "t": null
+       "t": 5070
       },
       {
        "lang": "日文",
        "title": "友達の恋人を寝取る人の曲",
        "artist": "たかやん",
        "note": null,
-       "t": null
+       "t": 5447
       },
       {
        "lang": "日文",
        "title": "Te-Te Gyaru",
        "artist": "Yukipoyo",
        "note": null,
-       "t": null
+       "t": 5798
       },
       {
        "lang": "中文",
        "title": "我們都傻",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 6005
       },
       {
        "lang": "日文",
        "title": "嘘",
        "artist": "SID",
        "note": null,
-       "t": null
+       "t": 6465
       },
       {
        "lang": "日文",
        "title": "ゴールデンタイムラバー",
        "artist": "スキマスイッチ",
        "note": null,
-       "t": null
+       "t": 6795
       },
       {
        "lang": "日文",
        "title": "Rain",
        "artist": "SID",
        "note": null,
-       "t": null
+       "t": 7228
       },
       {
        "lang": "中文",
        "title": "想幸福的人",
        "artist": "楊丞琳",
        "note": null,
-       "t": null
+       "t": 7757
       },
       {
        "lang": "中文",
        "title": "假性愛",
        "artist": "薇薇",
        "note": null,
-       "t": null
+       "t": 8149
       },
       {
        "lang": "中文",
        "title": "還是要幸福",
        "artist": "田馥甄",
        "note": null,
-       "t": null
+       "t": 8555
       },
       {
        "lang": "日文",
        "title": "フィナーレ。",
        "artist": "eill",
        "note": null,
-       "t": null
+       "t": 9126
       },
       {
        "lang": "中文",
        "title": "聽媽媽的話",
        "artist": "周杰倫",
        "note": null,
-       "t": null
+       "t": 10120
       },
       {
        "lang": "中文",
        "title": "Three Pass",
        "artist": "那吾克熱&ICE",
        "note": null,
-       "t": null
+       "t": 10402
       },
       {
        "lang": "日文",
        "title": "Hero's Come Back!!",
        "artist": "Nobodyknows",
        "note": null,
-       "t": null
+       "t": 10739
       },
       {
        "lang": "日文",
        "title": "Kidding Me",
        "artist": "春野",
        "note": null,
-       "t": null
+       "t": 11100
       },
       {
        "lang": "中文",
        "title": "藍",
        "artist": "石白其",
        "note": null,
-       "t": null
+       "t": 11375
       },
       {
        "lang": "中文",
        "title": "修煉愛情",
        "artist": "林俊傑",
        "note": null,
-       "t": null
+       "t": 11687
       },
       {
        "lang": "英文",
        "title": "Say So",
        "artist": "Doja Cat",
        "note": null,
-       "t": null
+       "t": 12100
       },
       {
        "lang": "英文",
        "title": "Die With A Smile",
        "artist": "Lady Gaga&Bruno Mars",
        "note": null,
-       "t": null
+       "t": 12217
       },
       {
        "lang": "中文",
        "title": "精舞門",
        "artist": "羅志祥",
        "note": null,
-       "t": null
+       "t": 12331
+      },
+      {
+       "lang": "中文",
+       "title": "她說",
+       "artist": "林俊傑",
+       "note": null,
+       "t": 12679
       },
       {
        "lang": "中文",
        "title": "無人之島",
        "artist": "任然",
        "note": null,
-       "t": null
+       "t": 12975
       },
       {
        "lang": "日文",
        "title": "the WORLD",
        "artist": "ナイトメア",
        "note": null,
-       "t": null
+       "t": 13176
       },
       {
        "lang": "日文",
        "title": "アルミナ",
        "artist": "ナイトメア",
        "note": null,
-       "t": null
+       "t": 13511
       },
       {
        "lang": "日文",
        "title": "unravel",
        "artist": "TK from 凛として時雨",
        "note": null,
-       "t": null
+       "t": 13626
       },
       {
        "lang": "日文",
        "title": "God Knows...",
        "artist": "平野綾",
        "note": null,
-       "t": null
+       "t": 13892
       },
       {
        "lang": "日文",
        "title": "トロイメライ",
        "artist": "ルルティア",
        "note": null,
-       "t": null
+       "t": 14252
+      },
+      {
+       "lang": "日文",
+       "title": "優しさの理由",
+       "artist": "ChouCho",
+       "note": null,
+       "t": 14495
       },
       {
        "lang": "日文",
        "title": "旅の途中",
        "artist": "清浦夏実",
        "note": null,
-       "t": null
+       "t": 14645
       },
       {
        "lang": "日文",
-       "title": "夏を駆けろ",
-       "artist": "Do As Infinity",
+       "title": "Revival",
+       "artist": "スキマスイッチ",
        "note": null,
-       "t": null
+       "t": 14899
       },
       {
        "lang": "日文",
        "title": "Core Pride",
        "artist": "UVERworld",
        "note": null,
-       "t": null
+       "t": 15040
       },
       {
        "lang": "日文",
        "title": "ビードロ模様",
        "artist": "やなぎなぎ",
        "note": null,
-       "t": null
+       "t": 15204
       },
       {
        "lang": "日文",
        "title": "RPG",
        "artist": "School Food Punishment",
        "note": null,
-       "t": null
+       "t": 15408
       },
       {
        "lang": "日文",
        "title": "ブラック★ロックシューター",
        "artist": "supercell",
        "note": null,
-       "t": null
+       "t": 15560
       },
       {
        "lang": "日文",
        "title": "君の知らない物語",
        "artist": "supercell",
        "note": null,
-       "t": null
+       "t": 15818
       },
       {
        "lang": "日文",
        "title": "ケロッ！とマーチ",
        "artist": "角田信朗＆いはたじゅり",
        "note": null,
-       "t": null
+       "t": 16284
       },
       {
        "lang": "日文",
        "title": "グロウアップ",
        "artist": "Hysteric Blue",
        "note": null,
-       "t": null
+       "t": 16491
       },
       {
        "lang": "日文",
        "title": "星間飛行",
        "artist": "中島愛",
        "note": null,
-       "t": null
+       "t": 16596
       },
       {
        "lang": "日文",
        "title": "departure!",
        "artist": "小野正利",
        "note": null,
-       "t": null
+       "t": 16746
       },
       {
        "lang": "日文",
        "title": "コネクト",
        "artist": "ClariS",
        "note": null,
-       "t": null
+       "t": 16889
       },
       {
        "lang": "日文",
        "title": "Irony",
        "artist": "ClariS",
        "note": null,
-       "t": null
+       "t": 17106
       },
       {
        "lang": "日文",
        "title": "ローリンガール",
        "artist": "wowaka",
        "note": null,
-       "t": null
+       "t": 17239
       },
       {
        "lang": "日文",
        "title": "え?あぁ、そう。",
        "artist": "蝶々P",
        "note": null,
-       "t": null
+       "t": 17387
       },
       {
        "lang": "日文",
        "title": "深海少女",
        "artist": "ゆうゆ",
        "note": null,
-       "t": null
+       "t": 17498
       },
       {
        "lang": "日文",
        "title": "恋は戦争",
        "artist": "Vivid BAD SQUAD&初音ミク",
        "note": null,
-       "t": null
+       "t": 17572
       },
       {
        "lang": "日文",
        "title": "メルト",
        "artist": "supercell",
        "note": null,
-       "t": null
+       "t": 17722
       },
       {
        "lang": "日文",
        "title": "午夜の待ち合わせ",
        "artist": "Hello Sleepwalkers",
        "note": null,
-       "t": null
+       "t": 17881
       },
       {
        "lang": "日文",
        "title": "桜キッス",
        "artist": "河辺千恵子",
        "note": null,
-       "t": null
+       "t": 17991
       },
       {
        "lang": "日文",
        "title": "HOWLING",
        "artist": "abingdon boys school",
        "note": null,
-       "t": null
+       "t": 18377
       },
       {
        "lang": "日文",
        "title": "緋色の空",
        "artist": "川田まみ",
        "note": null,
-       "t": null
+       "t": 18577
+      },
+      {
+       "lang": "日文",
+       "title": "裏切りの夕焼け",
+       "artist": "THEATRE BROOK",
+       "note": null,
+       "t": 18791
       },
       {
        "lang": "日文",
        "title": "Hacking to the Gate",
        "artist": "いとうかなこ",
        "note": null,
-       "t": null
+       "t": 18836
       },
       {
        "lang": "日文",
        "title": "ふわふわ時間",
        "artist": "放課後ティータイム",
        "note": null,
-       "t": null
+       "t": 19034
       },
       {
        "lang": "日文",
        "title": "Snow halation",
        "artist": "μ's",
        "note": null,
-       "t": null
+       "t": 19140
       },
       {
        "lang": "日文",
        "title": "愛してるばんざーい！",
        "artist": "μ's",
        "note": null,
-       "t": null
+       "t": 19318
       },
       {
        "lang": "韓文",
        "title": "지워(Erase)",
        "artist": "周永&孝琳&鄭憲哲",
        "note": null,
-       "t": null
+       "t": 19436
       },
       {
        "lang": "日文",
        "title": "逆さまの蝶",
        "artist": "SNoW",
        "note": null,
-       "t": null
+       "t": 19593
       }
      ],
      "videoId": "ZAozTossF_I"
@@ -4900,6 +4933,13 @@ window.SITE_DATA = {
   }
  ],
  "shorts": [
+  {
+   "date": "2026-12-27",
+   "url": "https://www.youtube.com/shorts/oH8-G_bH9tA",
+   "videoId": "oH8-G_bH9tA",
+   "title": "你們..會祝福我們的吧..❤️#shorts #short #vtuber",
+   "duration": "0:00:57"
+  },
   {
    "date": "2026-12-18",
    "url": "https://www.youtube.com/shorts/tSUbMagTbyw",
